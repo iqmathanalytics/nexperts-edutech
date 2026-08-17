@@ -5,15 +5,18 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+import sys
 
 _ROOT = Path(__file__).parent
+sys.path.insert(0, str(_ROOT / "scripts"))
+from site_config import SITE  # noqa: E402
+
 _DEFAULT_SCHEMA_FILE = _ROOT / "schema_imp.txt"
 _SCHEMAS_DIR = _ROOT / "_schemas"
-_SITE = "https://www.nexpertsacademy.com"
 
 # Page URLs under the site (not bare homepage / org ids).
 _PAGE_URL_RE = (
-    r"https://www\.nexpertsacademy\.com/"
+    rf"{re.escape(SITE)}/"
     r"(?:courses/[A-Za-z0-9_-]+|[A-Za-z0-9_%.-]+)"
 )
 

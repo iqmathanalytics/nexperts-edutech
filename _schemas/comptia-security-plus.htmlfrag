@@ -2,14 +2,14 @@
 {
 "@context": "https://schema.org",
 "@type": "Course",
-"name": "CompTIA Security+ Certification Training in Malaysia (SY0-701)",
-"description": "CompTIA Security+ SY0-701 certification training in Malaysia with hands-on labs, exam voucher, mock exams, and instructor-led cybersecurity training.",
+"name": "CompTIA Security+ Certification Training in the United States (SY0-701)",
+"description": "CompTIA Security+ SY0-701 certification training in the United States with hands-on labs, exam voucher, mock exams, and instructor-led cybersecurity training.",
 "provider": {
 "@type": "Organization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com"
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com"
 },
-"url": "https://www.nexpertsacademy.com/courses/comptia-security-plus",
+"url": "https://www.nexpertsedutech.com/courses/comptia-security-plus",
 "courseMode": [
 "On-site",
 "Virtual",
@@ -33,7 +33,7 @@
 "@type": "Rating",
 "ratingValue": "5"
 },
-"reviewBody": "The PDPA and BNM mapping content alone made me look like the most prepared person in the team's first audit drill."
+"reviewBody": "The privacy law and BNM mapping content alone made me look like the most prepared person in the team's first audit drill."
 },
 {
 "@type": "Review",
@@ -88,7 +88,7 @@
 "name":"How long does it take to get CompTIA Security+ certified?",
 "acceptedAnswer":{
 "@type":"Answer",
-"text":"Most candidates complete training and certification preparation within a few weeks. Nexperts Academy delivers the course in 5 days of instructor-led training."
+"text":"Most candidates complete training and certification preparation within a few weeks. Nexperts EduTech delivers the course in 5 days of instructor-led training."
 }
 },
 {

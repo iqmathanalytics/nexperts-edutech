@@ -104,12 +104,12 @@ def clean_html_text(text: str) -> str:
 
     # Bootcamp / legacy free-exam-retake sentence
     text = text.replace(
-        "If a participant does not pass on the first attempt, Nexperts Academy provides a free exam retake and exam preparation support.",
-        "Nexperts Academy provides structured exam preparation support for certification candidates.",
+        "If a participant does not pass on the first attempt, Nexperts EduTech provides a free exam retake and exam preparation support.",
+        "Nexperts EduTech provides structured exam preparation support for certification candidates.",
     )
     text = text.replace(
-        "If a participant does not pass on the first attempt, Nexperts Academy provides a free exam retake and exam preparation support",
-        "Nexperts Academy provides structured exam preparation support for certification candidates",
+        "If a participant does not pass on the first attempt, Nexperts EduTech provides a free exam retake and exam preparation support",
+        "Nexperts EduTech provides structured exam preparation support for certification candidates",
     )
 
     # FAQ / body-text blocks with retake voucher offers

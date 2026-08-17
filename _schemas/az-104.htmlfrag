@@ -2,27 +2,27 @@
 {
 "@context": "https://schema.org",
 "@type": "Course",
-"@id": "https://www.nexpertsacademy.com/courses/az-104#course",
-"name": "Microsoft Certified Azure Administrator Associate (AZ-104) Training Malaysia",
-"description": "Microsoft Azure Administrator Associate (AZ-104) training in Malaysia covering Azure administration, Microsoft Entra ID, virtual networking, Azure storage, governance, monitoring and certification preparation.",
-"url": "https://www.nexpertsacademy.com/courses/az-104",
+"@id": "https://www.nexpertsedutech.com/courses/az-104#course",
+"name": "Microsoft Certified Azure Administrator Associate (AZ-104) Training USA",
+"description": "Microsoft Azure Administrator Associate (AZ-104) training in the United States covering Azure administration, Microsoft Entra ID, virtual networking, Azure storage, governance, monitoring and certification preparation.",
+"url": "https://www.nexpertsedutech.com/courses/az-104",
 "provider": {
 "@type": "EducationalOrganization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com"
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com"
 },
 "courseCode": "AZ-104",
 "educationalLevel": "Associate",
 "occupationalCredentialAwarded": "Microsoft Certified: Azure Administrator Associate",
 "timeRequired": "P5D",
-"inLanguage": "en",
+"inLanguage": "en-US",
 "keywords": [
 "Azure Administrator Certification",
 "Microsoft Certified Azure Administrator Associate",
 "AZ-104",
 "Azure Administrator Course",
-"Azure Training Malaysia",
-"Azure Administrator Certification Malaysia"
+"Azure Training USA",
+"Azure Administrator Certification USA"
 ],
 "teaches": [
 "Microsoft Entra ID",
@@ -48,8 +48,8 @@
 ],
 "offers": {
 "@type": "Offer",
-"price": "3400",
-"priceCurrency": "MYR",
+    "price":"820",
+    "priceCurrency":"USD",
 "availability": "https://schema.org/InStock",
 "category": "Training Course"
 }
@@ -120,25 +120,25 @@
 "@type": "ListItem",
 "position": 1,
 "name": "Home",
-"item": "https://www.nexpertsacademy.com/"
+"item": "https://www.nexpertsedutech.com/"
 },
 {
 "@type": "ListItem",
 "position": 2,
 "name": "Courses",
-"item": "https://www.nexpertsacademy.com/courses"
+"item": "https://www.nexpertsedutech.com/courses"
 },
 {
 "@type": "ListItem",
 "position": 3,
 "name": "Microsoft",
-"item": "https://www.nexpertsacademy.com/courses/microsoft"
+"item": "https://www.nexpertsedutech.com/courses/microsoft"
 },
 {
 "@type": "ListItem",
 "position": 4,
 "name": "Microsoft Certified Azure Administrator Associate (AZ-104)",
-"item": "https://www.nexpertsacademy.com/courses/az-104"
+"item": "https://www.nexpertsedutech.com/courses/az-104"
 }
 ]
 }
@@ -147,11 +147,11 @@
 {
 "@context": "https://schema.org",
 "@type": "EducationalOrganization",
-"@id": "https://www.nexpertsacademy.com/#organization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com",
-"logo": "https://www.nexpertsacademy.com/logo.png",
-"description": "Nexperts Academy provides instructor-led IT certification training in Microsoft Azure, AWS, Cybersecurity, AI, Data Engineering and Cloud Computing.",
+"@id": "https://www.nexpertsedutech.com/#organization",
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com",
+"logo": "https://www.nexpertsedutech.com/logo.png",
+"description": "Nexperts EduTech provides instructor-led IT certification training in Microsoft Azure, AWS, Cybersecurity, AI, Data Engineering and Cloud Computing.",
 "knowsAbout": [
 "Microsoft Azure",
 "Azure Administrator",

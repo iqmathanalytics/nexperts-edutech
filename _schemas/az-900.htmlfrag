@@ -2,12 +2,12 @@
 {
 "@context": "https://schema.org",
 "@type": "Course",
-"name": "AZ-900 Azure Fundamentals Training Malaysia",
+"name": "AZ-900 Azure Fundamentals Training USA",
 "description": "Microsoft Azure Fundamentals (AZ-900) training covering cloud concepts, Azure services, governance, security, compliance, pricing and certification preparation.",
 "provider": {
 "@type": "Organization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com"
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com"
 },
 "courseCode": "AZ-900",
 "educationalLevel": "Beginner",

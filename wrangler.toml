@@ -1,13 +1,13 @@
 # Cloudflare Pages — bindings are defined here (not in the dashboard when this file is used).
 # https://developers.cloudflare.com/pages/functions/wrangler-configuration/
 
-name = "nexperts-website"
+name = "nexperts-edutech"
 compatibility_date = "2024-11-01"
 pages_build_output_dir = "."
 
-# Admin "Publish live" — uncomment and set id after creating a KV namespace (see docs/DEPLOY_CLOUDFLARE.md).
+# Admin "Publish live" — create a NEW KV namespace for EduTech (do not reuse Academy).
 # Dashboard → Workers & Pages → KV → Create namespace → copy Namespace ID.
 #
-[[kv_namespaces]]
-binding = "COURSE_OVERRIDES"
-id = "94881d4bc10948e5840a0eb98ae70050"
+# [[kv_namespaces]]
+# binding = "COURSE_OVERRIDES"
+# id = "REPLACE_WITH_EDUTECH_KV_NAMESPACE_ID"

@@ -2,17 +2,19 @@
 
 This site is static HTML at the repository root, with a **Pages Function** at `/api/enquiry-brevo` for Brevo email (same behaviour as the Netlify function).
 
+**EduTech only:** deploy from a **new** GitHub repo / Pages project `nexperts-edutech`. Never push this tree to Academy (`iqmathanalytics/nexperts_website`). Full checklist: [`DEPLOY_EDUTECH.md`](DEPLOY_EDUTECH.md).
+
 ## 1. Prerequisites
 
 - Cloudflare account
-- GitHub repository connected (this repo)
-- Brevo API + sender email (same as for Netlify)
+- GitHub repository connected (**EduTech repo**, not Academy)
+- Brevo API + sender email (EduTech inbox)
 
 ## 2. Create a Pages project
 
 1. Log in to the [Cloudflare dashboard](https://dash.cloudflare.com/).
 2. Go to **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
-3. Select your Git provider, then the **Nexperts Website** repository.
+3. Select your Git provider, then the **Nexperts EduTech** repository.
 4. Configure the build:
 
 | Setting | Value |
@@ -21,24 +23,27 @@ This site is static HTML at the repository root, with a **Pages Function** at `/
 | **Build command** | `npm run build` |
 | **Build output directory** | `/` (root of the repo after build) |
 | **Root directory** | `/` (leave default unless the repo is a monorepo) |
+| **Project name** | `nexperts-edutech` |
 
-5. **Environment variables** (Production + Preview as needed) — mirror what you use on Netlify:
+5. **Environment variables** (Production + Preview as needed):
 
 | Variable | Purpose |
 |----------|---------|
 | `BREVO_API_KEY` | Brevo API key |
 | `BREVO_SENDER_EMAIL` | Verified sender address |
 | `BREVO_SENDER_NAME` | Display name (optional) |
-| `BREVO_INTERNAL_TO` or `BREVO_ENQUIRY_TO` | Internal enquiry inbox (comma-separated allowed; default fallback is `vaheed.2000@gmail.com`) |
+| `BREVO_INTERNAL_TO` or `BREVO_ENQUIRY_TO` | Internal enquiry inbox (use `info@nexpertsedutech.com`) |
 | `BREVO_ENQUIRY_SECRET` | Must match `secret` in `js/enquiry-config.js` if you use server-side verification |
 | `BREVO_ALLOWED_ORIGINS` | CORS origin(s); use `*` or your site origin |
-| `APPS_SCRIPT_ENQUIRY_URL` | Optional; same Google Apps Script web app URL as in `enquiry-config.js` for sheet logging |
+| `APPS_SCRIPT_ENQUIRY_URL` | Optional; EduTech Google Apps Script only |
 | `APPS_SCRIPT_ENQUIRY_SECRET` | Optional; aligns with Apps Script if used |
-| `NEXPERTS_PUBLIC_SITE_URL` | Optional; reserved for other server logic (enquiry **email buttons** always use `https://www.nexpertsacademy.com` unless overridden below) |
-| `NEXPERTS_EMAIL_SITE_URL` | Optional; override base URL for **all public links inside Brevo emails** (defaults to `https://www.nexpertsacademy.com` so preview/Netlify hosts never appear in student or lead mail) |
+| `NEXPERTS_PUBLIC_SITE_URL` | Optional; reserved for other server logic (enquiry **email buttons** always use `https://www.nexpertsedutech.com` unless overridden below) |
+| `NEXPERTS_EMAIL_SITE_URL` | Optional; override base URL for **all public links inside Brevo emails** (defaults to `https://www.nexpertsedutech.com`) |
 | `NEXPERTS_LEADS_SHEET_URL` | Optional; sheet URL shown in internal emails |
-| `ADMIN_USER` | **Same username** you use to sign in at `/admin/` (e.g. `admin`) — set for **Production** (and Preview if you use preview URLs) |
-| `ADMIN_PASS` | **Same password** you use to sign in at `/admin/` (e.g. `123`) — mark **Encrypted** |
+| `NEXPERTS_GA4_ID` | Optional until EduTech GA4 exists (`config/ga4.json` also works) |
+| `NEXPERTS_GSC_VERIFICATION` | Optional GSC meta token(s), comma-separated |
+| `ADMIN_USER` | **Same username** you use to sign in at `/admin/` |
+| `ADMIN_PASS` | **Same password** you use to sign in at `/admin/` — mark **Encrypted** |
 
 Mark secrets **Encrypted** in the dashboard. After changing these values, **redeploy** so Functions see the new credentials. If they are missing, the API falls back to `admin` / `123`.
 
@@ -95,7 +100,7 @@ brevoEndpoint: "/.netlify/functions/enquiry-brevo",
 
 ## 6. Custom domain
 
-In the Pages project → **Custom domains**, attach `www.nexpertsacademy.com` (or your host). Follow Cloudflare DNS prompts. HTTPS is automatic on Cloudflare.
+In the Pages project → **Custom domains**, attach `www.nexpertsedutech.com` (or your host). Follow Cloudflare DNS prompts. HTTPS is automatic on Cloudflare.
 
 ## 7. Local checks (optional)
 

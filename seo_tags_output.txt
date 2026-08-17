@@ -1,1241 +1,947 @@
-https://www.nexpertsacademy.com/
-<title>Nexperts Academy | IT Training in Malaysia</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers IT certification training in Malaysia for AWS, Cisco, CEH, Azure, Data Science, and Cybersecurity courses.">
-<meta property="og:title" content="Nexperts Academy | IT Training in Malaysia">
-<meta property="og:description" content="Nexperts Academy offers IT certification training in Malaysia for AWS, Cisco, CEH, Azure, Data Science, and Cybersecurity courses.">
+https://www.nexpertsedutech.com/
+<title>Nexperts EduTech | IT Training in the United States</title>
+<meta name="description" content="Nexperts EduTech offers IT certification training in the United States for AWS, Cisco, CEH, Azure, Data Science, and Cybersecurity courses.">
+<meta property="og:title" content="Nexperts EduTech | IT Training in the United States">
+<meta property="og:description" content="Nexperts EduTech offers IT certification training in the United States for AWS, Cisco, CEH, Azure, Data Science, and Cybersecurity courses.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna, cisco, azure, python, data science, networking,web development,frontend,ccnp,sql,Networking Course Malaysia,Computer Networking Course,It Training">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna, cisco, azure, python, data science, networking,web development,frontend,ccnp,sql,Networking Course USA,Computer Networking Course,It Training">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nexperts Academy | IT Training in Malaysia">
-<meta name="twitter:description" content="Nexperts Academy offers IT certification training in Malaysia for AWS, Cisco, CEH, Azure, Data Science, and Cybersecurity courses.">
+<meta name="twitter:title" content="Nexperts EduTech | IT Training in the United States">
+<meta name="twitter:description" content="Nexperts EduTech offers IT certification training in the United States for AWS, Cisco, CEH, Azure, Data Science, and Cybersecurity courses.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/">
+<link rel="canonical" href="https://www.nexpertsedutech.com/">
 
 
-https://www.nexpertsacademy.com/ccna
-<title>Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
-<meta property="og:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+https://www.nexpertsedutech.com/ccna
+<title>Cisco Training Institute United States Cisco Certifications | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta property="og:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/ccna">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/ccna">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta name="twitter:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/ccna">
+<link rel="canonical" href="https://www.nexpertsedutech.com/ccna">
 
 
-https://www.nexpertsacademy.com/ceh
-<title>Certified Ethical Hacker (CEH) | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers Ethical Hacking training by best trainers. EC Council designed the CEH course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
-<meta property="og:title" content="Certified Ethical Hacker (CEH) | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy offers Ethical Hacking training by best trainers. EC Council designed the CEH course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+https://www.nexpertsedutech.com/ceh
+<title>Certified Ethical Hacker (CEH) | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech offers Ethical Hacking training by best trainers. EC Council designed the CEH course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta property="og:title" content="Certified Ethical Hacker (CEH) | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech offers Ethical Hacking training by best trainers. EC Council designed the CEH course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/ceh">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/ceh">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Certified Ethical Hacker (CEH) | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy offers Ethical Hacking training by best trainers. EC Council designed the CEH course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta name="twitter:title" content="Certified Ethical Hacker (CEH) | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech offers Ethical Hacking training by best trainers. EC Council designed the CEH course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/ceh">
+<link rel="canonical" href="https://www.nexpertsedutech.com/ceh">
 
 
-https://www.nexpertsacademy.com/cissp
-<title>Certified Information Systems Security Professional (CISSP) | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
+https://www.nexpertsedutech.com/cissp
+<title>Certified Information Systems Security Professional (CISSP) | Nexperts EduTech</title>
 <meta name="description" content="Certified Information Systems Security Professional (CISSP) training ">
-<meta property="og:title" content="Certified Information Systems Security Professional (CISSP) | Nexperts Academy">
+<meta property="og:title" content="Certified Information Systems Security Professional (CISSP) | Nexperts EduTech">
 <meta property="og:description" content="Certified Information Systems Security Professional (CISSP) training ">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/cissp">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/cissp">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Certified Information Systems Security Professional (CISSP) | Nexperts Academy">
+<meta name="twitter:title" content="Certified Information Systems Security Professional (CISSP) | Nexperts EduTech">
 <meta name="twitter:description" content="Certified Information Systems Security Professional (CISSP) training ">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/cissp">
+<link rel="canonical" href="https://www.nexpertsedutech.com/cissp">
 
 
-https://www.nexpertsacademy.com/ecih
+https://www.nexpertsedutech.com/ecih
 <title>EC-Council Certified Instance Handler Certification</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
 <meta name="description" content="EC-Council Certified Instance Handler Certification">
 <meta property="og:title" content="EC-Council Certified Instance Handler Certification">
 <meta property="og:description" content="EC-Council Certified Instance Handler Certification">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/ecih">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/ecih">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="EC-Council Certified Instance Handler Certification">
 <meta name="twitter:description" content="EC-Council Certified Instance Handler Certification">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/ecih">
+<link rel="canonical" href="https://www.nexpertsedutech.com/ecih">
 
 
-https://www.nexpertsacademy.com/aws-certified-solutions-architect
-<title>Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
-<meta property="og:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+https://www.nexpertsedutech.com/aws-certified-solutions-architect
+<title>Cisco Training Institute United States Cisco Certifications | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta property="og:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/aws-certified-solutions-architect">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/aws-certified-solutions-architect">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta name="twitter:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/aws-certified-solutions-architect">
+<link rel="canonical" href="https://www.nexpertsedutech.com/aws-certified-solutions-architect">
 
 
-https://www.nexpertsacademy.com/aws-cloud-practitioner
-<title>AWS Cloud Practitioner Essentials Training | AWS Certification | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Learn cloud computing with AWS Cloud Practitioner Essentials training at Nexperts Academy. Prepare for AWS CLF-C02 certification with expert instructors.">
-<meta property="og:title" content="AWS Cloud Practitioner Essentials Training | AWS Certification | Nexperts Academy">
-<meta property="og:description" content="Learn cloud computing with AWS Cloud Practitioner Essentials training at Nexperts Academy. Prepare for AWS CLF-C02 certification with expert instructors.">
+https://www.nexpertsedutech.com/aws-cloud-practitioner
+<title>AWS Cloud Practitioner Essentials Training | AWS Certification | Nexperts EduTech</title>
+<meta name="description" content="Learn cloud computing with AWS Cloud Practitioner Essentials training at Nexperts EduTech. Prepare for AWS CLF-C02 certification with expert instructors.">
+<meta property="og:title" content="AWS Cloud Practitioner Essentials Training | AWS Certification | Nexperts EduTech">
+<meta property="og:description" content="Learn cloud computing with AWS Cloud Practitioner Essentials training at Nexperts EduTech. Prepare for AWS CLF-C02 certification with expert instructors.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/aws-cloud-practitioner">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/aws-cloud-practitioner">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AWS Cloud Practitioner Essentials Training | AWS Certification | Nexperts Academy">
-<meta name="twitter:description" content="Learn cloud computing with AWS Cloud Practitioner Essentials training at Nexperts Academy. Prepare for AWS CLF-C02 certification with expert instructors.">
+<meta name="twitter:title" content="AWS Cloud Practitioner Essentials Training | AWS Certification | Nexperts EduTech">
+<meta name="twitter:description" content="Learn cloud computing with AWS Cloud Practitioner Essentials training at Nexperts EduTech. Prepare for AWS CLF-C02 certification with expert instructors.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/aws-cloud-practitioner">
+<link rel="canonical" href="https://www.nexpertsedutech.com/aws-cloud-practitioner">
 
 
-https://www.nexpertsacademy.com/aws-dataengineer-associate
-<title>AWS Data Engineer Associate Certification Training | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Learn to design scalable data pipelines with AWS Data Engineer Associate training at Nexperts Academy. Build skills in big data processing and cloud analytics.">
-<meta property="og:title" content="AWS Data Engineer Associate Certification Training | Nexperts Academy">
-<meta property="og:description" content="Learn to design scalable data pipelines with AWS Data Engineer Associate training at Nexperts Academy. Build skills in big data processing and cloud analytics.">
+https://www.nexpertsedutech.com/aws-dataengineer-associate
+<title>AWS Data Engineer Associate Certification Training | Nexperts EduTech</title>
+<meta name="description" content="Learn to design scalable data pipelines with AWS Data Engineer Associate training at Nexperts EduTech. Build skills in big data processing and cloud analytics.">
+<meta property="og:title" content="AWS Data Engineer Associate Certification Training | Nexperts EduTech">
+<meta property="og:description" content="Learn to design scalable data pipelines with AWS Data Engineer Associate training at Nexperts EduTech. Build skills in big data processing and cloud analytics.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/aws-dataengineer-associate">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/aws-dataengineer-associate">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AWS Data Engineer Associate Certification Training | Nexperts Academy">
-<meta name="twitter:description" content="Learn to design scalable data pipelines with AWS Data Engineer Associate training at Nexperts Academy. Build skills in big data processing and cloud analytics.">
+<meta name="twitter:title" content="AWS Data Engineer Associate Certification Training | Nexperts EduTech">
+<meta name="twitter:description" content="Learn to design scalable data pipelines with AWS Data Engineer Associate training at Nexperts EduTech. Build skills in big data processing and cloud analytics.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/aws-dataengineer-associate">
+<link rel="canonical" href="https://www.nexpertsedutech.com/aws-dataengineer-associate">
 
 
-https://www.nexpertsacademy.com/aws-advanced
-<title>AWS Advanced Architecting, Migration &amp; Serverless Training | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Master AWS advanced architecture, migration strategies, and serverless applications with expert training at Nexperts Academy.">
-<meta property="og:title" content="AWS Advanced Architecting, Migration &amp; Serverless Training | Nexperts Academy">
-<meta property="og:description" content="Master AWS advanced architecture, migration strategies, and serverless applications with expert training at Nexperts Academy.">
+https://www.nexpertsedutech.com/aws-advanced
+<title>AWS Advanced Architecting, Migration &amp; Serverless Training | Nexperts EduTech</title>
+<meta name="description" content="Master AWS advanced architecture, migration strategies, and serverless applications with expert training at Nexperts EduTech.">
+<meta property="og:title" content="AWS Advanced Architecting, Migration &amp; Serverless Training | Nexperts EduTech">
+<meta property="og:description" content="Master AWS advanced architecture, migration strategies, and serverless applications with expert training at Nexperts EduTech.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/aws-advanced">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/aws-advanced">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AWS Advanced Architecting, Migration &amp; Serverless Training | Nexperts Academy">
-<meta name="twitter:description" content="Master AWS advanced architecture, migration strategies, and serverless applications with expert training at Nexperts Academy.">
+<meta name="twitter:title" content="AWS Advanced Architecting, Migration &amp; Serverless Training | Nexperts EduTech">
+<meta name="twitter:description" content="Master AWS advanced architecture, migration strategies, and serverless applications with expert training at Nexperts EduTech.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/aws-advanced">
+<link rel="canonical" href="https://www.nexpertsedutech.com/aws-advanced">
 
 
-https://www.nexpertsacademy.com/azure-fundamentals
-<title>AZ900: Microsoft Azure Fundamentals | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
+https://www.nexpertsedutech.com/azure-fundamentals
+<title>AZ900: Microsoft Azure Fundamentals | Nexperts EduTech</title>
 <meta name="description" content="This Azure Fundamentals course will give you the knowledge necessary to evaluate Microsoft Azure solutions. You'll also learn how to describe and create Azure Web Apps.">
-<meta property="og:title" content="AZ900: Microsoft Azure Fundamentals | Nexperts Academy">
+<meta property="og:title" content="AZ900: Microsoft Azure Fundamentals | Nexperts EduTech">
 <meta property="og:description" content="This Azure Fundamentals course will give you the knowledge necessary to evaluate Microsoft Azure solutions. You'll also learn how to describe and create Azure Web Apps.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/azure-fundamentals">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/azure-fundamentals">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AZ900: Microsoft Azure Fundamentals | Nexperts Academy">
+<meta name="twitter:title" content="AZ900: Microsoft Azure Fundamentals | Nexperts EduTech">
 <meta name="twitter:description" content="This Azure Fundamentals course will give you the knowledge necessary to evaluate Microsoft Azure solutions. You'll also learn how to describe and create Azure Web Apps.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/azure-fundamentals">
+<link rel="canonical" href="https://www.nexpertsedutech.com/azure-fundamentals">
 
 
-https://www.nexpertsacademy.com/microsoft-certified-azure-administrator
-<title>Microsoft Certified Azure Administrator | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
+https://www.nexpertsedutech.com/microsoft-certified-azure-administrator
+<title>Microsoft Certified Azure Administrator | Nexperts EduTech</title>
 <meta name="description" content="This learning path will help learners begin their preparation for the Microsoft azure admin (az-104) certification exam.">
-<meta property="og:title" content="Microsoft Certified Azure Administrator | Nexperts Academy">
+<meta property="og:title" content="Microsoft Certified Azure Administrator | Nexperts EduTech">
 <meta property="og:description" content="This learning path will help learners begin their preparation for the Microsoft azure admin (az-104) certification exam.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/microsoft-certified-azure-administrator">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/microsoft-certified-azure-administrator">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Microsoft Certified Azure Administrator | Nexperts Academy">
+<meta name="twitter:title" content="Microsoft Certified Azure Administrator | Nexperts EduTech">
 <meta name="twitter:description" content="This learning path will help learners begin their preparation for the Microsoft azure admin (az-104) certification exam.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/microsoft-certified-azure-administrator">
+<link rel="canonical" href="https://www.nexpertsedutech.com/microsoft-certified-azure-administrator">
 
 
-https://www.nexpertsacademy.com/azure-sc900
-<title>Azure Security Fundamentals (SC-900) Certification Training | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Learn cybersecurity and cloud security concepts with SC-900 training at Nexperts Academy. Prepare for Microsoft Azure Security Fundamentals certification.">
-<meta property="og:title" content="Azure Security Fundamentals (SC-900) Certification Training | Nexperts Academy">
-<meta property="og:description" content="Learn cybersecurity and cloud security concepts with SC-900 training at Nexperts Academy. Prepare for Microsoft Azure Security Fundamentals certification.">
+https://www.nexpertsedutech.com/azure-sc900
+<title>Azure Security Fundamentals (SC-900) Certification Training | Nexperts EduTech</title>
+<meta name="description" content="Learn cybersecurity and cloud security concepts with SC-900 training at Nexperts EduTech. Prepare for Microsoft Azure Security Fundamentals certification.">
+<meta property="og:title" content="Azure Security Fundamentals (SC-900) Certification Training | Nexperts EduTech">
+<meta property="og:description" content="Learn cybersecurity and cloud security concepts with SC-900 training at Nexperts EduTech. Prepare for Microsoft Azure Security Fundamentals certification.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/azure-sc900">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/azure-sc900">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Azure Security Fundamentals (SC-900) Certification Training | Nexperts Academy">
-<meta name="twitter:description" content="Learn cybersecurity and cloud security concepts with SC-900 training at Nexperts Academy. Prepare for Microsoft Azure Security Fundamentals certification.">
+<meta name="twitter:title" content="Azure Security Fundamentals (SC-900) Certification Training | Nexperts EduTech">
+<meta name="twitter:description" content="Learn cybersecurity and cloud security concepts with SC-900 training at Nexperts EduTech. Prepare for Microsoft Azure Security Fundamentals certification.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/azure-sc900">
+<link rel="canonical" href="https://www.nexpertsedutech.com/azure-sc900">
 
 
-https://www.nexpertsacademy.com/azure-dp900
-<title>Azure Data Fundamentals (DP-900) Certification Training | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Learn core data concepts and Azure data services with DP-900 training at Nexperts Academy. Build your foundation in cloud data and analytics with Microsoft certification.">
-<meta property="og:title" content="Azure Data Fundamentals (DP-900) Certification Training | Nexperts Academy">
-<meta property="og:description" content="Learn core data concepts and Azure data services with DP-900 training at Nexperts Academy. Build your foundation in cloud data and analytics with Microsoft certification.">
+https://www.nexpertsedutech.com/azure-dp900
+<title>Azure Data Fundamentals (DP-900) Certification Training | Nexperts EduTech</title>
+<meta name="description" content="Learn core data concepts and Azure data services with DP-900 training at Nexperts EduTech. Build your foundation in cloud data and analytics with Microsoft certification.">
+<meta property="og:title" content="Azure Data Fundamentals (DP-900) Certification Training | Nexperts EduTech">
+<meta property="og:description" content="Learn core data concepts and Azure data services with DP-900 training at Nexperts EduTech. Build your foundation in cloud data and analytics with Microsoft certification.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/azure-dp900">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/azure-dp900">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Azure Data Fundamentals (DP-900) Certification Training | Nexperts Academy">
-<meta name="twitter:description" content="Learn core data concepts and Azure data services with DP-900 training at Nexperts Academy. Build your foundation in cloud data and analytics with Microsoft certification.">
+<meta name="twitter:title" content="Azure Data Fundamentals (DP-900) Certification Training | Nexperts EduTech">
+<meta name="twitter:description" content="Learn core data concepts and Azure data services with DP-900 training at Nexperts EduTech. Build your foundation in cloud data and analytics with Microsoft certification.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/azure-dp900">
+<link rel="canonical" href="https://www.nexpertsedutech.com/azure-dp900">
 
 
-https://www.nexpertsacademy.com/azure-ai900
-<title>Azure AI Fundamentals (AI-900) Certification Training | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Learn Artificial Intelligence with Microsoft Azure AI-900 training. Understand AI concepts, machine learning, NLP, and computer vision with expert training at Nexperts Academy.">
-<meta property="og:title" content="Azure AI Fundamentals (AI-900) Certification Training | Nexperts Academy">
-<meta property="og:description" content="Learn Artificial Intelligence with Microsoft Azure AI-900 training. Understand AI concepts, machine learning, NLP, and computer vision with expert training at Nexperts Academy.">
+https://www.nexpertsedutech.com/azure-ai900
+<title>Azure AI Fundamentals (AI-900) Certification Training | Nexperts EduTech</title>
+<meta name="description" content="Learn Artificial Intelligence with Microsoft Azure AI-900 training. Understand AI concepts, machine learning, NLP, and computer vision with expert training at Nexperts EduTech.">
+<meta property="og:title" content="Azure AI Fundamentals (AI-900) Certification Training | Nexperts EduTech">
+<meta property="og:description" content="Learn Artificial Intelligence with Microsoft Azure AI-900 training. Understand AI concepts, machine learning, NLP, and computer vision with expert training at Nexperts EduTech.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/azure-ai900">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/azure-ai900">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Azure AI Fundamentals (AI-900) Certification Training | Nexperts Academy">
-<meta name="twitter:description" content="Learn Artificial Intelligence with Microsoft Azure AI-900 training. Understand AI concepts, machine learning, NLP, and computer vision with expert training at Nexperts Academy.">
+<meta name="twitter:title" content="Azure AI Fundamentals (AI-900) Certification Training | Nexperts EduTech">
+<meta name="twitter:description" content="Learn Artificial Intelligence with Microsoft Azure AI-900 training. Understand AI concepts, machine learning, NLP, and computer vision with expert training at Nexperts EduTech.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/azure-ai900">
+<link rel="canonical" href="https://www.nexpertsedutech.com/azure-ai900">
 
 
-https://www.nexpertsacademy.com/microsoft-power-bi
-<title>Microsoft Power Bi Certification Training Course | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Power BI certification course in Malaysia helps you learn this BI tool's basic and advanced concepts. Become a certified developer with our Microsoft Power BI training.">
-<meta property="og:title" content="Microsoft Power Bi Certification Training Course | Nexperts Academy">
-<meta property="og:description" content="Power BI certification course in Malaysia helps you learn this BI tool's basic and advanced concepts. Become a certified developer with our Microsoft Power BI training.">
+https://www.nexpertsedutech.com/microsoft-power-bi
+<title>Microsoft Power Bi Certification Training Course | Nexperts EduTech</title>
+<meta name="description" content="Power BI certification course in the United States helps you learn this BI tool's basic and advanced concepts. Become a certified developer with our Microsoft Power BI training.">
+<meta property="og:title" content="Microsoft Power Bi Certification Training Course | Nexperts EduTech">
+<meta property="og:description" content="Power BI certification course in the United States helps you learn this BI tool's basic and advanced concepts. Become a certified developer with our Microsoft Power BI training.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/microsoft-power-bi">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/microsoft-power-bi">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Microsoft Power Bi Certification Training Course | Nexperts Academy">
-<meta name="twitter:description" content="Power BI certification course in Malaysia helps you learn this BI tool's basic and advanced concepts. Become a certified developer with our Microsoft Power BI training.">
+<meta name="twitter:title" content="Microsoft Power Bi Certification Training Course | Nexperts EduTech">
+<meta name="twitter:description" content="Power BI certification course in the United States helps you learn this BI tool's basic and advanced concepts. Become a certified developer with our Microsoft Power BI training.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/microsoft-power-bi">
+<link rel="canonical" href="https://www.nexpertsedutech.com/microsoft-power-bi">
 
 
-https://www.nexpertsacademy.com/artificial-intelligence-machine-learning
-<title>Artificial Intelligence &amp; Machine Learning course | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Explore our best online Artificial Intelligence and Machine Learning Courses.&nbsp;Nexperts Academy offers Artificial Intelligence and ML certificate courses from the best trainers ">
-<meta property="og:title" content="Artificial Intelligence &amp; Machine Learning course | Nexperts Academy">
-<meta property="og:description" content="Explore our best online Artificial Intelligence and Machine Learning Courses.&nbsp;Nexperts Academy offers Artificial Intelligence and ML certificate courses from the best trainers ">
+https://www.nexpertsedutech.com/artificial-intelligence-machine-learning
+<title>Artificial Intelligence &amp; Machine Learning course | Nexperts EduTech</title>
+<meta name="description" content="Explore our best online Artificial Intelligence and Machine Learning Courses.&nbsp;Nexperts EduTech offers Artificial Intelligence and ML certificate courses from the best trainers ">
+<meta property="og:title" content="Artificial Intelligence &amp; Machine Learning course | Nexperts EduTech">
+<meta property="og:description" content="Explore our best online Artificial Intelligence and Machine Learning Courses.&nbsp;Nexperts EduTech offers Artificial Intelligence and ML certificate courses from the best trainers ">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/artificial-intelligence-machine-learning">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/artificial-intelligence-machine-learning">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Artificial Intelligence &amp; Machine Learning course | Nexperts Academy">
-<meta name="twitter:description" content="Explore our best online Artificial Intelligence and Machine Learning Courses.&nbsp;Nexperts Academy offers Artificial Intelligence and ML certificate courses from the best trainers ">
+<meta name="twitter:title" content="Artificial Intelligence &amp; Machine Learning course | Nexperts EduTech">
+<meta name="twitter:description" content="Explore our best online Artificial Intelligence and Machine Learning Courses.&nbsp;Nexperts EduTech offers Artificial Intelligence and ML certificate courses from the best trainers ">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/artificial-intelligence-machine-learning">
+<link rel="canonical" href="https://www.nexpertsedutech.com/artificial-intelligence-machine-learning">
 
 
-https://www.nexpertsacademy.com/data-science-with-python
-<title>Data Science Courses with Python in Malaysia | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy is the best data science python training institute in Malaysia. Our data science with python training course covers all aspects of data analysis processes and data science.">
-<meta property="og:title" content="Data Science Courses with Python in Malaysia | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy is the best data science python training institute in Malaysia. Our data science with python training course covers all aspects of data analysis processes and data science.">
+https://www.nexpertsedutech.com/data-science-with-python
+<title>Data Science Courses with Python in the United States | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech is the best data science python training institute in the United States. Our data science with python training course covers all aspects of data analysis processes and data science.">
+<meta property="og:title" content="Data Science Courses with Python in the United States | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech is the best data science python training institute in the United States. Our data science with python training course covers all aspects of data analysis processes and data science.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/data-science-with-python">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/data-science-with-python">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Data Science Courses with Python in Malaysia | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy is the best data science python training institute in Malaysia. Our data science with python training course covers all aspects of data analysis processes and data science.">
+<meta name="twitter:title" content="Data Science Courses with Python in the United States | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech is the best data science python training institute in the United States. Our data science with python training course covers all aspects of data analysis processes and data science.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/data-science-with-python">
+<link rel="canonical" href="https://www.nexpertsedutech.com/data-science-with-python">
 
 
-https://www.nexpertsacademy.com/data-analytics-associate-with-python
-<title>Certified Data Analytics Associate Course with Python in Malaysia</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy is a prestigious big data analytics training institute run by engineers and experts in data analytics fields. Start this course, and grow your python skills.">
-<meta property="og:title" content="Certified Data Analytics Associate Course with Python in Malaysia">
-<meta property="og:description" content="Nexperts Academy is a prestigious big data analytics training institute run by engineers and experts in data analytics fields. Start this course, and grow your python skills.">
+https://www.nexpertsedutech.com/data-analytics-associate-with-python
+<title>Certified Data Analytics Associate Course with Python in the United States</title>
+<meta name="description" content="Nexperts EduTech is a prestigious big data analytics training institute run by engineers and experts in data analytics fields. Start this course, and grow your python skills.">
+<meta property="og:title" content="Certified Data Analytics Associate Course with Python in the United States">
+<meta property="og:description" content="Nexperts EduTech is a prestigious big data analytics training institute run by engineers and experts in data analytics fields. Start this course, and grow your python skills.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/data-analytics-associate-with-python">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/data-analytics-associate-with-python">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Certified Data Analytics Associate Course with Python in Malaysia">
-<meta name="twitter:description" content="Nexperts Academy is a prestigious big data analytics training institute run by engineers and experts in data analytics fields. Start this course, and grow your python skills.">
+<meta name="twitter:title" content="Certified Data Analytics Associate Course with Python in the United States">
+<meta name="twitter:description" content="Nexperts EduTech is a prestigious big data analytics training institute run by engineers and experts in data analytics fields. Start this course, and grow your python skills.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/data-analytics-associate-with-python">
+<link rel="canonical" href="https://www.nexpertsedutech.com/data-analytics-associate-with-python">
 
 
-https://www.nexpertsacademy.com/python-bootcamp
-<title>Python Bootcamp Certification Training  | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy is a premier and reputable python bootcamp training institute in Malaysia.  We offer high-end training courses programming from experienced teachers. Visit now!">
-<meta property="og:title" content="Python Bootcamp Certification Training  | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy is a premier and reputable python bootcamp training institute in Malaysia.  We offer high-end training courses programming from experienced teachers. Visit now!">
+https://www.nexpertsedutech.com/python-bootcamp
+<title>Python Bootcamp Certification Training  | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech is a premier and reputable python bootcamp training institute in the United States.  We offer high-end training courses programming from experienced teachers. Visit now!">
+<meta property="og:title" content="Python Bootcamp Certification Training  | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech is a premier and reputable python bootcamp training institute in the United States.  We offer high-end training courses programming from experienced teachers. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/python-bootcamp">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/python-bootcamp">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Python Bootcamp Certification Training  | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy is a premier and reputable python bootcamp training institute in Malaysia.  We offer high-end training courses programming from experienced teachers. Visit now!">
+<meta name="twitter:title" content="Python Bootcamp Certification Training  | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech is a premier and reputable python bootcamp training institute in the United States.  We offer high-end training courses programming from experienced teachers. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/python-bootcamp">
+<link rel="canonical" href="https://www.nexpertsedutech.com/python-bootcamp">
 
 
-https://www.nexpertsacademy.com/ccnp-encor
+https://www.nexpertsedutech.com/ccnp-encor
 <title>CCNP Training Course | Learn Online Today | NexpertsAcademy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
 <meta name="description" content="The&nbsp;CCNP&nbsp;Enterprise&nbsp;certification&nbsp;has been a highly respected&nbsp;certification it will help you gain the knowledge, practice the skills, earn the&nbsp;certifications&nbsp;that you need to get the job of your dreams">
 <meta property="og:title" content="CCNP Training Course | Learn Online Today | NexpertsAcademy">
 <meta property="og:description" content="The&nbsp;CCNP&nbsp;Enterprise&nbsp;certification&nbsp;has been a highly respected&nbsp;certification it will help you gain the knowledge, practice the skills, earn the&nbsp;certifications&nbsp;that you need to get the job of your dreams">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/ccnp-encor">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/ccnp-encor">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="CCNP Training Course | Learn Online Today | NexpertsAcademy">
 <meta name="twitter:description" content="The&nbsp;CCNP&nbsp;Enterprise&nbsp;certification&nbsp;has been a highly respected&nbsp;certification it will help you gain the knowledge, practice the skills, earn the&nbsp;certifications&nbsp;that you need to get the job of your dreams">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/ccnp-encor">
+<link rel="canonical" href="https://www.nexpertsedutech.com/ccnp-encor">
 
 
-https://www.nexpertsacademy.com/cisco-scor
-<title>Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the Cisco SCOR 350-701 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
-<meta property="og:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the Cisco SCOR 350-701 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+https://www.nexpertsedutech.com/cisco-scor
+<title>Cisco Training Institute United States Cisco Certifications | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the Cisco SCOR 350-701 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta property="og:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the Cisco SCOR 350-701 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/cisco-scor">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/cisco-scor">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the Cisco SCOR 350-701 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta name="twitter:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the Cisco SCOR 350-701 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/cisco-scor">
+<link rel="canonical" href="https://www.nexpertsedutech.com/cisco-scor">
 
 
-https://www.nexpertsacademy.com/cisco-spcor
-<title>Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the Cisco SPCOR 350-501 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
-<meta property="og:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the Cisco SPCOR 350-501 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+https://www.nexpertsedutech.com/cisco-spcor
+<title>Cisco Training Institute United States Cisco Certifications | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the Cisco SPCOR 350-501 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta property="og:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the Cisco SPCOR 350-501 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/cisco-spcor">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/cisco-spcor">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the Cisco SPCOR 350-501 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta name="twitter:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the Cisco SPCOR 350-501 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/cisco-spcor">
+<link rel="canonical" href="https://www.nexpertsedutech.com/cisco-spcor">
 
 
-https://www.nexpertsacademy.com/cisco-dccor
-<title>Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the Cisco DCCOR 350-601 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
-<meta property="og:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the Cisco DCCOR 350-601 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+https://www.nexpertsedutech.com/cisco-dccor
+<title>Cisco Training Institute United States Cisco Certifications | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the Cisco DCCOR 350-601 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta property="og:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the Cisco DCCOR 350-601 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/cisco-dccor">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/cisco-dccor">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the Cisco DCCOR 350-601 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta name="twitter:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the Cisco DCCOR 350-601 certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/cisco-dccor">
+<link rel="canonical" href="https://www.nexpertsedutech.com/cisco-dccor">
 
 
-https://www.nexpertsacademy.com/sdwan
-<title>SD WAN Training and Certification SD WAN Course Malaysia | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
+https://www.nexpertsedutech.com/sdwan
+<title>SD WAN Training and Certification SD WAN Course USA | Nexperts EduTech</title>
 <meta name="description" content="Here’s a road-map to the SDWAN certification which covers the entire certification journey including eligibility requirements, and course benefits">
-<meta property="og:title" content="SD WAN Training and Certification SD WAN Course Malaysia | Nexperts Academy">
+<meta property="og:title" content="SD WAN Training and Certification SD WAN Course USA | Nexperts EduTech">
 <meta property="og:description" content="Here’s a road-map to the SDWAN certification which covers the entire certification journey including eligibility requirements, and course benefits">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/sdwan">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/sdwan">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SD WAN Training and Certification SD WAN Course Malaysia | Nexperts Academy">
+<meta name="twitter:title" content="SD WAN Training and Certification SD WAN Course USA | Nexperts EduTech">
 <meta name="twitter:description" content="Here’s a road-map to the SDWAN certification which covers the entire certification journey including eligibility requirements, and course benefits">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/sdwan">
+<link rel="canonical" href="https://www.nexpertsedutech.com/sdwan">
 
 
-https://www.nexpertsacademy.com/cisco-certified-devnet-associate
-<title>Cisco Certified DevNet Associate Malaysia | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
+https://www.nexpertsedutech.com/cisco-certified-devnet-associate
+<title>Cisco Certified DevNet Associate United States | Nexperts EduTech</title>
 <meta name="description" content="Here’s a road-map to the Cisco Certified DevNet Associate certification which covers the entire certification journey including eligibility requirements, and course benefits">
-<meta property="og:title" content="Cisco Certified DevNet Associate Malaysia | Nexperts Academy">
+<meta property="og:title" content="Cisco Certified DevNet Associate United States | Nexperts EduTech">
 <meta property="og:description" content="Here’s a road-map to the Cisco Certified DevNet Associate certification which covers the entire certification journey including eligibility requirements, and course benefits">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/cisco-certified-devnet-associate">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/cisco-certified-devnet-associate">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cisco Certified DevNet Associate Malaysia | Nexperts Academy">
+<meta name="twitter:title" content="Cisco Certified DevNet Associate United States | Nexperts EduTech">
 <meta name="twitter:description" content="Here’s a road-map to the Cisco Certified DevNet Associate certification which covers the entire certification journey including eligibility requirements, and course benefits">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/cisco-certified-devnet-associate">
+<link rel="canonical" href="https://www.nexpertsedutech.com/cisco-certified-devnet-associate">
 
 
-https://www.nexpertsacademy.com/itil5-foundation-certification
-<title>ITIL® 5 Foundation Certification Training | ITSM Course – Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Enroll in ITIL® 5 Foundation certification training at Nexperts Academy. Learn modern IT service management with expert-led, exam-focused training.">
-<meta property="og:title" content="ITIL® 5 Foundation Certification Training | ITSM Course – Nexperts Academy">
-<meta property="og:description" content="Enroll in ITIL® 5 Foundation certification training at Nexperts Academy. Learn modern IT service management with expert-led, exam-focused training.">
+https://www.nexpertsedutech.com/itil5-foundation-certification
+<title>ITIL® 5 Foundation Certification Training | ITSM Course – Nexperts EduTech</title>
+<meta name="description" content="Enroll in ITIL® 5 Foundation certification training at Nexperts EduTech. Learn modern IT service management with expert-led, exam-focused training.">
+<meta property="og:title" content="ITIL® 5 Foundation Certification Training | ITSM Course – Nexperts EduTech">
+<meta property="og:description" content="Enroll in ITIL® 5 Foundation certification training at Nexperts EduTech. Learn modern IT service management with expert-led, exam-focused training.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/itil5-foundation-certification">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/itil5-foundation-certification">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ITIL® 5 Foundation Certification Training | ITSM Course – Nexperts Academy">
-<meta name="twitter:description" content="Enroll in ITIL® 5 Foundation certification training at Nexperts Academy. Learn modern IT service management with expert-led, exam-focused training.">
+<meta name="twitter:title" content="ITIL® 5 Foundation Certification Training | ITSM Course – Nexperts EduTech">
+<meta name="twitter:description" content="Enroll in ITIL® 5 Foundation certification training at Nexperts EduTech. Learn modern IT service management with expert-led, exam-focused training.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/itil5-foundation-certification">
+<link rel="canonical" href="https://www.nexpertsedutech.com/itil5-foundation-certification">
 
 
-https://www.nexpertsacademy.com/prince2-certification
-<title>PRINCE2® Certification Training | Foundation &amp; Practitioner – Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Enroll in PRINCE2® Foundation &amp; Practitioner certification training at Nexperts Academy. Learn globally recognised project management methodology with expert-led training.">
-<meta property="og:title" content="PRINCE2® Certification Training | Foundation &amp; Practitioner – Nexperts Academy">
-<meta property="og:description" content="Enroll in PRINCE2® Foundation &amp; Practitioner certification training at Nexperts Academy. Learn globally recognised project management methodology with expert-led training.">
+https://www.nexpertsedutech.com/prince2-certification
+<title>PRINCE2® Certification Training | Foundation &amp; Practitioner – Nexperts EduTech</title>
+<meta name="description" content="Enroll in PRINCE2® Foundation &amp; Practitioner certification training at Nexperts EduTech. Learn globally recognised project management methodology with expert-led training.">
+<meta property="og:title" content="PRINCE2® Certification Training | Foundation &amp; Practitioner – Nexperts EduTech">
+<meta property="og:description" content="Enroll in PRINCE2® Foundation &amp; Practitioner certification training at Nexperts EduTech. Learn globally recognised project management methodology with expert-led training.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/prince2-certification">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/prince2-certification">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PRINCE2® Certification Training | Foundation &amp; Practitioner – Nexperts Academy">
-<meta name="twitter:description" content="Enroll in PRINCE2® Foundation &amp; Practitioner certification training at Nexperts Academy. Learn globally recognised project management methodology with expert-led training.">
+<meta name="twitter:title" content="PRINCE2® Certification Training | Foundation &amp; Practitioner – Nexperts EduTech">
+<meta name="twitter:description" content="Enroll in PRINCE2® Foundation &amp; Practitioner certification training at Nexperts EduTech. Learn globally recognised project management methodology with expert-led training.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/prince2-certification">
+<link rel="canonical" href="https://www.nexpertsedutech.com/prince2-certification">
 
 
-https://www.nexpertsacademy.com/devops-fundamentals
-<title>DevOps Fundamentals Training | Learn DevOps for Beginners | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Learn DevOps fundamentals with hands-on training at Nexperts Academy. Understand CI/CD, automation, DevOps tools, and modern software delivery practices.">
-<meta property="og:title" content="DevOps Fundamentals Training | Learn DevOps for Beginners | Nexperts Academy">
-<meta property="og:description" content="Learn DevOps fundamentals with hands-on training at Nexperts Academy. Understand CI/CD, automation, DevOps tools, and modern software delivery practices.">
+https://www.nexpertsedutech.com/devops-fundamentals
+<title>DevOps Fundamentals Training | Learn DevOps for Beginners | Nexperts EduTech</title>
+<meta name="description" content="Learn DevOps fundamentals with hands-on training at Nexperts EduTech. Understand CI/CD, automation, DevOps tools, and modern software delivery practices.">
+<meta property="og:title" content="DevOps Fundamentals Training | Learn DevOps for Beginners | Nexperts EduTech">
+<meta property="og:description" content="Learn DevOps fundamentals with hands-on training at Nexperts EduTech. Understand CI/CD, automation, DevOps tools, and modern software delivery practices.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/devops-fundamentals">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/devops-fundamentals">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DevOps Fundamentals Training | Learn DevOps for Beginners | Nexperts Academy">
-<meta name="twitter:description" content="Learn DevOps fundamentals with hands-on training at Nexperts Academy. Understand CI/CD, automation, DevOps tools, and modern software delivery practices.">
+<meta name="twitter:title" content="DevOps Fundamentals Training | Learn DevOps for Beginners | Nexperts EduTech">
+<meta name="twitter:description" content="Learn DevOps fundamentals with hands-on training at Nexperts EduTech. Understand CI/CD, automation, DevOps tools, and modern software delivery practices.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/devops-fundamentals">
+<link rel="canonical" href="https://www.nexpertsedutech.com/devops-fundamentals">
 
 
-https://www.nexpertsacademy.com/microsoft-power-apps
-<title>Microsoft Power Apps | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
+https://www.nexpertsedutech.com/microsoft-power-apps
+<title>Microsoft Power Apps | Nexperts EduTech</title>
 <meta name="description" content="Microsoft Power Apps">
-<meta property="og:title" content="Microsoft Power Apps | Nexperts Academy">
+<meta property="og:title" content="Microsoft Power Apps | Nexperts EduTech">
 <meta property="og:description" content="Microsoft Power Apps">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/microsoft-power-apps">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/microsoft-power-apps">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Microsoft Power Apps | Nexperts Academy">
+<meta name="twitter:title" content="Microsoft Power Apps | Nexperts EduTech">
 <meta name="twitter:description" content="Microsoft Power Apps">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/microsoft-power-apps">
+<link rel="canonical" href="https://www.nexpertsedutech.com/microsoft-power-apps">
 
 
-https://www.nexpertsacademy.com/java-programming
-<title>Certified Java Programming | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
-<meta property="og:title" content="Certified Java Programming | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+https://www.nexpertsedutech.com/java-programming
+<title>Certified Java Programming | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta property="og:title" content="Certified Java Programming | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/java-programming">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/java-programming">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Certified Java Programming | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta name="twitter:title" content="Certified Java Programming | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/java-programming">
+<link rel="canonical" href="https://www.nexpertsedutech.com/java-programming">
 
 
-https://www.nexpertsacademy.com/full-stack-web-development
-<title>Get Full Stack Developer Course in Malaysia | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers you guidance in full stack developer course, including crafting your elevator pitch, and communication tips and provides you with a range of job openings. Visit now!">
-<meta property="og:title" content="Get Full Stack Developer Course in Malaysia | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy offers you guidance in full stack developer course, including crafting your elevator pitch, and communication tips and provides you with a range of job openings. Visit now!">
+https://www.nexpertsedutech.com/full-stack-web-development
+<title>Get Full Stack Developer Course in the United States | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech offers you guidance in full stack developer course, including crafting your elevator pitch, and communication tips and provides you with a range of job openings. Visit now!">
+<meta property="og:title" content="Get Full Stack Developer Course in the United States | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech offers you guidance in full stack developer course, including crafting your elevator pitch, and communication tips and provides you with a range of job openings. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/full-stack-web-development">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/full-stack-web-development">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Get Full Stack Developer Course in Malaysia | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy offers you guidance in full stack developer course, including crafting your elevator pitch, and communication tips and provides you with a range of job openings. Visit now!">
+<meta name="twitter:title" content="Get Full Stack Developer Course in the United States | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech offers you guidance in full stack developer course, including crafting your elevator pitch, and communication tips and provides you with a range of job openings. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/full-stack-web-development">
+<link rel="canonical" href="https://www.nexpertsedutech.com/full-stack-web-development">
 
 
-https://www.nexpertsacademy.com/digitalmarketing
-<title>Digital Marketing Training Online in Malaysia | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Get digital marketing training in Malaysia at Nexperts Academy. Our best trainers are there to support you during training and post-training. Visit the site for more info.">
-<meta property="og:title" content="Digital Marketing Training Online in Malaysia | Nexperts Academy">
-<meta property="og:description" content="Get digital marketing training in Malaysia at Nexperts Academy. Our best trainers are there to support you during training and post-training. Visit the site for more info.">
+https://www.nexpertsedutech.com/digitalmarketing
+<title>Digital Marketing Training Online in the United States | Nexperts EduTech</title>
+<meta name="description" content="Get digital marketing training in the United States at Nexperts EduTech. Our best trainers are there to support you during training and post-training. Visit the site for more info.">
+<meta property="og:title" content="Digital Marketing Training Online in the United States | Nexperts EduTech">
+<meta property="og:description" content="Get digital marketing training in the United States at Nexperts EduTech. Our best trainers are there to support you during training and post-training. Visit the site for more info.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/digitalmarketing">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/digitalmarketing">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Digital Marketing Training Online in Malaysia | Nexperts Academy">
-<meta name="twitter:description" content="Get digital marketing training in Malaysia at Nexperts Academy. Our best trainers are there to support you during training and post-training. Visit the site for more info.">
+<meta name="twitter:title" content="Digital Marketing Training Online in the United States | Nexperts EduTech">
+<meta name="twitter:description" content="Get digital marketing training in the United States at Nexperts EduTech. Our best trainers are there to support you during training and post-training. Visit the site for more info.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/digitalmarketing">
+<link rel="canonical" href="https://www.nexpertsedutech.com/digitalmarketing">
 
 
-https://www.nexpertsacademy.com/excel-basic
-<title>Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
-<meta property="og:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+https://www.nexpertsedutech.com/excel-basic
+<title>Cisco Training Institute United States Cisco Certifications | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta property="og:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/excel-basic">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/excel-basic">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta name="twitter:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/excel-basic">
+<link rel="canonical" href="https://www.nexpertsedutech.com/excel-basic">
 
 
-https://www.nexpertsacademy.com/copy-of-microsoft-excel-basic
-<title>Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
-<meta property="og:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+https://www.nexpertsedutech.com/copy-of-microsoft-excel-basic
+<title>Cisco Training Institute United States Cisco Certifications | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta property="og:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/copy-of-microsoft-excel-basic">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/copy-of-microsoft-excel-basic">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta name="twitter:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/copy-of-microsoft-excel-basic">
+<link rel="canonical" href="https://www.nexpertsedutech.com/copy-of-microsoft-excel-basic">
 
 
-https://www.nexpertsacademy.com/microsoft-excel-advanced
-<title>Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
-<meta property="og:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta property="og:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+https://www.nexpertsedutech.com/microsoft-excel-advanced
+<title>Cisco Training Institute United States Cisco Certifications | Nexperts EduTech</title>
+<meta name="description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta property="og:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta property="og:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/microsoft-excel-advanced">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/microsoft-excel-advanced">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cisco Training Institute Malaysia Cisco Certifications | Nexperts Academy">
-<meta name="twitter:description" content="Nexperts Academy offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
+<meta name="twitter:title" content="Cisco Training Institute United States Cisco Certifications | Nexperts EduTech">
+<meta name="twitter:description" content="Nexperts EduTech offers cisco certification training by best trainers. Cisco designed the ccna certification course excellently for workers involved in network implementation, migration &amp; support projects. Visit now!">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/microsoft-excel-advanced">
+<link rel="canonical" href="https://www.nexpertsedutech.com/microsoft-excel-advanced">
 
 
-https://www.nexpertsacademy.com/redhat-rhcsa-and-rhce-cert
-<title>Red Hat RHCSA &amp; RHCE Certification Training | Linux Training | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Master Linux system administration with RHCSA and RHCE training at Nexperts Academy. Learn Red Hat Enterprise Linux, automation with Ansible, and enterprise infrastructure management.">
-<meta property="og:title" content="Red Hat RHCSA &amp; RHCE Certification Training | Linux Training | Nexperts Academy">
-<meta property="og:description" content="Master Linux system administration with RHCSA and RHCE training at Nexperts Academy. Learn Red Hat Enterprise Linux, automation with Ansible, and enterprise infrastructure management.">
+https://www.nexpertsedutech.com/redhat-rhcsa-and-rhce-cert
+<title>Red Hat RHCSA &amp; RHCE Certification Training | Linux Training | Nexperts EduTech</title>
+<meta name="description" content="Master Linux system administration with RHCSA and RHCE training at Nexperts EduTech. Learn Red Hat Enterprise Linux, automation with Ansible, and enterprise infrastructure management.">
+<meta property="og:title" content="Red Hat RHCSA &amp; RHCE Certification Training | Linux Training | Nexperts EduTech">
+<meta property="og:description" content="Master Linux system administration with RHCSA and RHCE training at Nexperts EduTech. Learn Red Hat Enterprise Linux, automation with Ansible, and enterprise infrastructure management.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/redhat-rhcsa-and-rhce-cert">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/redhat-rhcsa-and-rhce-cert">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Red Hat RHCSA &amp; RHCE Certification Training | Linux Training | Nexperts Academy">
-<meta name="twitter:description" content="Master Linux system administration with RHCSA and RHCE training at Nexperts Academy. Learn Red Hat Enterprise Linux, automation with Ansible, and enterprise infrastructure management.">
+<meta name="twitter:title" content="Red Hat RHCSA &amp; RHCE Certification Training | Linux Training | Nexperts EduTech">
+<meta name="twitter:description" content="Master Linux system administration with RHCSA and RHCE training at Nexperts EduTech. Learn Red Hat Enterprise Linux, automation with Ansible, and enterprise infrastructure management.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/redhat-rhcsa-and-rhce-cert">
+<link rel="canonical" href="https://www.nexpertsedutech.com/redhat-rhcsa-and-rhce-cert">
 
 
-https://www.nexpertsacademy.com/network-security
-<title>Network Security Certification Courses Malaysia | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
+https://www.nexpertsedutech.com/network-security
+<title>Network Security Certification Courses United States | Nexperts EduTech</title>
 <meta name="description" content="We offer Network Security Online Training Courses with Certification, Introduction to Network Security, Modules,Introduction of Router, Firewalls etc.">
-<meta property="og:title" content="Network Security Certification Courses Malaysia | Nexperts Academy">
+<meta property="og:title" content="Network Security Certification Courses United States | Nexperts EduTech">
 <meta property="og:description" content="We offer Network Security Online Training Courses with Certification, Introduction to Network Security, Modules,Introduction of Router, Firewalls etc.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/network-security">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/network-security">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Network Security Certification Courses Malaysia | Nexperts Academy">
+<meta name="twitter:title" content="Network Security Certification Courses United States | Nexperts EduTech">
 <meta name="twitter:description" content="We offer Network Security Online Training Courses with Certification, Introduction to Network Security, Modules,Introduction of Router, Firewalls etc.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/network-security">
+<link rel="canonical" href="https://www.nexpertsedutech.com/network-security">
 
 
-https://www.nexpertsacademy.com/salesforce-admin-and-automation
-<title>Salesforce Admin &amp; Automation Training | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Learn Salesforce Admin and Automation from scratch. Master CRM, workflows, and business automation with expert training at Nexperts Academy.">
-<meta property="og:title" content="Salesforce Admin &amp; Automation Training | Nexperts Academy">
-<meta property="og:description" content="Learn Salesforce Admin and Automation from scratch. Master CRM, workflows, and business automation with expert training at Nexperts Academy.">
+https://www.nexpertsedutech.com/salesforce-admin-and-automation
+<title>Salesforce Admin &amp; Automation Training | Nexperts EduTech</title>
+<meta name="description" content="Learn Salesforce Admin and Automation from scratch. Master CRM, workflows, and business automation with expert training at Nexperts EduTech.">
+<meta property="og:title" content="Salesforce Admin &amp; Automation Training | Nexperts EduTech">
+<meta property="og:description" content="Learn Salesforce Admin and Automation from scratch. Master CRM, workflows, and business automation with expert training at Nexperts EduTech.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/salesforce-admin-and-automation">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/salesforce-admin-and-automation">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Salesforce Admin &amp; Automation Training | Nexperts Academy">
-<meta name="twitter:description" content="Learn Salesforce Admin and Automation from scratch. Master CRM, workflows, and business automation with expert training at Nexperts Academy.">
+<meta name="twitter:title" content="Salesforce Admin &amp; Automation Training | Nexperts EduTech">
+<meta name="twitter:description" content="Learn Salesforce Admin and Automation from scratch. Master CRM, workflows, and business automation with expert training at Nexperts EduTech.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/salesforce-admin-and-automation">
+<link rel="canonical" href="https://www.nexpertsedutech.com/salesforce-admin-and-automation">
 
 
-https://www.nexpertsacademy.com/servicenow-administration
-<title>ServiceNow Administration Fundamentals Training | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Learn ServiceNow Administration from scratch. Get hands-on training, real-time projects, and certification preparation with Nexperts Academy. Start your ITSM career today.">
-<meta property="og:title" content="ServiceNow Administration Fundamentals Training | Nexperts Academy">
-<meta property="og:description" content="Learn ServiceNow Administration from scratch. Get hands-on training, real-time projects, and certification preparation with Nexperts Academy. Start your ITSM career today.">
+https://www.nexpertsedutech.com/servicenow-administration
+<title>ServiceNow Administration Fundamentals Training | Nexperts EduTech</title>
+<meta name="description" content="Learn ServiceNow Administration from scratch. Get hands-on training, real-time projects, and certification preparation with Nexperts EduTech. Start your ITSM career today.">
+<meta property="og:title" content="ServiceNow Administration Fundamentals Training | Nexperts EduTech">
+<meta property="og:description" content="Learn ServiceNow Administration from scratch. Get hands-on training, real-time projects, and certification preparation with Nexperts EduTech. Start your ITSM career today.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/servicenow-administration">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/servicenow-administration">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ServiceNow Administration Fundamentals Training | Nexperts Academy">
-<meta name="twitter:description" content="Learn ServiceNow Administration from scratch. Get hands-on training, real-time projects, and certification preparation with Nexperts Academy. Start your ITSM career today.">
+<meta name="twitter:title" content="ServiceNow Administration Fundamentals Training | Nexperts EduTech">
+<meta name="twitter:description" content="Learn ServiceNow Administration from scratch. Get hands-on training, real-time projects, and certification preparation with Nexperts EduTech. Start your ITSM career today.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/servicenow-administration">
+<link rel="canonical" href="https://www.nexpertsedutech.com/servicenow-administration">
 
 
-https://www.nexpertsacademy.com/servicenow-platform
-<title>ServiceNow Platform Implementation Training | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Learn ServiceNow Platform Implementation with real-time projects. Master configuration, workflows, and deployment with expert training at Nexperts Academy.">
-<meta property="og:title" content="ServiceNow Platform Implementation Training | Nexperts Academy">
-<meta property="og:description" content="Learn ServiceNow Platform Implementation with real-time projects. Master configuration, workflows, and deployment with expert training at Nexperts Academy.">
+https://www.nexpertsedutech.com/servicenow-platform
+<title>ServiceNow Platform Implementation Training | Nexperts EduTech</title>
+<meta name="description" content="Learn ServiceNow Platform Implementation with real-time projects. Master configuration, workflows, and deployment with expert training at Nexperts EduTech.">
+<meta property="og:title" content="ServiceNow Platform Implementation Training | Nexperts EduTech">
+<meta property="og:description" content="Learn ServiceNow Platform Implementation with real-time projects. Master configuration, workflows, and deployment with expert training at Nexperts EduTech.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/servicenow-platform">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/servicenow-platform">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ServiceNow Platform Implementation Training | Nexperts Academy">
-<meta name="twitter:description" content="Learn ServiceNow Platform Implementation with real-time projects. Master configuration, workflows, and deployment with expert training at Nexperts Academy.">
+<meta name="twitter:title" content="ServiceNow Platform Implementation Training | Nexperts EduTech">
+<meta name="twitter:description" content="Learn ServiceNow Platform Implementation with real-time projects. Master configuration, workflows, and deployment with expert training at Nexperts EduTech.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/servicenow-platform">
+<link rel="canonical" href="https://www.nexpertsedutech.com/servicenow-platform">
 
 
-https://www.nexpertsacademy.com/about
-<title>About Us | Nexperts Academy Sdn Bhd</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
+https://www.nexpertsedutech.com/about
+<title>About Us | Nexperts Edutech LLC</title>
 <meta name="description" content="We are an IT Training Academy who specialize in training Networking , Security, Programming, Database and Operating System technologies. Some of the IT courses that we are famous for are CCNA, CCNP, DEVNET, SDWAN, Python, DataScience, PHP. 
 ">
-<meta property="og:title" content="About Us | Nexperts Academy Sdn Bhd">
+<meta property="og:title" content="About Us | Nexperts Edutech LLC">
 <meta property="og:description" content="We are an IT Training Academy who specialize in training Networking , Security, Programming, Database and Operating System technologies. Some of the IT courses that we are famous for are CCNA, CCNP, DEVNET, SDWAN, Python, DataScience, PHP. 
 ">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/about">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/about">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="About Us | Nexperts Academy Sdn Bhd">
+<meta name="twitter:title" content="About Us | Nexperts Edutech LLC">
 <meta name="twitter:description" content="We are an IT Training Academy who specialize in training Networking , Security, Programming, Database and Operating System technologies. Some of the IT courses that we are famous for are CCNA, CCNP, DEVNET, SDWAN, Python, DataScience, PHP. 
 ">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/about">
+<link rel="canonical" href="https://www.nexpertsedutech.com/about">
 
 
-https://www.nexpertsacademy.com/contact-us
-<title>Contact Us | Nexperts Academy Sdn Bhd</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="We are centrally located in Phileo Damansara 1 PetalingJaya  , the business hub of Malaysia.">
-<meta property="og:title" content="Contact Us | Nexperts Academy Sdn Bhd">
-<meta property="og:description" content="We are centrally located in Phileo Damansara 1 PetalingJaya  , the business hub of Malaysia.">
+https://www.nexpertsedutech.com/contact
+<title>Contact Us | Nexperts Edutech LLC</title>
+<meta name="description" content="Contact Nexperts EduTech in Albany, NY for course enquiries and corporate training. We reply within one business day.">
+<meta property="og:title" content="Contact Us | Nexperts Edutech LLC">
+<meta property="og:description" content="Contact Nexperts EduTech in Albany, NY for course enquiries and corporate training. We reply within one business day.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/contact-us">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/contact">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Contact Us | Nexperts Academy Sdn Bhd">
-<meta name="twitter:description" content="We are centrally located in Phileo Damansara 1 PetalingJaya  , the business hub of Malaysia.">
+<meta name="twitter:title" content="Contact Us | Nexperts Edutech LLC">
+<meta name="twitter:description" content="Contact Nexperts EduTech in Albany, NY for course enquiries and corporate training. We reply within one business day.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/contact-us">
+<link rel="canonical" href="https://www.nexpertsedutech.com/contact">
 
 
-https://www.nexpertsacademy.com/workshops
-<title>Workshops | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
+https://www.nexpertsedutech.com/workshops
+<title>Workshops | Nexperts EduTech</title>
 <meta name="description" content="Please check here details on our past and future workshops such as Ethical Haching workshop, HTML and CSS workshop, Mobile development workshop,etc">
-<meta property="og:title" content="Workshops | Nexperts Academy">
+<meta property="og:title" content="Workshops | Nexperts EduTech">
 <meta property="og:description" content="Please check here details on our past and future workshops such as Ethical Haching workshop, HTML and CSS workshop, Mobile development workshop,etc">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/workshops">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/workshops">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Workshops | Nexperts Academy">
+<meta name="twitter:title" content="Workshops | Nexperts EduTech">
 <meta name="twitter:description" content="Please check here details on our past and future workshops such as Ethical Haching workshop, HTML and CSS workshop, Mobile development workshop,etc">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/workshops">
+<link rel="canonical" href="https://www.nexpertsedutech.com/workshops">
 
 
-https://www.nexpertsacademy.com/cyber-security-bootcamp
-<title>Cyber Security Bootcamp | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="Providing Best Ethical Hacking Certification Course In Malaysia. Also Best Hacking Institute In Malaysia, Experts Team.">
-<meta property="og:title" content="Cyber Security Bootcamp | Nexperts Academy">
-<meta property="og:description" content="Providing Best Ethical Hacking Certification Course In Malaysia. Also Best Hacking Institute In Malaysia, Experts Team.">
+https://www.nexpertsedutech.com/cyber-security-bootcamp
+<title>Cyber Security Bootcamp | Nexperts EduTech</title>
+<meta name="description" content="Providing Best Ethical Hacking Certification Course In United States. Also Best Hacking Institute In United States, Experts Team.">
+<meta property="og:title" content="Cyber Security Bootcamp | Nexperts EduTech">
+<meta property="og:description" content="Providing Best Ethical Hacking Certification Course In United States. Also Best Hacking Institute In United States, Experts Team.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/cyber-security-bootcamp">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/cyber-security-bootcamp">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cyber Security Bootcamp | Nexperts Academy">
-<meta name="twitter:description" content="Providing Best Ethical Hacking Certification Course In Malaysia. Also Best Hacking Institute In Malaysia, Experts Team.">
+<meta name="twitter:title" content="Cyber Security Bootcamp | Nexperts EduTech">
+<meta name="twitter:description" content="Providing Best Ethical Hacking Certification Course In United States. Also Best Hacking Institute In United States, Experts Team.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/cyber-security-bootcamp">
+<link rel="canonical" href="https://www.nexpertsedutech.com/cyber-security-bootcamp">
 
 
-https://www.nexpertsacademy.com/power-bi-workshop
-<title>Power BI Workshop | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
+https://www.nexpertsedutech.com/power-bi-workshop
+<title>Power BI Workshop | Nexperts EduTech</title>
 <meta name="description" content="Power BI is one of the GUI based data analysis tool. Its the choice of many corporates now.">
-<meta property="og:title" content="Power BI Workshop | Nexperts Academy">
+<meta property="og:title" content="Power BI Workshop | Nexperts EduTech">
 <meta property="og:description" content="Power BI is one of the GUI based data analysis tool. Its the choice of many corporates now.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/power-bi-workshop">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/power-bi-workshop">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Power BI Workshop | Nexperts Academy">
+<meta name="twitter:title" content="Power BI Workshop | Nexperts EduTech">
 <meta name="twitter:description" content="Power BI is one of the GUI based data analysis tool. Its the choice of many corporates now.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/power-bi-workshop">
+<link rel="canonical" href="https://www.nexpertsedutech.com/power-bi-workshop">
 
 
-https://www.nexpertsacademy.com/netflix-data-analysis
+https://www.nexpertsedutech.com/netflix-data-analysis
 <title>Netflix Data Analysis Using Pandas and Data Visualization</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
 <meta name="description" content="Netflix Data Analysis Using Pandas and Data Visualization">
 <meta property="og:title" content="Netflix Data Analysis Using Pandas and Data Visualization">
 <meta property="og:description" content="Netflix Data Analysis Using Pandas and Data Visualization">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/netflix-data-analysis">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/netflix-data-analysis">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Netflix Data Analysis Using Pandas and Data Visualization">
 <meta name="twitter:description" content="Netflix Data Analysis Using Pandas and Data Visualization">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/netflix-data-analysis">
+<link rel="canonical" href="https://www.nexpertsedutech.com/netflix-data-analysis">
 
 
-https://www.nexpertsacademy.com/yayasanpenerajuprogramme
-<title>Yayasan Peneraju Fully Sponsored Programme | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="We’re excited to announce that Yayasan Peneraju has chosen Nexperts Academy as an Approved Learning &amp; Training Institution (ALTI) for the courses below: 
+https://www.nexpertsedutech.com/yayasanpenerajuprogramme
+<title>workforce programs Fully Sponsored Programme | Nexperts EduTech</title>
+<meta name="description" content="We’re excited to announce that workforce programs has chosen Nexperts EduTech as an Approved Learning &amp; Training Institution (ALTI) for the courses below: 
 •	CompTIA Cloud+
 •	⁠CompTIA Network+
 •	⁠Certified Ethical Hacker
 •	Network And Multi Cloud Training Bootcamp
-Nexperts Academy has been catering to students and professionals for over 15 years providing the best training, this is an opportunity to hone your technical skills with us and earn an your certification, completely FREE!
+Nexperts EduTech has been catering to students and professionals for over 15 years providing the best training, this is an opportunity to hone your technical skills with us and earn an your certification, completely FREE!
 ">
-<meta property="og:title" content="Yayasan Peneraju Fully Sponsored Programme | Nexperts Academy">
-<meta property="og:description" content="We’re excited to announce that Yayasan Peneraju has chosen Nexperts Academy as an Approved Learning &amp; Training Institution (ALTI) for the courses below: 
+<meta property="og:title" content="workforce programs Fully Sponsored Programme | Nexperts EduTech">
+<meta property="og:description" content="We’re excited to announce that workforce programs has chosen Nexperts EduTech as an Approved Learning &amp; Training Institution (ALTI) for the courses below: 
 •	CompTIA Cloud+
 •	⁠CompTIA Network+
 •	⁠Certified Ethical Hacker
 •	Network And Multi Cloud Training Bootcamp
-Nexperts Academy has been catering to students and professionals for over 15 years providing the best training, this is an opportunity to hone your technical skills with us and earn an your certification, completely FREE!
+Nexperts EduTech has been catering to students and professionals for over 15 years providing the best training, this is an opportunity to hone your technical skills with us and earn an your certification, completely FREE!
 ">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/yayasanpenerajuprogramme">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/yayasanpenerajuprogramme">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training Malaysia,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training Malaysia,Cisco Training Online">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
+<meta name="keywords" content="ccna,ccna certification,cisco networking academy, cisco ccna,cisco networking,ccna course,Ccna Certification,Ccna Course,Ccna Training,Ccna Training USA,Ccna Training Near Me,Cisco Ccna Training,Cisco Training,Cisco Training USA,Cisco Training Online">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Yayasan Peneraju Fully Sponsored Programme | Nexperts Academy">
-<meta name="twitter:description" content="We’re excited to announce that Yayasan Peneraju has chosen Nexperts Academy as an Approved Learning &amp; Training Institution (ALTI) for the courses below: 
+<meta name="twitter:title" content="workforce programs Fully Sponsored Programme | Nexperts EduTech">
+<meta name="twitter:description" content="We’re excited to announce that workforce programs has chosen Nexperts EduTech as an Approved Learning &amp; Training Institution (ALTI) for the courses below: 
 •	CompTIA Cloud+
 •	⁠CompTIA Network+
 •	⁠Certified Ethical Hacker
 •	Network And Multi Cloud Training Bootcamp
-Nexperts Academy has been catering to students and professionals for over 15 years providing the best training, this is an opportunity to hone your technical skills with us and earn an your certification, completely FREE!
+Nexperts EduTech has been catering to students and professionals for over 15 years providing the best training, this is an opportunity to hone your technical skills with us and earn an your certification, completely FREE!
 ">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/yayasanpenerajuprogramme">
+<link rel="canonical" href="https://www.nexpertsedutech.com/yayasanpenerajuprogramme">
 
 
-https://www.nexpertsacademy.com/catalyst-for-change
-<title>Catalyst for Change | Nexperts Academy</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
+https://www.nexpertsedutech.com/catalyst-for-change
+<title>Catalyst for Change | Nexperts EduTech</title>
 <meta name="description" content="Our primary goal is to produce highly skilled knowledge workers. ">
-<meta property="og:title" content="Catalyst for Change | Nexperts Academy">
+<meta property="og:title" content="Catalyst for Change | Nexperts EduTech">
 <meta property="og:description" content="Our primary goal is to produce highly skilled knowledge workers. ">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/catalyst-for-change">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/catalyst-for-change">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Catalyst for Change | Nexperts Academy">
+<meta name="twitter:title" content="Catalyst for Change | Nexperts EduTech">
 <meta name="twitter:description" content="Our primary goal is to produce highly skilled knowledge workers. ">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/catalyst-for-change">
+<link rel="canonical" href="https://www.nexpertsedutech.com/catalyst-for-change">
 
 
-https://www.nexpertsacademy.com/privacy-policy
-<title>Privacy Policy | Nexperts Academy Sdn Bhd</title>
-<meta name="google-site-verification" content="UvgO3yZ44-OOWP--yxxEN68NKub7ED2ybQPu27ANrcA">
-<meta name="google-site-verification" content="uxxAaewS0CIt19QbNohIUjIsUoZJ-H58Q-77k32_t2o">
-<meta name="description" content="This Privacy Policy sets out how Nexperts Academy Sdn Bhd collects, stores and processes personal information (as defined below) of individuals in accordance with the Personal Data Protection Act 2010 (“PDPA”) and the laws of Malaysia.">
-<meta property="og:title" content="Privacy Policy | Nexperts Academy Sdn Bhd">
-<meta property="og:description" content="This Privacy Policy sets out how Nexperts Academy Sdn Bhd collects, stores and processes personal information (as defined below) of individuals in accordance with the Personal Data Protection Act 2010 (“PDPA”) and the laws of Malaysia.">
+https://www.nexpertsedutech.com/privacy-policy
+<title>Privacy Policy | Nexperts Edutech LLC</title>
+<meta name="description" content="Privacy Policy for Nexperts Edutech LLC — how we collect, use and protect personal data.">
+<meta property="og:title" content="Privacy Policy | Nexperts Edutech LLC">
+<meta property="og:description" content="Privacy Policy for Nexperts Edutech LLC — how we collect, use and protect personal data.">
 <meta property="og:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
 <meta property="og:image:width" content="2500">
 <meta property="og:image:height" content="1330">
-<meta property="og:url" content="https://www.nexpertsacademy.com/privacy-policy">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:url" content="https://www.nexpertsedutech.com/privacy-policy">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="website">
-<meta name="google-site-verification" content="zk7NcI5TL1SxBpac1jjHKi4BOVHcSI5g9nYpMqFxP-o">
-<meta name="facebook-domain-verification" content="wpmd1r2ruixcbik60r17ylp5safh46">
-<meta name="fb_admins_meta_tag" content="Nexpertsacademy">
-<meta property="fb:admins" content="Nexpertsacademy">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Privacy Policy | Nexperts Academy Sdn Bhd">
-<meta name="twitter:description" content="This Privacy Policy sets out how Nexperts Academy Sdn Bhd collects, stores and processes personal information (as defined below) of individuals in accordance with the Personal Data Protection Act 2010 (“PDPA”) and the laws of Malaysia.">
+<meta name="twitter:title" content="Privacy Policy | Nexperts Edutech LLC">
+<meta name="twitter:description" content="Privacy Policy for Nexperts Edutech LLC — how we collect, use and protect personal data.">
 <meta name="twitter:image" content="https://static.wixstatic.com/media/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png/v1/fit/w_2500,h_1330,al_c/db4df0_d262a6f677a7429aa36f037dcaf201ff%7Emv2.png">
-<link rel="canonical" href="https://www.nexpertsacademy.com/privacy-policy">
+<link rel="canonical" href="https://www.nexpertsedutech.com/privacy-policy">
 
 

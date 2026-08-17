@@ -3,9 +3,9 @@
   "@context":"https://schema.org",
   "@type":"Course",
   "name":"Offensive Security Certified Professional (OSCP) Certification Training",
-  "alternateName":"OSCP PEN-200 Training Malaysia",
-  "description":"Hands-on OSCP certification training in Malaysia aligned with OffSec PEN-200. Learn penetration testing, Active Directory exploitation, privilege escalation, web application security, vulnerability assessment and professional reporting through real-world labs.",
-  "url":"https://www.nexpertsacademy.com/courses/oscp",
+  "alternateName":"OSCP PEN-200 Training USA",
+  "description":"Hands-on OSCP certification training in the United States aligned with OffSec PEN-200. Learn penetration testing, Active Directory exploitation, privilege escalation, web application security, vulnerability assessment and professional reporting through real-world labs.",
+  "url":"https://www.nexpertsedutech.com/courses/oscp",
   "courseCode":"PEN-200",
   "educationalCredentialAwarded":"Offensive Security Certified Professional (OSCP)",
   "occupationalCredentialAwarded":"OSCP Certification",
@@ -17,16 +17,16 @@
   ],
   "provider":{
     "@type":"Organization",
-    "name":"Nexperts Academy",
-    "url":"https://www.nexpertsacademy.com",
-    "logo":"https://www.nexpertsacademy.com/logo.png"
+    "name":"Nexperts EduTech",
+    "url":"https://www.nexpertsedutech.com",
+    "logo":"https://www.nexpertsedutech.com/logo.png"
   },
   "offers":{
     "@type":"Offer",
-    "price":"7500",
-    "priceCurrency":"MYR",
+    "price":"1800",
+    "priceCurrency":"USD",
     "availability":"https://schema.org/InStock",
-    "url":"https://www.nexpertsacademy.com/courses/oscp"
+    "url":"https://www.nexpertsedutech.com/courses/oscp"
   },
   "hasCourseInstance":{
     "@type":"CourseInstance",
@@ -83,7 +83,7 @@
         "ratingValue":"5",
         "bestRating":"5"
       },
-      "reviewBody":"Best OSCP bootcamp in Malaysia. The instructors are practicing penetration testers, not slide readers. The 24-hour mock exam with paired debrief was the most valuable part of my preparation."
+      "reviewBody":"Best OSCP bootcamp in the United States. The instructors are practicing penetration testers, not slide readers. The 24-hour mock exam with paired debrief was the most valuable part of my preparation."
     }
   ]
 }
@@ -153,25 +153,25 @@
    "@type":"ListItem",
    "position":1,
    "name":"Home",
-   "item":"https://www.nexpertsacademy.com/"
+   "item":"https://www.nexpertsedutech.com/"
   },
   {
    "@type":"ListItem",
    "position":2,
    "name":"Courses",
-   "item":"https://www.nexpertsacademy.com/courses"
+   "item":"https://www.nexpertsedutech.com/courses"
   },
   {
    "@type":"ListItem",
    "position":3,
    "name":"Offensive Security",
-   "item":"https://www.nexpertsacademy.com/courses/oscp"
+   "item":"https://www.nexpertsedutech.com/courses/oscp"
   },
   {
    "@type":"ListItem",
    "position":4,
    "name":"OSCP",
-   "item":"https://www.nexpertsacademy.com/courses/oscp"
+   "item":"https://www.nexpertsedutech.com/courses/oscp"
   }
  ]
 }

@@ -2,15 +2,15 @@
 {
 "@context": "https://schema.org",
 "@type": "Course",
-"@id": "https://www.nexpertsacademy.com/courses/excel-basic#course",
+"@id": "https://www.nexpertsedutech.com/courses/excel-basic#course",
 "name": "Microsoft Excel 2019 Basic (EXC19B)",
-"description": "Microsoft Excel Basic Training in Malaysia covering Excel 2019 and Microsoft 365. Learn spreadsheet fundamentals, formulas, formatting, charts, tables, printing, and workplace reporting through instructor-led hands-on labs.",
+"description": "Microsoft Excel Basic Training in the United States covering Excel 2019 and Microsoft 365. Learn spreadsheet fundamentals, formulas, formatting, charts, tables, printing, and workplace reporting through instructor-led hands-on labs.",
 "provider": {
 "@type": "Organization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com"
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com"
 },
-"url": "https://www.nexpertsacademy.com/courses/excel-basic",
+"url": "https://www.nexpertsedutech.com/courses/excel-basic",
 "courseCode": "EXC19B",
 "educationalLevel": "Beginner",
 "teaches": [
@@ -31,9 +31,9 @@
 "inLanguage": ["en", "ms"],
 "offers": {
 "@type": "Offer",
-"url": "https://www.nexpertsacademy.com/courses/excel-basic",
-"price": "990",
-"priceCurrency": "MYR",
+    "price":"240",
+    "priceCurrency":"USD",
+"url": "https://www.nexpertsedutech.com/courses/excel-basic",
 "availability": "https://schema.org/InStock"
 }
 }
@@ -42,22 +42,22 @@
 {
 "@context": "https://schema.org",
 "@type": "Product",
-"@id": "https://www.nexpertsacademy.com/courses/excel-basic#product",
+"@id": "https://www.nexpertsedutech.com/courses/excel-basic#product",
 "name": "Microsoft Excel 2019 Basic Training",
-"image": "https://www.nexpertsacademy.com/image/nexperts-logo.png",
-"description": "Hands-on Microsoft Excel Basic training course in Malaysia covering Excel 2019 and Microsoft 365 for beginners.",
+"image": "https://www.nexpertsedutech.com/image/nexperts-logo.png",
+"description": "Hands-on Microsoft Excel Basic training course in the United States covering Excel 2019 and Microsoft 365 for beginners.",
 "brand": {
 "@type": "Brand",
-"name": "Nexperts Academy"
+"name": "Nexperts EduTech"
 },
 "category": "Microsoft Excel Training",
 "sku": "EXC19B",
-"url": "https://www.nexpertsacademy.com/courses/excel-basic",
+"url": "https://www.nexpertsedutech.com/courses/excel-basic",
 "offers": {
 "@type": "Offer",
-"url": "https://www.nexpertsacademy.com/courses/excel-basic",
-"priceCurrency": "MYR",
-"price": "990",
+    "price":"240",
+    "priceCurrency":"USD",
+"url": "https://www.nexpertsedutech.com/courses/excel-basic",
 "availability": "https://schema.org/InStock",
 "itemCondition": "https://schema.org/NewCondition"
 },
@@ -65,7 +65,7 @@
 {"@type": "PropertyValue", "name": "Duration", "value": "2 Days / 16 Hours"},
 {"@type": "PropertyValue", "name": "Delivery", "value": "On-site, Virtual"},
 {"@type": "PropertyValue", "name": "Level", "value": "Foundation"},
-{"@type": "PropertyValue", "name": "Language", "value": "English, Bahasa Malaysia"},
+{"@type": "PropertyValue", "name": "Language", "value": "English, Bahasa United States"},
 {"@type": "PropertyValue", "name": "Exam", "value": "Practical"}
 ],
 "aggregateRating": {

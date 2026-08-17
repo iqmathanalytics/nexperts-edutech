@@ -19,9 +19,8 @@ from site_paths import (  # noqa: E402
     canonical_path_for_slug,
     detail_html_path,
 )
+from site_config import SITE  # noqa: E402
 from _course_schema_loader import align_schema_urls  # noqa: E402
-
-SITE = "https://www.nexpertsacademy.com"
 
 
 def expected_canon_for_file(path: Path) -> str | None:

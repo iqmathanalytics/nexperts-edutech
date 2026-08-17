@@ -17,7 +17,7 @@ INCLUDE_ITEM_RE = re.compile(r"<div class=\"include-item\">([^<]*)</div>", re.IG
 
 INCLUDE_REPLACEMENTS: tuple[tuple[str, str], ...] = (
     ("PMI Authorized ATP courseware", "Official PMP exam courseware"),
-    ("Digital badge from Nexperts ATP", "Digital credential badge from Nexperts Academy"),
+    ("Digital badge from Nexperts ATP", "Digital credential badge from Nexperts EduTech"),
     ("OffSec Authorized Training Partner", ""),
     ("OffSec Authorised Training Partner", ""),
     ("Microsoft Authorised training provider", ""),

@@ -107,6 +107,13 @@
       "color": "#0ea5e9",
       "color_tint": "#f0f9ff"
     },
+    "fortinet": {
+      "key": "fortinet",
+      "label": "Fortinet",
+      "tagline": "FortiGate, Security Fabric, SD-WAN and network security certs.",
+      "color": "#ee3124",
+      "color_tint": "#fef2f2"
+    },
     "skill": {
       "key": "skill",
       "label": "Skill-Based",
@@ -131,6 +138,7 @@
     "isaca",
     "isc2",
     "offsec",
+    "fortinet",
     "skill"
   ],
   "card_order": {
@@ -156,6 +164,9 @@
       "ctia",
       "cct-cybersecurity-technician",
       "ecih"
+    ],
+    "fortinet": [
+      "fortinet-certified-professional-network-security"
     ],
     "aws": [
       "aws-cloud-practitioner",
@@ -294,8 +305,8 @@
       "has_detail_page": true,
       "duration": "6 days / 48 hrs",
       "next_intake": "5 May 2026",
-      "price": "RM 2,800",
-      "price_original": "RM 3,400",
+      "price": "$670",
+      "price_original": "$820",
       "price_save": "Save 18%"
     },
     {
@@ -313,8 +324,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 2,900",
-      "price_original": "RM 3,500",
+      "price": "$700",
+      "price_original": "$840",
       "price_save": "Save 17%"
     },
     {
@@ -324,7 +335,7 @@
       "vendor": "CompTIA",
       "badge": "Cert",
       "name": "CompTIA Security+",
-      "description": "Most requested cybersecurity cert by Malaysian employers.",
+      "description": "Most requested cybersecurity cert by US employers.",
       "level": "Intermediate",
       "rating": 4.9,
       "reviews": 512,
@@ -332,8 +343,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 3,200",
-      "price_original": "RM 3,800",
+      "price": "$770",
+      "price_original": "$910",
       "price_save": "Save 16%"
     },
     {
@@ -351,8 +362,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "2 June 2026",
-      "price": "RM 4,200",
-      "price_original": "RM 4,900",
+      "price": "$1,010",
+      "price_original": "$1,180",
       "price_save": "Save 14%"
     },
     {
@@ -370,8 +381,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "9 June 2026",
-      "price": "RM 4,500",
-      "price_original": "RM 5,200",
+      "price": "$1,080",
+      "price_original": "$1,250",
       "price_save": "Save 13%"
     },
     {
@@ -389,8 +400,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 6,300",
-      "price_original": "RM 7,000",
+      "price": "$1,510",
+      "price_original": "$1,680",
       "price_save": "Save 10%"
     },
     {
@@ -408,8 +419,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "12 May 2026",
-      "price": "RM 4,400",
-      "price_original": "RM 4,900",
+      "price": "$1,060",
+      "price_original": "$1,180",
       "price_save": "Save 10%"
     },
     {
@@ -427,8 +438,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 2,500",
-      "price_original": "RM 2,800",
+      "price": "$600",
+      "price_original": "$670",
       "price_save": "Save 11%"
     },
     {
@@ -446,8 +457,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "5 May 2026",
-      "price": "RM 1,200",
-      "price_original": "RM 1,400",
+      "price": "$290",
+      "price_original": "$340",
       "price_save": "Save 14%"
     },
     {
@@ -465,8 +476,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 5,200",
-      "price_original": "RM 5,800",
+      "price": "$1,250",
+      "price_original": "$1,390",
       "price_save": "Save 10%"
     },
     {
@@ -484,8 +495,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "12 May 2026",
-      "price": "RM 3,800",
-      "price_original": "RM 4,500",
+      "price": "$910",
+      "price_original": "$1,080",
       "price_save": "Save 16%"
     },
     {
@@ -503,8 +514,8 @@
       "has_detail_page": true,
       "duration": "8 days / 64 hrs",
       "next_intake": "23 June 2026",
-      "price": "RM 5,800",
-      "price_original": "RM 6,800",
+      "price": "$1,390",
+      "price_original": "$1,630",
       "price_save": "Save 15%"
     },
     {
@@ -522,8 +533,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "16 June 2026",
-      "price": "RM 4,800",
-      "price_original": "RM 5,500",
+      "price": "$1,150",
+      "price_original": "$1,320",
       "price_save": "Save 13%"
     },
     {
@@ -541,8 +552,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,000",
-      "price_original": "RM 4,400",
+      "price": "$960",
+      "price_original": "$1,060",
       "price_save": "Save 9%"
     },
     {
@@ -560,8 +571,27 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "12 May 2026",
-      "price": "RM 3,950",
-      "price_original": "RM 4,400",
+      "price": "$950",
+      "price_original": "$1,060",
+      "price_save": "Save 10%"
+    },
+    {
+      "slug": "fortinet-certified-professional-network-security",
+      "brand": "fortinet",
+      "category": "cert",
+      "vendor": "Fortinet",
+      "badge": "Cert",
+      "name": "Fortinet FCP Network Security",
+      "description": "Fortinet Certified Professional — FortiGate, VPN, SD-WAN and Security Fabric.",
+      "level": "Professional",
+      "rating": 4.8,
+      "reviews": 118,
+      "enrolled": 6420,
+      "has_detail_page": true,
+      "duration": "5 days / 40 hrs",
+      "next_intake": "16 Jun 2026",
+      "price": "$1,010",
+      "price_original": "$1,120",
       "price_save": "Save 10%"
     },
     {
@@ -579,8 +609,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 9,300",
-      "price_original": "RM 10,500",
+      "price": "$2,230",
+      "price_original": "$2,520",
       "price_save": "Save 11%"
     },
     {
@@ -598,8 +628,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 5,600",
-      "price_original": "RM 6,200",
+      "price": "$1,340",
+      "price_original": "$1,490",
       "price_save": "Save 10%"
     },
     {
@@ -617,8 +647,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "6 May 2026",
-      "price": "RM 2,500",
-      "price_original": "RM 2,800",
+      "price": "$600",
+      "price_original": "$670",
       "price_save": "Save 11%"
     },
     {
@@ -636,8 +666,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "20 June 2026",
-      "price": "RM 3,950",
-      "price_original": "RM 4,450",
+      "price": "$950",
+      "price_original": "$1,070",
       "price_save": "Save 11%"
     },
     {
@@ -655,8 +685,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "30 June 2026",
-      "price": "RM 2,500",
-      "price_original": "RM 3,100",
+      "price": "$600",
+      "price_original": "$740",
       "price_save": "Save 19%"
     },
     {
@@ -674,8 +704,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "7 July 2026",
-      "price": "RM 3,500",
-      "price_original": "RM 4,200",
+      "price": "$840",
+      "price_original": "$1,010",
       "price_save": "Save 17%"
     },
     {
@@ -693,8 +723,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 4,200",
-      "price_original": "RM 4,700",
+      "price": "$1,010",
+      "price_original": "$1,130",
       "price_save": "Save 11%"
     },
     {
@@ -712,8 +742,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,200",
-      "price_original": "RM 4,700",
+      "price": "$1,010",
+      "price_original": "$1,130",
       "price_save": "Save 11%"
     },
     {
@@ -731,8 +761,8 @@
       "has_detail_page": true,
       "duration": "6 days / 48 hrs",
       "next_intake": "14 July 2026",
-      "price": "RM 5,500",
-      "price_original": "RM 6,500",
+      "price": "$1,320",
+      "price_original": "$1,560",
       "price_save": "Save 15%"
     },
     {
@@ -750,8 +780,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 5,300",
-      "price_original": "RM 5,900",
+      "price": "$1,270",
+      "price_original": "$1,420",
       "price_save": "Save 10%"
     },
     {
@@ -769,8 +799,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 5,000",
-      "price_original": "RM 5,500",
+      "price": "$1,200",
+      "price_original": "$1,320",
       "price_save": "Save 9%"
     },
     {
@@ -788,8 +818,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 4,300",
-      "price_original": "RM 4,800",
+      "price": "$1,030",
+      "price_original": "$1,150",
       "price_save": "Save 10%"
     },
     {
@@ -807,8 +837,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "2 Jun 2026",
-      "price": "RM 5,000",
-      "price_original": "RM 5,500",
+      "price": "$1,200",
+      "price_original": "$1,320",
       "price_save": "Save 9%"
     },
     {
@@ -826,8 +856,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "21 July 2026",
-      "price": "RM 2,400",
-      "price_original": "RM 3,000",
+      "price": "$580",
+      "price_original": "$720",
       "price_save": "Save 20%"
     },
     {
@@ -845,8 +875,8 @@
       "has_detail_page": true,
       "duration": "2 days / 16 hrs",
       "next_intake": "18 June 2026",
-      "price": "RM 1,650",
-      "price_original": "RM 1,850",
+      "price": "$400",
+      "price_original": "$440",
       "price_save": "Save 11%"
     },
     {
@@ -864,8 +894,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "28 July 2026",
-      "price": "RM 3,400",
-      "price_original": "RM 4,100",
+      "price": "$820",
+      "price_original": "$980",
       "price_save": "Save 17%"
     },
     {
@@ -883,8 +913,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "12 May 2026",
-      "price": "RM 4,300",
-      "price_original": "RM 4,800",
+      "price": "$1,030",
+      "price_original": "$1,150",
       "price_save": "Save 10%"
     },
     {
@@ -902,8 +932,8 @@
       "has_detail_page": true,
       "duration": "6 days / 48 hrs",
       "next_intake": "4 August 2026",
-      "price": "RM 5,200",
-      "price_original": "RM 6,200",
+      "price": "$1,250",
+      "price_original": "$1,490",
       "price_save": "Save 16%"
     },
     {
@@ -921,8 +951,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,650",
-      "price_original": "RM 5,200",
+      "price": "$1,120",
+      "price_original": "$1,250",
       "price_save": "Save 11%"
     },
     {
@@ -940,8 +970,8 @@
       "has_detail_page": true,
       "duration": "2 days / 16 hrs",
       "next_intake": "6 May 2026",
-      "price": "RM 1,850",
-      "price_original": "RM 2,200",
+      "price": "$440",
+      "price_original": "$530",
       "price_save": "Save 16%"
     },
     {
@@ -959,8 +989,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "11 August 2026",
-      "price": "RM 3,800",
-      "price_original": "RM 4,500",
+      "price": "$910",
+      "price_original": "$1,080",
       "price_save": "Save 16%"
     },
     {
@@ -978,8 +1008,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,000",
-      "price_original": "RM 4,500",
+      "price": "$960",
+      "price_original": "$1,080",
       "price_save": "Save 11%"
     },
     {
@@ -997,8 +1027,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "18 August 2026",
-      "price": "RM 3,200",
-      "price_original": "RM 3,800",
+      "price": "$770",
+      "price_original": "$910",
       "price_save": "Save 16%"
     },
     {
@@ -1016,8 +1046,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "25 August 2026",
-      "price": "RM 4,600",
-      "price_original": "RM 5,400",
+      "price": "$1,100",
+      "price_original": "$1,300",
       "price_save": "Save 15%"
     },
     {
@@ -1035,8 +1065,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 4,350",
-      "price_original": "RM 4,800",
+      "price": "$1,040",
+      "price_original": "$1,150",
       "price_save": "Save 9%"
     },
     {
@@ -1054,8 +1084,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,650",
-      "price_original": "RM 5,200",
+      "price": "$1,120",
+      "price_original": "$1,250",
       "price_save": "Save 11%"
     },
     {
@@ -1073,8 +1103,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,300",
-      "price_original": "RM 4,800",
+      "price": "$1,030",
+      "price_original": "$1,150",
       "price_save": "Save 10%"
     },
     {
@@ -1092,8 +1122,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 4,300",
-      "price_original": "RM 4,800",
+      "price": "$1,030",
+      "price_original": "$1,150",
       "price_save": "Save 10%"
     },
     {
@@ -1111,8 +1141,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "2 Jun 2026",
-      "price": "RM 4,000",
-      "price_original": "RM 4,400",
+      "price": "$960",
+      "price_original": "$1,060",
       "price_save": "Save 9%"
     },
     {
@@ -1130,8 +1160,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 3,650",
-      "price_original": "RM 4,000",
+      "price": "$880",
+      "price_original": "$960",
       "price_save": "Save 9%"
     },
     {
@@ -1149,8 +1179,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "12 May 2026",
-      "price": "RM 3,200",
-      "price_original": "RM 3,500",
+      "price": "$770",
+      "price_original": "$840",
       "price_save": "Save 9%"
     },
     {
@@ -1168,8 +1198,8 @@
       "has_detail_page": true,
       "duration": "2 days / 16 hrs",
       "next_intake": "6 May 2026",
-      "price": "RM 1,650",
-      "price_original": "RM 2,000",
+      "price": "$400",
+      "price_original": "$480",
       "price_save": "Save 17%"
     },
     {
@@ -1187,8 +1217,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,200",
-      "price_original": "RM 4,700",
+      "price": "$1,010",
+      "price_original": "$1,130",
       "price_save": "Save 11%"
     },
     {
@@ -1206,8 +1236,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 4,100",
-      "price_original": "RM 4,500",
+      "price": "$980",
+      "price_original": "$1,080",
       "price_save": "Save 9%"
     },
     {
@@ -1225,8 +1255,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "6 May 2026",
-      "price": "RM 2,200",
-      "price_original": "RM 2,500",
+      "price": "$530",
+      "price_original": "$600",
       "price_save": "Save 12%"
     },
     {
@@ -1244,8 +1274,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,000",
-      "price_original": "RM 4,400",
+      "price": "$960",
+      "price_original": "$1,060",
       "price_save": "Save 9%"
     },
     {
@@ -1263,8 +1293,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,300",
-      "price_original": "RM 4,800",
+      "price": "$1,030",
+      "price_original": "$1,150",
       "price_save": "Save 10%"
     },
     {
@@ -1282,8 +1312,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 4,800",
-      "price_original": "RM 5,200",
+      "price": "$1,150",
+      "price_original": "$1,250",
       "price_save": "Save 8%"
     },
     {
@@ -1301,8 +1331,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "1 September 2026",
-      "price": "RM 3,300",
-      "price_original": "RM 3,900",
+      "price": "$790",
+      "price_original": "$940",
       "price_save": "Save 15%"
     },
     {
@@ -1320,8 +1350,8 @@
       "has_detail_page": true,
       "duration": "8 days / 64 hrs",
       "next_intake": "8 September 2026",
-      "price": "RM 5,200",
-      "price_original": "RM 6,200",
+      "price": "$1,250",
+      "price_original": "$1,490",
       "price_save": "Save 16%"
     },
     {
@@ -1339,8 +1369,8 @@
       "has_detail_page": true,
       "duration": "8 days / 64 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 8,300",
-      "price_original": "RM 9,500",
+      "price": "$1,990",
+      "price_original": "$2,280",
       "price_save": "Save 13%"
     },
     {
@@ -1358,8 +1388,8 @@
       "has_detail_page": true,
       "duration": "8 days / 64 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 8,000",
-      "price_original": "RM 9,200",
+      "price": "$1,920",
+      "price_original": "$2,210",
       "price_save": "Save 13%"
     },
     {
@@ -1377,8 +1407,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 5,000",
-      "price_original": "RM 5,500",
+      "price": "$1,200",
+      "price_original": "$1,320",
       "price_save": "Save 9%"
     },
     {
@@ -1396,8 +1426,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "8 July 2026",
-      "price": "RM 6,200",
-      "price_original": "RM 6,900",
+      "price": "$1,490",
+      "price_original": "$1,660",
       "price_save": "Save 10%"
     },
     {
@@ -1415,8 +1445,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "15 July 2026",
-      "price": "RM 6,400",
-      "price_original": "RM 7,100",
+      "price": "$1,540",
+      "price_original": "$1,700",
       "price_save": "Save 10%"
     },
     {
@@ -1434,8 +1464,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "22 July 2026",
-      "price": "RM 5,900",
-      "price_original": "RM 6,600",
+      "price": "$1,420",
+      "price_original": "$1,580",
       "price_save": "Save 11%"
     },
     {
@@ -1453,8 +1483,8 @@
       "has_detail_page": true,
       "duration": "2 days / 16 hrs",
       "next_intake": "6 May 2026",
-      "price": "RM 2,000",
-      "price_original": "RM 2,400",
+      "price": "$480",
+      "price_original": "$580",
       "price_save": "Save 17%"
     },
     {
@@ -1472,8 +1502,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,200",
-      "price_original": "RM 4,700",
+      "price": "$1,010",
+      "price_original": "$1,130",
       "price_save": "Save 11%"
     },
     {
@@ -1491,8 +1521,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "15 September 2026",
-      "price": "RM 5,400",
-      "price_original": "RM 6,400",
+      "price": "$1,300",
+      "price_original": "$1,540",
       "price_save": "Save 16%"
     },
     {
@@ -1502,7 +1532,7 @@
       "vendor": "PeopleCert",
       "badge": "Cert",
       "name": "ITIL 4 Foundation",
-      "description": "Most sought-after ITSM cert by Malaysian enterprises — service management essentials.",
+      "description": "Most sought-after ITSM cert by US enterprises — service management essentials.",
       "level": "Foundation",
       "rating": 4.9,
       "reviews": 418,
@@ -1510,8 +1540,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "22 September 2026",
-      "price": "RM 2,400",
-      "price_original": "RM 2,900",
+      "price": "$580",
+      "price_original": "$700",
       "price_save": "Save 17%"
     },
     {
@@ -1529,8 +1559,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,000",
-      "price_original": "RM 4,400",
+      "price": "$960",
+      "price_original": "$1,060",
       "price_save": "Save 9%"
     },
     {
@@ -1548,8 +1578,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 4,000",
-      "price_original": "RM 4,400",
+      "price": "$960",
+      "price_original": "$1,060",
       "price_save": "Save 9%"
     },
     {
@@ -1567,8 +1597,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 4,300",
-      "price_original": "RM 4,800",
+      "price": "$1,030",
+      "price_original": "$1,150",
       "price_save": "Save 10%"
     },
     {
@@ -1578,7 +1608,7 @@
       "vendor": "PeopleCert",
       "badge": "Cert",
       "name": "PRINCE2 Foundation & Practitioner",
-      "description": "Widely mandated in Malaysian government and GLC project environments.",
+      "description": "Widely mandated in US organizations and public-sector project environments.",
       "level": "Foundation→Practitioner",
       "rating": 4.8,
       "reviews": 164,
@@ -1586,8 +1616,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,300",
-      "price_original": "RM 4,800",
+      "price": "$1,030",
+      "price_original": "$1,150",
       "price_save": "Save 10%"
     },
     {
@@ -1605,8 +1635,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,000",
-      "price_original": "RM 4,400",
+      "price": "$960",
+      "price_original": "$1,060",
       "price_save": "Save 9%"
     },
     {
@@ -1624,8 +1654,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 4,950",
-      "price_original": "RM 5,500",
+      "price": "$1,190",
+      "price_original": "$1,320",
       "price_save": "Save 10%"
     },
     {
@@ -1643,8 +1673,8 @@
       "has_detail_page": true,
       "duration": "5 days / 35 contact hrs",
       "next_intake": "29 September 2026",
-      "price": "RM 4,800",
-      "price_original": "RM 5,800",
+      "price": "$1,150",
+      "price_original": "$1,390",
       "price_save": "Save 17%"
     },
     {
@@ -1662,8 +1692,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "6 May 2026",
-      "price": "RM 2,000",
-      "price_original": "RM 2,200",
+      "price": "$480",
+      "price_original": "$530",
       "price_save": "Save 9%"
     },
     {
@@ -1681,8 +1711,8 @@
       "has_detail_page": true,
       "duration": "2 days / 16 hrs",
       "next_intake": "12 May 2026",
-      "price": "RM 2,650",
-      "price_original": "RM 2,950",
+      "price": "$640",
+      "price_original": "$710",
       "price_save": "Save 10%"
     },
     {
@@ -1700,8 +1730,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "6 October 2026",
-      "price": "RM 3,800",
-      "price_original": "RM 4,500",
+      "price": "$910",
+      "price_original": "$1,080",
       "price_save": "Save 16%"
     },
     {
@@ -1719,8 +1749,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 4,000",
-      "price_original": "RM 4,400",
+      "price": "$960",
+      "price_original": "$1,060",
       "price_save": "Save 9%"
     },
     {
@@ -1738,8 +1768,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "12 May 2026",
-      "price": "RM 3,650",
-      "price_original": "RM 4,000",
+      "price": "$880",
+      "price_original": "$960",
       "price_save": "Save 9%"
     },
     {
@@ -1757,8 +1787,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "6 May 2026",
-      "price": "RM 2,200",
-      "price_original": "RM 2,500",
+      "price": "$530",
+      "price_original": "$600",
       "price_save": "Save 12%"
     },
     {
@@ -1776,8 +1806,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "20 October 2026",
-      "price": "RM 6,800",
-      "price_original": "RM 8,200",
+      "price": "$1,630",
+      "price_original": "$1,970",
       "price_save": "Save 17%"
     },
     {
@@ -1795,8 +1825,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "15 May 2026",
-      "price": "RM 4,500",
-      "price_original": "RM 4,950",
+      "price": "$1,080",
+      "price_original": "$1,190",
       "price_save": "Save 9%"
     },
     {
@@ -1814,8 +1844,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "12 May 2026",
-      "price": "RM 4,750",
-      "price_original": "RM 5,200",
+      "price": "$1,140",
+      "price_original": "$1,250",
       "price_save": "Save 9%"
     },
     {
@@ -1833,8 +1863,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "26 May 2026",
-      "price": "RM 5,200",
-      "price_original": "RM 5,800",
+      "price": "$1,250",
+      "price_original": "$1,390",
       "price_save": "Save 10%"
     },
     {
@@ -1844,7 +1874,7 @@
       "vendor": "ISACA",
       "badge": "Cert",
       "name": "CDPSE",
-      "description": "Certified Data Privacy Solutions Engineer — privacy by design and PDPA depth.",
+      "description": "Certified Data Privacy Solutions Engineer — privacy by design and privacy requirements depth.",
       "level": "Advanced",
       "rating": 4.8,
       "reviews": 52,
@@ -1852,8 +1882,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "3 Jun 2026",
-      "price": "RM 4,600",
-      "price_original": "RM 5,000",
+      "price": "$1,100",
+      "price_original": "$1,200",
       "price_save": "Save 8%"
     },
     {
@@ -1871,8 +1901,8 @@
       "has_detail_page": true,
       "duration": "7 days / 56 hrs",
       "next_intake": "13 October 2026",
-      "price": "RM 7,500",
-      "price_original": "RM 9,500",
+      "price": "$1,800",
+      "price_original": "$2,280",
       "price_save": "Save 21%"
     },
     {
@@ -1890,8 +1920,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 5,300",
-      "price_original": "RM 5,800",
+      "price": "$1,270",
+      "price_original": "$1,390",
       "price_save": "Save 9%"
     },
     {
@@ -1909,8 +1939,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "6 May 2026",
-      "price": "RM 1,650",
-      "price_original": "RM 2,000",
+      "price": "$400",
+      "price_original": "$480",
       "price_save": "Save 18%"
     },
     {
@@ -1928,8 +1958,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 5,500",
-      "price_original": "RM 6,200",
+      "price": "$1,320",
+      "price_original": "$1,490",
       "price_save": "Save 11%"
     },
     {
@@ -1939,7 +1969,7 @@
       "vendor": "ISC2",
       "badge": "Cert",
       "name": "HCISPP",
-      "description": "Healthcare Information Security and Privacy Practitioner — HIPAA / PDPA aligned.",
+      "description": "Healthcare Information Security and Privacy Practitioner — HIPAA / privacy requirements aligned.",
       "level": "Intermediate",
       "rating": 4.7,
       "reviews": 46,
@@ -1947,8 +1977,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "9 Jun 2026",
-      "price": "RM 4,300",
-      "price_original": "RM 4,800",
+      "price": "$1,030",
+      "price_original": "$1,150",
       "price_save": "Save 10%"
     },
     {
@@ -1966,8 +1996,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "23 May 2026",
-      "price": "RM 4,950",
-      "price_original": "RM 5,500",
+      "price": "$1,190",
+      "price_original": "$1,320",
       "price_save": "Save 10%"
     },
     {
@@ -1985,8 +2015,8 @@
       "has_detail_page": true,
       "duration": "10 days / 80 hrs (bootcamp)",
       "next_intake": "5 May 2026",
-      "price": "RM 7,500",
-      "price_original": "RM 8,400",
+      "price": "$1,800",
+      "price_original": "$2,020",
       "price_save": "Save 11%"
     },
     {
@@ -2004,8 +2034,8 @@
       "has_detail_page": true,
       "duration": "10 days / 80 hrs (bootcamp)",
       "next_intake": "19 May 2026",
-      "price": "RM 8,500",
-      "price_original": "RM 9,400",
+      "price": "$2,040",
+      "price_original": "$2,260",
       "price_save": "Save 10%"
     },
     {
@@ -2023,8 +2053,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "13 May 2026",
-      "price": "RM 1,580",
-      "price_original": "RM 1,800",
+      "price": "$380",
+      "price_original": "$430",
       "price_save": "Save 12%"
     },
     {
@@ -2042,8 +2072,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 2,100",
-      "price_original": "RM 2,400",
+      "price": "$500",
+      "price_original": "$580",
       "price_save": "Save 13%"
     },
     {
@@ -2061,8 +2091,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "12 May 2026",
-      "price": "RM 1,750",
-      "price_original": "RM 1,950",
+      "price": "$420",
+      "price_original": "$470",
       "price_save": "Save 10%"
     },
     {
@@ -2080,8 +2110,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "12 May 2026",
-      "price": "RM 1,750",
-      "price_original": "RM 1,950",
+      "price": "$420",
+      "price_original": "$470",
       "price_save": "Save 10%"
     },
     {
@@ -2099,8 +2129,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "19 May 2026",
-      "price": "RM 2,100",
-      "price_original": "RM 2,400",
+      "price": "$500",
+      "price_original": "$580",
       "price_save": "Save 13%"
     },
     {
@@ -2118,8 +2148,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "6 May 2026",
-      "price": "RM 1,050",
-      "price_original": "RM 1,200",
+      "price": "$250",
+      "price_original": "$290",
       "price_save": "Save 13%"
     },
     {
@@ -2137,8 +2167,8 @@
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
       "next_intake": "6 May 2026",
-      "price": "RM 800",
-      "price_original": "RM 950",
+      "price": "$190",
+      "price_original": "$230",
       "price_save": "Save 16%"
     },
     {
@@ -2156,8 +2186,8 @@
       "has_detail_page": true,
       "duration": "2 days / 16 hrs",
       "next_intake": "26 Aug 2026",
-      "price": "RM 990",
-      "price_original": "RM 1,150",
+      "price": "$240",
+      "price_original": "$280",
       "price_save": "Save 14%"
     },
     {
@@ -2175,8 +2205,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "5 Aug 2026",
-      "price": "RM 2,450",
-      "price_original": "RM 2,750",
+      "price": "$590",
+      "price_original": "$660",
       "price_save": "Save 11%"
     },
     {
@@ -2194,8 +2224,8 @@
       "has_detail_page": true,
       "duration": "6 days / 48 hrs",
       "next_intake": "12 Aug 2026",
-      "price": "RM 3,200",
-      "price_original": "RM 3,600",
+      "price": "$770",
+      "price_original": "$860",
       "price_save": "Save 11%"
     },
     {
@@ -2205,7 +2235,7 @@
       "vendor": "Skill-Based",
       "badge": "Skills",
       "name": "Digital Marketing Certification",
-      "description": "SEO, paid media, analytics and campaign storytelling with Malaysian market examples.",
+      "description": "SEO, paid media, analytics and campaign storytelling with US market examples.",
       "level": "Foundation→Practitioner",
       "rating": 4.8,
       "reviews": 124,
@@ -2213,8 +2243,8 @@
       "has_detail_page": true,
       "duration": "4 days / 32 hrs",
       "next_intake": "19 Aug 2026",
-      "price": "RM 2,100",
-      "price_original": "RM 2,350",
+      "price": "$500",
+      "price_original": "$560",
       "price_save": "Save 11%"
     },
     {
@@ -2232,8 +2262,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "2 Sept 2026",
-      "price": "RM 4,800",
-      "price_original": "RM 5,400",
+      "price": "$1,150",
+      "price_original": "$1,300",
       "price_save": "Save 11%"
     },
     {
@@ -2251,8 +2281,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "9 Sept 2026",
-      "price": "RM 4,600",
-      "price_original": "RM 5,100",
+      "price": "$1,100",
+      "price_original": "$1,220",
       "price_save": "Save 10%"
     },
     {
@@ -2270,8 +2300,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "16 Sept 2026",
-      "price": "RM 5,200",
-      "price_original": "RM 5,800",
+      "price": "$1,250",
+      "price_original": "$1,390",
       "price_save": "Save 10%"
     },
     {
@@ -2281,7 +2311,7 @@
       "vendor": "Skill-Based",
       "badge": "Skills",
       "name": "AI & Machine Learning Bootcamp",
-      "description": "Python, scikit-learn, model evaluation and capstone — MY-context ML literacy in five days.",
+      "description": "Python, scikit-learn, model evaluation and capstone — US-context ML literacy in five days.",
       "level": "Intermediate",
       "rating": 4.8,
       "reviews": 118,
@@ -2289,8 +2319,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "9 Sep 2026",
-      "price": "RM 3,800",
-      "price_original": "RM 4,200",
+      "price": "$910",
+      "price_original": "$1,010",
       "price_save": "Save 10%"
     },
     {
@@ -2300,7 +2330,7 @@
       "vendor": "Skill-Based",
       "badge": "Skills",
       "name": "Cyber Security Bootcamp",
-      "description": "Blue-team, ethical hacking labs and IR tabletop — security champions for Malaysian enterprises.",
+      "description": "Blue-team, ethical hacking labs and IR tabletop — security champions for US enterprises.",
       "level": "Foundation→Intermediate",
       "rating": 4.9,
       "reviews": 132,
@@ -2308,8 +2338,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "16 Sep 2026",
-      "price": "RM 3,600",
-      "price_original": "RM 4,000",
+      "price": "$860",
+      "price_original": "$960",
       "price_save": "Save 10%"
     },
     {
@@ -2327,8 +2357,8 @@
       "has_detail_page": true,
       "duration": "6 days / 48 hrs",
       "next_intake": "23 Sep 2026",
-      "price": "RM 3,400",
-      "price_original": "RM 3,800",
+      "price": "$820",
+      "price_original": "$910",
       "price_save": "Save 11%"
     },
     {
@@ -2346,8 +2376,8 @@
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
       "next_intake": "30 Sep 2026",
-      "price": "RM 2,900",
-      "price_original": "RM 3,200",
+      "price": "$700",
+      "price_original": "$770",
       "price_save": "Save 9%"
     },
     {
@@ -2365,8 +2395,8 @@
       "has_detail_page": true,
       "duration": "6 days / 48 hrs",
       "next_intake": "7 Oct 2026",
-      "price": "RM 3,500",
-      "price_original": "RM 3,900",
+      "price": "$840",
+      "price_original": "$940",
       "price_save": "Save 10%"
     },
     {
@@ -2384,8 +2414,8 @@
       "has_detail_page": true,
       "duration": "2 days / 16 hrs",
       "next_intake": "14 Oct 2026",
-      "price": "RM 890",
-      "price_original": "RM 1,050",
+      "price": "$210",
+      "price_original": "$250",
       "price_save": "Save 15%"
     }
   ]

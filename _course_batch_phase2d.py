@@ -10,7 +10,7 @@
   7. DevNet Associate (200-901)
   8. MS-700: Managing Microsoft Teams
 
-Pricing 100-250 RM below Iverson Malaysia reference rates.
+Pricing 100-250 RM below Iverson United States reference rates.
 """
 from _course_data import HERO_IMG, common_meta
 
@@ -139,16 +139,16 @@ BATCH.append(dict(
         ("Recommended next","SC-200 or SC-300","Security Operations or Identity & Access depth.","View SC-200 \u2192")],
     path_name="Azure security",
     path_chips=[("AZ-104","prev"),("AZ-500","you"),("SC-200","next"),("SC-300","prev"),("CISSP","prev")],
-    salary_html='Expected salary range after AZ-500: <strong style="color:#86efac">RM 11,500 \u2013 RM 18,500/month</strong> for cloud security and Azure-security roles in MY MNCs and banks.',
+    salary_html='Expected salary range after AZ-500: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud security and Azure-security roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our AZ-500","engineers say."),
     reviews_summary=("4.8",87,11,2,116),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","CA build lab is the closest thing to actual work I've ever done in a cert course. Walked back to my company on Monday and rolled out the same 4-persona model.","rav-b","FA","Faiz Anuar","Cloud Security Engineer \u00b7 Maybank","\u2713 Passed first attempt \u00b7 836/1000"),
+        ("\u2605\u2605\u2605\u2605\u2605","CA build lab is the closest thing to actual work I've ever done in a cert course. Walked back to my company on Monday and rolled out the same 4-persona model.","rav-b","FA","Faiz Anuar","Cloud Security Engineer \u00b7 Financial Services","\u2713 Passed first attempt \u00b7 836/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Coming from CISSP. AZ-500 with Nexperts gave me the Azure-operational depth I was missing. Sentinel KQL drill was the most valuable single drill of any cert course.","rav-m","SD","Sumathi Devaraj","Senior Security Engineer \u00b7 Standard Chartered GBS","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Defender XDR is moving fast \u2014 the 2026 update content was current. The instructor's playbook for the new unified surface is gold.","rav-g","HC","Harsh Chandiramani","DevSecOps Engineer \u00b7 Astro Digital","\u2713 Passed first attempt \u00b7 798/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Hardening sprint cut our company's secure-score gap by 38 points after I went back. The course paid for itself in the first sprint.","rav-a","NW","Natalie Wong","Cloud Security Architect \u00b7 IHH Healthcare","\u2713 Passed first attempt \u00b7 858/1000")],
-    price="RM 4,300", price_orig="RM 4,800", price_save="Save 10%",
+    price="$1,030", price_orig="$1,150", price_save="Save 10%",
     price_note="Per person \u00b7 Includes Azure tenant, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -305,16 +305,16 @@ BATCH.append(dict(
         ("Recommended next","AZ-500 or AZ-305","Security depth or architecture breadth.","View AZ-500 \u2192")],
     path_name="Azure network engineer",
     path_chips=[("AZ-104","prev"),("AZ-700","you"),("AZ-500","next"),("AZ-305","prev"),("CCNA","prev")],
-    salary_html='Expected salary range after AZ-700: <strong style="color:#86efac">RM 11,000 \u2013 RM 17,500/month</strong> for cloud network engineer roles in MY MNCs.',
+    salary_html='Expected salary range after AZ-700: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud network engineer roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our AZ-700","engineers say."),
     reviews_summary=("4.8",83,14,3,82),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","Coming from CCNA + on-prem networking. AZ-700 with Nexperts was the bridge to Azure depth. The NVA insertion + Route Server lab was worth the entire course fee.","rav-b","KS","Karthik Sundaram","Senior Network Engineer \u00b7 Maxis","\u2713 Passed first attempt \u00b7 798/1000"),
-        ("\u2605\u2605\u2605\u2605\u2605","Virtual WAN secured-hub lab was the highlight. Most courses still teach the legacy hub-and-spoke. Nexperts is current.","rav-m","SF","Siti Fadzilah","Cloud Architect \u00b7 PETRONAS Digital","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Virtual WAN secured-hub lab was the highlight. Most courses still teach the legacy hub-and-spoke. Nexperts is current.","rav-m","SF","Siti Fadzilah","Cloud Architect \u00b7 Energy Sector","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Routing drill on the whiteboard is what got me through the exam. The topology questions in the real exam are exactly the same shape.","rav-g","BT","Benjamin Teh","Cloud Network Engineer \u00b7 Astro Digital","\u2713 Passed first attempt \u00b7 802/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Front Door + App Gateway lab solved a multi-region problem we'd been stuck on for 4 months. ROI immediate.","rav-a","NA","Nurul Aini","Senior DevOps Engineer \u00b7 Standard Chartered GBS","\u2713 Passed first attempt")],
-    price="RM 4,300", price_orig="RM 4,800", price_save="Save 10%",
+    price="$1,030", price_orig="$1,150", price_save="Save 10%",
     price_note="Per person \u00b7 Includes multi-region sandbox, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -471,7 +471,7 @@ BATCH.append(dict(
         ("Recommended next","MD-102 or AZ-500","Endpoint admin or security depth.","View MD-102 \u2192")],
     path_name="Modern workplace",
     path_chips=[("AZ-104","prev"),("AZ-140","you"),("MD-102","next"),("MS-700","prev"),("AZ-500","prev")],
-    salary_html='Expected salary range after AZ-140: <strong style="color:#86efac">RM 9,000 \u2013 RM 14,500/month</strong> for AVD / EUC engineer roles in MY MNCs.',
+    salary_html='Expected salary range after AZ-140: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for AVD / EUC engineer roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our AZ-140","engineers say."),
     reviews_summary=("4.7",80,17,3,68),
@@ -480,7 +480,7 @@ BATCH.append(dict(
         ("\u2605\u2605\u2605\u2605","FSLogix migration lab is the best single drill in the AVD space. We took the cloud-cache pattern straight back to my company.","rav-m","NN","Nadia Nazri","Senior Cloud Engineer \u00b7 Sime Darby","\u2713 Passed first attempt \u00b7 798/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","MSIX app attach packaging finally clicked thanks to the lab. The exam case study was almost identical \u2014 walked through it in 8 minutes.","rav-g","RA","Rajan Anwar","IT Architect \u00b7 KPMG MY","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Autoscale + scaling plan lab cut our company's AVD cost by 28% after I went back. Course paid for itself in a month.","rav-a","WP","Wong Pak Shun","Cloud Engineer \u00b7 Astro Digital","\u2713 Passed first attempt")],
-    price="RM 4,000", price_orig="RM 4,400", price_save="Save 9%",
+    price="$960", price_orig="$1,060", price_save="Save 9%",
     price_note="Per person \u00b7 Includes Azure tenant + AVD, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -630,16 +630,16 @@ BATCH.append(dict(
         ("Recommended next","MS-102 or AZ-140","Tenant administration or Virtual Desktop specialty.","View MS-102 \u2192")],
     path_name="Modern workplace",
     path_chips=[("MS-900","prev"),("MD-102","you"),("MS-102","next"),("AZ-140","prev"),("MS-700","prev")],
-    salary_html='Expected salary range after MD-102: <strong style="color:#86efac">RM 7,500 \u2013 RM 12,000/month</strong> for endpoint engineer / modern workplace roles in MY.',
+    salary_html='Expected salary range after MD-102: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for endpoint engineer / modern workplace roles in MY.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our MD-102","engineers say."),
     reviews_summary=("4.8",88,10,2,124),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Came from SCCM. The cloud-managed Intune patterns finally clicked. We migrated 2,000 endpoints to Intune the quarter after I cleared MD-102.","rav-b","HM","Hairul Mokhtar","Senior Endpoint Engineer \u00b7 PETRONAS Digital","\u2713 Passed first attempt \u00b7 836/1000"),
+        ("\u2605\u2605\u2605\u2605\u2605","Came from SCCM. The cloud-managed Intune patterns finally clicked. We migrated 2,000 endpoints to Intune the quarter after I cleared MD-102.","rav-b","HM","Hairul Mokhtar","Senior Endpoint Engineer \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 836/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Autopilot deployment lab is the most valuable single drill I've ever done. Walked back to my company on Monday and rolled out exactly the same pattern.","rav-m","SR","Sarawanan Ramani","Modern Workplace Consultant \u00b7 NTT MY","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Defender for Endpoint investigation lab was the highlight. We're now using the same approach for our SOC tier-2 process.","rav-g","NN","Nor Nazira","IT Security Engineer \u00b7 IHH Healthcare","\u2713 Passed first attempt \u00b7 802/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Best practical Microsoft cert I've taken. Mock-3 was harder than the real exam. Walked into the exam centre confident.","rav-a","BS","Beverly Soh","IT Support Lead \u00b7 KPMG MY","\u2713 Passed first attempt \u00b7 858/1000")],
-    price="RM 3,650", price_orig="RM 4,000", price_save="Save 9%",
+    price="$880", price_orig="$960", price_save="Save 9%",
     price_note="Per person \u00b7 Includes Intune sandbox, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -806,16 +806,16 @@ BATCH.append(dict(
         ("Recommended next","CCIE Security or CCNP Enterprise","CCIE Security (8-hour lab) or CCNP Enterprise for routing depth.","View CCNP Enterprise \u2192")],
     path_name="Cisco network security",
     path_chips=[("CCNA","prev"),("CCNP-S","you"),("CCIE-S","next"),("CCNP-Ent","prev"),("CISSP","prev")],
-    salary_html='Expected salary range after CCNP Security: <strong style="color:#86efac">RM 11,500 \u2013 RM 18,000/month</strong> for senior network-security engineer roles in MY MNCs and ISPs.',
+    salary_html='Expected salary range after CCNP Security: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for senior network-security engineer roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our CCNP Security","engineers say."),
     reviews_summary=("4.8",80,16,4,78),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","FTD migration lab is the only single drill I've ever done that maps directly to my actual job. We migrated 14 ASAs after the course using these exact patterns.","rav-b","RA","Rashid Ahmad","Senior Network Security Engineer \u00b7 TM Berhad","\u2713 SCOR + SNCF first attempt"),
-        ("\u2605\u2605\u2605\u2605","8 days is intense but worth every hour. ISE posture lab and Secure Access ZTNA lab are the most current Cisco content I've seen anywhere in MY.","rav-m","KM","Khairul Mohamed","Network Security Architect \u00b7 Maxis","\u2713 SCOR first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","Coming from CCNP Enterprise. The lateral move felt huge until the labs made it concrete. Cleared SCOR + SNCF in 5 weeks total.","rav-g","DT","Daniel Tee","Senior Engineer \u00b7 PETRONAS Digital","\u2713 SCOR + SNCF first attempt"),
+        ("\u2605\u2605\u2605\u2605","8 days is intense but worth every hour. ISE posture lab and Secure Access ZTNA lab are the most current Cisco content I've seen anywhere in the US.","rav-m","KM","Khairul Mohamed","Network Security Architect \u00b7 Maxis","\u2713 SCOR first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Coming from CCNP Enterprise. The lateral move felt huge until the labs made it concrete. Cleared SCOR + SNCF in 5 weeks total.","rav-g","DT","Daniel Tee","Senior Engineer \u00b7 Energy Sector","\u2713 SCOR + SNCF first attempt"),
         ("\u2605\u2605\u2605\u2605","XDR investigation lab was unexpected gold. We're now using Cisco XDR as our SOC primary console after I went back. Course paid for itself.","rav-a","SS","Sarvanan Sundaram","SOC Lead \u00b7 IHH Healthcare","\u2713 SCOR first attempt")],
-    price="RM 8,300", price_orig="RM 9,500", price_save="Save 13%",
+    price="$1,990", price_orig="$2,280", price_save="Save 13%",
     price_note="Per person \u00b7 Includes Cisco Security lab, both exam vouchers, courseware",
     sidebar_meta=[
         ("Duration","8 days / 64 hrs"),
@@ -982,7 +982,7 @@ BATCH.append(dict(
         ("Recommended next","CCIE Collaboration or Webex Spec.","CCIE Collab (8-hour lab) or Webex specialist tracks.","View CCNP Enterprise \u2192")],
     path_name="Cisco collaboration",
     path_chips=[("CCNA","prev"),("CCNP-C","you"),("CCIE-C","next"),("Webex Spec","prev"),("CCNP-Ent","prev")],
-    salary_html='Expected salary range after CCNP Collaboration: <strong style="color:#86efac">RM 10,500 \u2013 RM 16,500/month</strong> for senior UC engineer roles in MY MNCs and integrators.',
+    salary_html='Expected salary range after CCNP Collaboration: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for senior UC engineer roles in US enterprises and integrators.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our CCNP Collab","engineers say."),
     reviews_summary=("4.7",78,18,4,52),
@@ -990,8 +990,8 @@ BATCH.append(dict(
         ("\u2605\u2605\u2605\u2605\u2605","Most current Cisco collab content I've seen anywhere. Webex Calling + LGW lab is exactly what's selling in MY today. We won an RFP after I cleared the cert.","rav-b","JL","Jeremy Lim","Senior UC Engineer \u00b7 NTT MY","\u2713 CLCOR + CLCEI first attempt"),
         ("\u2605\u2605\u2605\u2605","Dial plan design is the only single drill that maps to my actual job. We migrated 4 sites onto a globalised E.164 plan after the course.","rav-m","SD","Saiful Daud","UC Architect \u00b7 Maxis","\u2713 CLCOR first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","Coming from cloud-only Webex. CCNP Collab gave me the on-prem and hybrid depth I was missing. Lab access for 30 days post-course was crucial.","rav-g","KP","Kavitha Panchavarnam","Webex Specialist \u00b7 Telekom MY","\u2713 CLCOR first attempt"),
-        ("\u2605\u2605\u2605\u2605","8 days is intense but the labs are unmatched. Cisco Meeting Server + Webex Contact Center labs were the highlights.","rav-a","HS","Hassan Suleiman","Network Engineer \u00b7 PETRONAS Digital","\u2713 CLCOR + CLCEI first attempt")],
-    price="RM 8,000", price_orig="RM 9,200", price_save="Save 13%",
+        ("\u2605\u2605\u2605\u2605","8 days is intense but the labs are unmatched. Cisco Meeting Server + Webex Contact Center labs were the highlights.","rav-a","HS","Hassan Suleiman","Network Engineer \u00b7 Energy Sector","\u2713 CLCOR + CLCEI first attempt")],
+    price="$1,920", price_orig="$2,210", price_save="Save 13%",
     price_note="Per person \u00b7 Includes Cisco UC lab, both exam vouchers, courseware",
     sidebar_meta=[
         ("Duration","8 days / 64 hrs"),
@@ -1155,16 +1155,16 @@ BATCH.append(dict(
         ("Recommended next","DevNet Professional","Senior network-automation credential.","View CCNP-Ent \u2192")],
     path_name="Cisco network programmer",
     path_chips=[("CCNA","prev"),("DevNet Assoc.","you"),("DevNet Pro","next"),("CCNP-Ent","prev"),("Terraform","prev")],
-    salary_html='Expected salary range after DevNet Associate: <strong style="color:#86efac">RM 8,500 \u2013 RM 13,500/month</strong> for network automation engineer roles in MY MNCs and ISPs.',
+    salary_html='Expected salary range after DevNet Associate: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for network automation engineer roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our DevNet","engineers say."),
     reviews_summary=("4.8",84,13,3,86),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Coming from CCNA. The Python-reading drill was unexpectedly the most valuable thing I did. Cleared the exam two weeks after.","rav-b","BC","Brendan Choo","Senior Network Engineer \u00b7 PETRONAS Digital","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Coming from CCNA. The Python-reading drill was unexpectedly the most valuable thing I did. Cleared the exam two weeks after.","rav-b","BC","Brendan Choo","Senior Network Engineer \u00b7 Energy Sector","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","Meraki automator + Webex bot labs are exactly what's being asked for in production. We integrated 3 of these into our company workflow.","rav-m","NS","Nivedita Sharma","Network Automation Engineer \u00b7 Maxis","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","ACI Python build was the highlight. Most courses skip ACI for DevNet. Nexperts puts it front and centre. Worth the entire fee.","rav-g","SF","Syed Fadhli","SDN Engineer \u00b7 TM Berhad","\u2713 Passed first attempt \u00b7 798/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Best learn-to-code-for-networks course I've taken. The instructor reviews actual Python on the screen, not slides.","rav-a","JT","Jocelyn Tan","DevOps Engineer \u00b7 Astro Digital","\u2713 Passed first attempt")],
-    price="RM 5,000", price_orig="RM 5,500", price_save="Save 9%",
+    price="$1,200", price_orig="$1,320", price_save="Save 9%",
     price_note="Per person \u00b7 Includes DevNet sandbox, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","5 days / 40 hrs"),
@@ -1321,16 +1321,16 @@ BATCH.append(dict(
         ("Recommended next","MS-102 or AZ-140","Tenant administration or Virtual Desktop specialty.","View MS-102 \u2192")],
     path_name="Modern workplace",
     path_chips=[("MS-900","prev"),("MS-700","you"),("MS-102","next"),("MD-102","prev"),("AZ-140","prev")],
-    salary_html='Expected salary range after MS-700: <strong style="color:#86efac">RM 7,000 \u2013 RM 11,500/month</strong> for Teams admin / collaboration engineer roles in MY MNCs.',
+    salary_html='Expected salary range after MS-700: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for Teams admin / collaboration engineer roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our MS-700","engineers say."),
     reviews_summary=("4.8",87,11,2,98),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Live Event lab is exactly what's being asked for in production. Built a 2,500-attendee Town Hall the week after using these patterns.","rav-b","NA","Nadiah Aziz","M365 Administrator \u00b7 Maybank","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Live Event lab is exactly what's being asked for in production. Built a 2,500-attendee Town Hall the week after using these patterns.","rav-b","NA","Nadiah Aziz","M365 Administrator \u00b7 Financial Services","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Teams Phone with Direct Routing was the highlight. Coming from a Cisco background, the bridge made everything click. Cleared the cert in 1 week after class.","rav-m","TS","Tan Sue Ling","UC Engineer \u00b7 NTT MY","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","CQD investigation lab is genuinely the most useful single drill. We're now using CQD for every quarterly review at our company.","rav-g","BR","Bharath Ramachandran","IT Lead \u00b7 KPMG MY","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Best Microsoft cert prep I've taken. Mock-3 was harder than the real exam. Walked into the exam confident.","rav-a","NN","Norhanis Najib","Modern Workplace Consultant \u00b7 Sime Darby","\u2713 Passed first attempt")],
-    price="RM 3,200", price_orig="RM 3,500", price_save="Save 9%",
+    price="$770", price_orig="$840", price_save="Save 9%",
     price_note="Per person \u00b7 Includes Teams sandbox, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","3 days / 24 hrs"),

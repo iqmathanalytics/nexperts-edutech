@@ -18,7 +18,7 @@ A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
 R_NS = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
 REL_NS = "{http://schemas.openxmlformats.org/package/2006/relationships}"
 
-SITE = "https://www.nexpertsacademy.com"
+SITE = "https://www.nexpertsedutech.com"
 SLUG = "cisco-certification-path"
 VANITY_PATH = "/cisco-certification-path"
 IMG_SLUG = "cisco-certification-path"
@@ -330,12 +330,12 @@ def _apply_links(body: str) -> str:
         flags=re.DOTALL,
     )
 
-    body = body.replace("United States job market", "global and Malaysian job market")
+    body = body.replace("United States job market", "global and US job market")
     body = body.replace("United States technology sector", "global technology sector")
-    body = body.replace("US job market", "Malaysian and global job market")
+    body = body.replace("US job market", "US and global job market")
     body = body.replace("in the U.S. IT sector", "in the IT sector")
-    body = body.replace("across the United States", "across Malaysia and globally")
-    body = body.replace("in the United States", "in Malaysia and globally")
+    body = body.replace("across the United States", "across United States and globally")
+    body = body.replace("in the United States", "in the United States and globally")
     body = body.replace("Employers across the country", "Employers across the region")
     body = re.sub(
         r'<p>"([^"]+)"</p>\s*<p>([^<]{2,80})</p>',
@@ -428,7 +428,7 @@ def build_page() -> None:
     nav = render_site_nav(variant="inner", current_path=path)
 
     html = f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -439,7 +439,7 @@ def build_page() -> None:
 <meta property="og:description" content="{_esc(META_DESC)}">
 <meta property="og:url" content="{SITE}{path}">
 <meta property="og:image" content="{SITE}/image/nexperts-logo.png">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{_esc(META_TITLE)}">
@@ -495,19 +495,19 @@ footer a{{color:rgba(255,255,255,.65);text-decoration:none}}
         <p>Professional-level enterprise networking after CCNA.</p>
         <span class="card-link">Learn more →</span>
       </a>
-      <a class="card" href="/contact-us">
+      <a class="card" href="/contact">
         <h3>Contact</h3>
         <p>Corporate training enquiry.</p>
         <span class="card-link">Learn more →</span>
       </a>
     </div>
-  <p style="margin-top:2rem"><a href="/contact-us#enquire" style="color:var(--blue);font-weight:700">Enquire about Cisco certification training →</a></p>
+  <p style="margin-top:2rem"><a href="/contact#enquire" style="color:var(--blue);font-weight:700">Enquire about Cisco certification training →</a></p>
 </section>
 <footer>
-  <p>© Nexperts Academy Sdn Bhd · <a href="/">Home</a> · <a href="/blog">Blog</a> · <a href="/privacy-policy">Privacy</a></p>
+  <p>© Nexperts Edutech LLC · <a href="/">Home</a> · <a href="/blog">Blog</a> · <a href="/privacy-policy">Privacy</a></p>
 </footer>
 <script src="/js/site-nav-mobile.js" defer></script>
-<a href="https://wa.me/601112216870" class="nx-wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with Nexperts Academy on WhatsApp">
+<a href="https://wa.me/17322666840" class="nx-wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with Nexperts EduTech on WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
 </a>
 </body>

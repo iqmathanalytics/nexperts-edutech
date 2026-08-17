@@ -6,11 +6,11 @@ from _course_data import HERO_IMG, common_meta
 BATCH = [
     dict(
         slug="fortinet-certified-professional-network-security",
-        seo_title="Fortinet Certified Professional Course in Malaysia | Nexperts Academy",
-        seo_description="Master FortiGate, VPN, SD-WAN, IPS, and Security Fabric with Fortinet Certified Professional Network Security training in Malaysia.",
+        seo_title="Fortinet Certified Professional Course in the United States | Nexperts EduTech",
+        seo_description="Master FortiGate, VPN, SD-WAN, IPS, and Security Fabric with Fortinet Certified Professional Network Security training in the United States.",
         canonical_path="/fortinet-certified-professional-network-security-course-malaysia",
         title="Fortinet FCP Network Security",
-        title_html="Fortinet Certified Professional<br><em>Network Security Course in Malaysia</em>",
+        title_html="Fortinet Certified Professional<br><em>Network Security Course in the United States</em>",
         vendor_short="Fortinet",
         watermark="FCP",
         crumb_vendor="Fortinet",
@@ -35,7 +35,7 @@ BATCH = [
             ("🌐", "Secure SD-WAN", "Link monitoring, traffic steering and WAN optimisation")],
         overview_eyebrow="Fortinet Certified Professional",
         overview_head=("Network security training", "for enterprise defenders."),
-        overview_p1="Build in-demand cybersecurity and network security skills with the Fortinet Certified Professional (FCP) Network Security course in Malaysia. This programme helps IT professionals, network engineers, security administrators and cybersecurity specialists gain hands-on expertise deploying, configuring, managing and securing enterprise networks with Fortinet technologies.",
+        overview_p1="Build in-demand cybersecurity and network security skills with the Fortinet Certified Professional (FCP) Network Security course in the United States. This programme helps IT professionals, network engineers, security administrators and cybersecurity specialists gain hands-on expertise deploying, configuring, managing and securing enterprise networks with Fortinet technologies.",
         overview_p2="The Fortinet Certified Professional (FCP) certification validates your ability to secure networks and applications through deployment, management, monitoring and troubleshooting of Fortinet solutions — including FortiGate firewalls, VPNs, SD-WAN, IPS, web filtering and advanced threat protection.",
         overview_quote="Fortinet powers security for enterprises, MSSPs and governments worldwide. FCP proves you can operate FortiGate and Security Fabric in production — not just pass a theory exam.",
         overview_p3="Whether you are advancing your cybersecurity career, strengthening network security expertise or preparing for official Fortinet certification exams, this course delivers the knowledge and practical experience required to succeed.",
@@ -43,7 +43,7 @@ BATCH = [
             {
                 "eyebrow": "Why Choose Fortinet Certified Professional Network Security Training?",
                 "eyebrow_class": "m",
-                "intro": "Modern organisations rely on secure and resilient networks to protect critical business assets. As cyber threats evolve, demand for certified Fortinet professionals is growing across Malaysia and globally.",
+                "intro": "Modern organisations rely on secure and resilient networks to protect critical business assets. As cyber threats evolve, demand for certified Fortinet professionals is growing across United States and globally.",
                 "bullets": [
                     "Master FortiGate firewall administration",
                     "Configure advanced network security policies",
@@ -146,8 +146,8 @@ BATCH = [
                 "footer": "With organisations increasingly adopting Fortinet technologies, certified professionals remain highly sought after across banking, healthcare, government, telecommunications, cloud services and enterprise IT sectors.",
             },
             {
-                "eyebrow": "Why Learn with Nexperts Academy?",
-                "intro": "At Nexperts Academy, our training programmes are designed to provide practical, industry-focused cybersecurity education.",
+                "eyebrow": "Why Learn with Nexperts EduTech?",
+                "intro": "At Nexperts EduTech, our training programmes are designed to provide practical, industry-focused cybersecurity education.",
                 "subtitle": "Benefits of training with us",
                 "bullets": [
                     "Expert-led instructor training",
@@ -160,9 +160,9 @@ BATCH = [
                     "Certification exam preparation assistance"],
             },
             {
-                "eyebrow": "Online Fortinet Certification Training in Malaysia",
+                "eyebrow": "Online Fortinet Certification Training in the United States",
                 "eyebrow_class": "m",
-                "intro": "Nexperts Academy offers flexible online Fortinet certification training for students and working professionals across Malaysia.",
+                "intro": "Nexperts EduTech offers flexible online Fortinet certification training for students and working professionals across United States.",
                 "subtitle": "Training options include",
                 "bullets": [
                     "Live online classes",
@@ -345,7 +345,7 @@ BATCH = [
             ("FCP", "you"),
             ("NSE 7", "next"),
             ("CSA", "next")],
-        salary_html='Expected salary range after FCP + experience: <strong style="color:#86efac">RM 7,000 – RM 13,500/month</strong> for network security and firewall roles in Malaysia.',
+        salary_html='Expected salary range after FCP + experience: <strong style="color:#86efac">competitive US market pay</strong> for network security and firewall roles in the United States.',
         reviews_eyebrow="Student Reviews",
         reviews_head=("What our Fortinet", "graduates say."),
         reviews_summary=(4.8, 96, 11, 2, 118),
@@ -365,7 +365,7 @@ BATCH = [
                 "rav-m",
                 "LS",
                 "Lee Suet May",
-                "Firewall Admin · Maxis",
+                "Firewall Admin · Telecom Carrier",
                 "✓ Passed first attempt",
             ),
             (
@@ -386,8 +386,8 @@ BATCH = [
                 "IT Security Lead · Bank Islam",
                 "✓ Team certification",
             )],
-        price="RM 4,200",
-        price_orig="RM 4,650",
+        price="$1,010",
+        price_orig="$1,120",
         price_save="Save 10%",
         price_note="Per person · Includes FortiGate lab access, courseware and exam prep materials",
         sidebar_meta=[
@@ -407,7 +407,7 @@ BATCH = [
             "SD-WAN and VPN deployment labs",
             "Post-course instructor access (30 days)",
             "Exam objective mapping workbook",
-            "Certificate of completion — Nexperts Academy"],
+            "Certificate of completion — Nexperts EduTech"],
         verify_items=[
             "Fortinet certification via official Fortinet channels",
             "Nexperts course completion certificate",

@@ -11,7 +11,7 @@ Mix:
   7. ISC2 CC                (Certified in Cybersecurity)
   8. ISC2 SSCP              (Systems Security Certified Practitioner)
 
-Pricing calibrated 100-200 RM below Malaysian market rates (Iverson reference).
+Pricing calibrated 100-200 RM below US market rates (Iverson reference).
 """
 from _course_data import HERO_IMG, common_meta
 
@@ -39,7 +39,7 @@ BATCH.append(dict(
     overview_head=("Where AI security stops","being wishful thinking."),
     overview_p1="SecAI+ is CompTIA's first AI-focused security credential and the first vendor-neutral cert that explicitly covers both sides of the AI-security coin: how to secure AI systems and how to use AI safely in cybersecurity operations.",
     overview_p2="At Nexperts, SecAI+ is taught on a real AI lab range. We jailbreak a deployed LLM application, extract training data, poison a fine-tune, and on the defensive side build an AI-assisted SOC triage workflow. By day 4 you have hands-on experience attacking and defending GenAI in production.",
-    overview_quote="Every Malaysian enterprise is rushing to deploy GenAI. Most have no idea how to secure it. SecAI+ is the first credential that proves you do.",
+    overview_quote="Every US enterprise is rushing to deploy GenAI. Most have no idea how to secure it. SecAI+ is the first credential that proves you do.",
     overview_p3="The 2026 SecAI+ objectives map to OWASP LLM Top 10, MITRE ATLAS, NIST AI RMF and the EU AI Act \u2014 the four frameworks that will define AI-security audits for the next decade. We cover all four with hands-on labs.",
     who_for=[
         ("\U0001F6E1\ufe0f","Cybersecurity professionals","Already in security and now responsible for protecting AI systems being deployed at your company."),
@@ -90,7 +90,7 @@ BATCH.append(dict(
             "NIST AI Risk Management Framework \u2014 GOVERN, MAP, MEASURE, MANAGE",
             "ISO/IEC 42001 \u2014 AI management system controls",
             "EU AI Act risk tiers and obligations",
-            "Malaysia AI guidelines and PDPA intersect with AI",
+            "United States AI guidelines and privacy requirements intersect with AI",
             "Vendor / model risk assessment templates",
             "Lab: Run a SecAI risk assessment on a real internal AI use-case"])],
     labs_eyebrow="Hands-On AI Lab Range",
@@ -147,16 +147,16 @@ BATCH.append(dict(
         ("Recommended next","C|OASP or SecurityX","Offensive AI (C|OASP) for red-teamers, or SecurityX for security architects.","View C|OASP \u2192")],
     path_name="AI-security practitioner",
     path_chips=[("Security+","prev"),("SecAI+","you"),("C|OASP","next"),("SecurityX","prev"),("CISO Track","prev")],
-    salary_html='Expected salary range after SecAI+: <strong style="color:#86efac">RM 12,000 \u2013 RM 22,000/month</strong> for AI-security and ML-security engineering roles in MNC environments.',
+    salary_html='Expected salary range after SecAI+: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for AI-security and ML-security engineering roles in MNC environments.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our SecAI+","graduates say."),
     reviews_summary=("4.9",92,7,1,46),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Best new cert I've taken in years. The adversarial sprint genuinely changed how I evaluate every GenAI proposal at work. Cleared SecAI+ on the first attempt.","rav-b","FH","Faridah Hassan","Security Architect \u00b7 Maybank","\u2713 Passed first attempt \u00b7 814/900"),
+        ("\u2605\u2605\u2605\u2605\u2605","Best new cert I've taken in years. The adversarial sprint genuinely changed how I evaluate every GenAI proposal at work. Cleared SecAI+ on the first attempt.","rav-b","FH","Faridah Hassan","Security Architect \u00b7 Financial Services","\u2713 Passed first attempt \u00b7 814/900"),
         ("\u2605\u2605\u2605\u2605\u2605","I was the first ML engineer at my company tasked with 'security'. Walked into class scared. Walked out with a real defensive playbook. The lab range is incredible.","rav-m","SK","Sundaram Kumaresan","ML Engineer \u00b7 RHB","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","NIST AI RMF and EU AI Act mapping was the highlight for me. Took the templates back to my company's compliance team and we're now using them as the baseline.","rav-g","ZL","Zalina Latif","Compliance Officer \u00b7 PETRONAS","\u2713 Passed first attempt \u00b7 798/900"),
+        ("\u2605\u2605\u2605\u2605\u2605","NIST AI RMF and EU AI Act mapping was the highlight for me. Took the templates back to my company's compliance team and we're now using them as the baseline.","rav-g","ZL","Zalina Latif","Compliance Officer \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 798/900"),
         ("\u2605\u2605\u2605\u2605\u2605","Fellow CISO mates were skeptical of 'another cert'. SecAI+ is genuinely different. The level of technical content makes you credible to your AI engineering team.","rav-a","LK","Lim Kok Wai","CISO \u00b7 IHH Healthcare","\u2713 Passed first attempt \u00b7 856/900")],
-    price="RM 5,200", price_orig="RM 5,800", price_save="Save 10%",
+    price="$1,250", price_orig="$1,390", price_save="Save 10%",
     price_note="Per person \u00b7 Includes AI lab range, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -228,7 +228,7 @@ BATCH.append(dict(
             "Risk methodologies \u2014 quantitative and qualitative",
             "Policy, standards, procedures and guidelines hierarchy",
             "Supply-chain risk management and vendor assessments",
-            "Privacy frameworks \u2014 GDPR, PDPA, CCPA mapping",
+            "Privacy frameworks \u2014 GDPR, privacy requirements, CCPA mapping",
             "Compliance frameworks \u2014 ISO 27001, NIST CSF, PCI DSS",
             "Lab: Build a third-party risk register for 12 vendors"]),
         ("02","Security Architecture",[
@@ -306,16 +306,16 @@ BATCH.append(dict(
         ("Recommended next","CISM, CISSP or CCSP","CISM or CISSP for security leadership; CCSP for cloud-security depth.","View CISM \u2192")],
     path_name="security architect",
     path_chips=[("Security+","prev"),("CySA+","prev"),("SecurityX","you"),("CISM","next"),("CISSP","prev")],
-    salary_html='Expected salary range after SecurityX: <strong style="color:#86efac">RM 14,000 \u2013 RM 22,000/month</strong> for senior security architect and lead security engineer roles.',
+    salary_html='Expected salary range after SecurityX: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for senior security architect and lead security engineer roles.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our SecurityX","graduates say."),
     reviews_summary=("4.7",80,17,3,84),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Toughest CompTIA cert by a mile, and Nexperts treats it that way. The architecture studio approach is genuinely the best cert prep I've experienced.","rav-b","DR","Daniel Rajan","Lead Security Engineer \u00b7 Maybank","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","Came in as a Security+ holder with 6 years experience. SecurityX showed me how much I'd been operating tactically without the architectural lens. Career-defining course.","rav-m","NA","Nor Aishah","Senior Security Architect \u00b7 PETRONAS Digital","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Toughest CompTIA cert by a mile, and Nexperts treats it that way. The architecture studio approach is genuinely the best cert prep I've experienced.","rav-b","DR","Daniel Rajan","Lead Security Engineer \u00b7 Financial Services","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Came in as a Security+ holder with 6 years experience. SecurityX showed me how much I'd been operating tactically without the architectural lens. Career-defining course.","rav-m","NA","Nor Aishah","Senior Security Architect \u00b7 Energy Sector","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","The OT/ICS segmentation lab was the highlight. Most security courses ignore OT completely. We took the Purdue-model patterns straight back to my company's manufacturing arm.","rav-g","KW","Khairil Wan","Security Manager \u00b7 Sime Darby Plantation","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","Mock-3 simulation was harder than the real exam. The architecture review board peer session was uncomfortable in the best possible way. Cleared the exam first attempt.","rav-a","BH","Brendan Heng","Cybersecurity Architect \u00b7 IHH Healthcare","\u2713 Passed first attempt")],
-    price="RM 6,300", price_orig="RM 7,000", price_save="Save 10%",
+    price="$1,510", price_orig="$1,680", price_save="Save 10%",
     price_note="Per person \u00b7 Includes architecture studio, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","5 days / 40 hrs"),
@@ -465,16 +465,16 @@ BATCH.append(dict(
         ("Recommended next","CKA, RHCSA or Terraform","Kubernetes (CKA), Red Hat (RHCSA) or Infrastructure-as-Code (Terraform).","View CKA \u2192")],
     path_name="Linux / DevOps",
     path_chips=[("A+","prev"),("Network+","prev"),("Linux+","you"),("CKA","next"),("RHCSA","prev")],
-    salary_html='Expected salary range after Linux+: <strong style="color:#86efac">RM 6,500 \u2013 RM 11,000/month</strong> for cloud / Linux engineer roles in MY enterprises.',
+    salary_html='Expected salary range after Linux+: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud / Linux engineer roles in MY enterprises.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our Linux+","graduates say."),
     reviews_summary=("4.8",85,12,3,138),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","Came from Windows admin. Linux+ with Nexperts was the bridge I needed. The 4-VM fleet you operate every day is exactly what made the cert stick.","rav-b","AI","Aiman Ismail","Cloud Engineer \u00b7 Astro Digital","\u2713 Passed first attempt \u00b7 822/900"),
-        ("\u2605\u2605\u2605\u2605\u2605","SELinux enforcement sprint changed my life. I'd been disabling SELinux for years out of frustration. The course showed me how to actually use it correctly.","rav-m","DH","Divya Hariharan","DevOps Engineer \u00b7 Maybank","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","SELinux enforcement sprint changed my life. I'd been disabling SELinux for years out of frustration. The course showed me how to actually use it correctly.","rav-m","DH","Divya Hariharan","DevOps Engineer \u00b7 Financial Services","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Performance hunt lab is genuinely the best Linux troubleshooting drill I've ever done. The instructor stages real degradation and you fix it under timer.","rav-g","JX","Jason Xie","Senior SysAdmin \u00b7 Sime Darby ICT","\u2713 Passed first attempt \u00b7 798/900"),
-        ("\u2605\u2605\u2605\u2605\u2605","Best Linux course in MY by a mile. The PBQ workshop is what gets you over the line on the live-shell items. Cleared the exam two weeks after the course.","rav-a","NK","Norhayati Kassim","Linux Admin \u00b7 PETRONAS","\u2713 Passed first attempt \u00b7 856/900")],
-    price="RM 4,400", price_orig="RM 4,900", price_save="Save 10%",
+        ("\u2605\u2605\u2605\u2605\u2605","Best Linux course in the US by a mile. The PBQ workshop is what gets you over the line on the live-shell items. Cleared the exam two weeks after the course.","rav-a","NK","Norhayati Kassim","Linux Admin \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 856/900")],
+    price="$1,060", price_orig="$1,180", price_save="Save 10%",
     price_note="Per person \u00b7 Includes 4 cloud VMs, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","5 days / 40 hrs"),
@@ -523,7 +523,7 @@ BATCH.append(dict(
     overview_head=("Where the SOC stops","being a black box."),
     overview_p1="CSA is EC-Council's entry credential to the Security Operations Centre career path. It validates that you can triage alerts, hunt threats, respond to incidents and operate the modern SIEM stack at Tier 1 / Tier 2 level.",
     overview_p2="At Nexperts, CSA is delivered on our SOC Range \u2014 a real working SOC environment with Splunk Enterprise, Elastic, Microsoft Sentinel and a curated stream of attack-and-defence telemetry. By day 3 you've handled 30+ alerts and led an incident from detection to closure.",
-    overview_quote="The job market for SOC analysts in Malaysia is hot. The bar to enter it is hands-on experience, not certificates. CSA gives you both \u2014 if it's taught right.",
+    overview_quote="The job market for SOC analysts in the United States is hot. The bar to enter it is hands-on experience, not certificates. CSA gives you both \u2014 if it's taught right.",
     overview_p3="The 2026 CSA objectives sharpened the focus on cloud SIEM, behavioural analytics, automated triage and the analyst-to-engineer career bridge. We cover all four with hands-on labs.",
     who_for=[
         ("\U0001F31F","SOC analyst aspirants","Wanting to enter the SOC profession. CSA is the strongest hands-on entry credential."),
@@ -631,16 +631,16 @@ BATCH.append(dict(
         ("Recommended next","CTIA, CHFI or CySA+","Threat intel (CTIA), forensics (CHFI), or CompTIA's SOC track (CySA+).","View CTIA \u2192")],
     path_name="SOC analyst",
     path_chips=[("Security+","prev"),("CSA","you"),("CTIA","next"),("CHFI","prev"),("CISM","prev")],
-    salary_html='Expected salary range after CSA: <strong style="color:#86efac">RM 4,500 \u2013 RM 8,000/month</strong> for Tier 1 / Tier 2 SOC analyst roles in Malaysian MSSPs and enterprises.',
+    salary_html='Expected salary range after CSA: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for Tier 1 / Tier 2 SOC analyst roles in US MSSPs and enterprises.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our CSA","graduates say."),
     reviews_summary=("4.8",84,13,3,168),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","Started as a helpdesk technician. Three days at Nexperts and I had a job offer at an MSSP within the month. The SOC Range is the difference \u2014 you walk in able to actually do the job.","rav-b","HM","Hairul Mohamed","SOC Analyst T1 \u00b7 LGMS","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","Cybersec final-year student walked in. Walked out with a credential, real SIEM hours, and confidence. Got hired at a bank's SOC three weeks later.","rav-m","SS","Sara Sundaram","SOC Analyst \u00b7 Maybank","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Cybersec final-year student walked in. Walked out with a credential, real SIEM hours, and confidence. Got hired at a bank's SOC three weeks later.","rav-m","SS","Sara Sundaram","SOC Analyst \u00b7 Financial Services","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Coming from NOC. CSA was the bridge I needed. Multi-SIEM exposure was the real gold \u2014 most of my interviews ask about Splunk and Sentinel.","rav-g","BC","Brandon Chai","SOC Analyst T2 \u00b7 NTT MY","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","Best entry SOC course in MY. The pcap hunt and ransomware IR labs were the highlights. I take Sigma rules to interviews now and people are impressed.","rav-a","ZB","Zarina Bahari","SOC Analyst \u00b7 RHB","\u2713 Passed first attempt")],
-    price="RM 4,000", price_orig="RM 4,400", price_save="Save 9%",
+    price="$960", price_orig="$1,060", price_save="Save 9%",
     price_note="Per person \u00b7 Includes SOC Range access, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","3 days / 24 hrs"),
@@ -688,7 +688,7 @@ BATCH.append(dict(
     overview_eyebrow="What this course is",
     overview_head=("Where security stops","being a department."),
     overview_p1="CCISO is the executive cybersecurity certification. It validates that you can govern, fund, lead and strategically position cybersecurity at the C-suite level \u2014 not just operate the function. It's built by current and former CISOs for those on the same path.",
-    overview_p2="At Nexperts, CCISO is delivered as an executive workshop. Case studies are built from real Malaysian CISO conversations \u2014 BNM RMiT alignment, ransomware board briefings, M&A security integration, vendor consolidation, building security from scratch. By day 5 you've worked through six executive scenarios and produced board-ready artefacts.",
+    overview_p2="At Nexperts, CCISO is delivered as an executive workshop. Case studies are built from real US CISO conversations \u2014 US banking regulatory alignment, ransomware board briefings, M&A security integration, vendor consolidation, building security from scratch. By day 5 you've worked through six executive scenarios and produced board-ready artefacts.",
     overview_quote="A CISO doesn't operate technology. A CISO operates context, capital and consequence. CCISO is the cert that proves you can do all three.",
     overview_p3="The 2026 CCISO objectives sharpened the focus on supply-chain governance, AI risk, board-level reporting and cyber-insurance strategy. We cover all four with executive case studies.",
     who_for=[
@@ -710,7 +710,7 @@ BATCH.append(dict(
     modules=[
         ("01","Governance, Risk & Compliance",[
             "Information security governance models",
-            "Regulatory landscape \u2014 PDPA, BNM RMiT, GDPR, NIST CSF",
+            "Regulatory landscape \u2014 privacy requirements, US banking regulatory, GDPR, NIST CSF",
             "Risk management frameworks and quantification",
             "Privacy programme leadership",
             "Board reporting and executive communication",
@@ -797,16 +797,16 @@ BATCH.append(dict(
         ("Recommended next","CISM, CRISC or CGEIT","CISM (security management), CRISC (risk leadership), CGEIT (board-level governance).","View CISM \u2192")],
     path_name="cybersecurity executive",
     path_chips=[("CISSP","prev"),("CISM","prev"),("CCISO","you"),("CRISC","next"),("CGEIT","prev")],
-    salary_html='Expected salary range after CCISO: <strong style="color:#86efac">RM 25,000 \u2013 RM 60,000/month</strong> for CISO and senior security executive roles in MY enterprises and MNCs.',
+    salary_html='Expected salary range after CCISO: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for CISO and senior security executive roles in MY enterprises and MNCs.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our CCISO","graduates say."),
     reviews_summary=("4.9",90,9,1,42),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Best executive cyber programme I've sat through. The CISO-led case studies are unlike anything in any other cert. Promoted to CISO 5 months later.","rav-b","RA","Razlan Abdullah","CISO \u00b7 Bank Islam Malaysia","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Best executive cyber programme I've sat through. The CISO-led case studies are unlike anything in any other cert. Promoted to CISO 5 months later.","rav-b","RA","Razlan Abdullah","CISO \u00b7 Bank Islam United States","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","Came in as a senior security director. CCISO with Nexperts gave me the framework I'd been missing for board-level conversations. Career-defining.","rav-m","SP","Sangeetha Pillai","Director Cybersecurity \u00b7 IHH Healthcare","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","Vendor-risk and M&A integration case studies were genuinely the most valuable training I've taken in 18 years in security. The peer-review board is uncomfortable in the best way.","rav-g","TF","Tony Foo","Group CISO \u00b7 Sime Darby Plantation","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","I was apprehensive about another cert. CCISO is genuinely different. The board-pack lab and capital-budget defence drill have changed how I work. Worth every ringgit.","rav-a","NK","Norazlin Kamaruddin","CISO \u00b7 Astro Malaysia","\u2713 Passed first attempt")],
-    price="RM 9,300", price_orig="RM 10,500", price_save="Save 11%",
+        ("\u2605\u2605\u2605\u2605\u2605","I was apprehensive about another cert. CCISO is genuinely different. The board-pack lab and capital-budget defence drill have changed how I work. Worth every ringgit.","rav-a","NK","Norazlin Kamaruddin","CISO \u00b7 Astro United States","\u2713 Passed first attempt")],
+    price="$2,230", price_orig="$2,520", price_save="Save 11%",
     price_note="Per person \u00b7 Includes case studies, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","5 days / 40 hrs"),
@@ -956,16 +956,16 @@ BATCH.append(dict(
         ("Recommended next","CHFI or CCISO","CHFI for digital forensics depth, CCISO for executive trajectory.","View CHFI \u2192")],
     path_name="threat intelligence analyst",
     path_chips=[("CSA","prev"),("CTIA","you"),("CHFI","next"),("CCISO","prev"),("CISM","prev")],
-    salary_html='Expected salary range after CTIA: <strong style="color:#86efac">RM 8,500 \u2013 RM 14,500/month</strong> for threat intelligence and senior hunt roles in MY MSSPs and enterprises.',
+    salary_html='Expected salary range after CTIA: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for threat intelligence and senior hunt roles in MY MSSPs and enterprises.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our CTIA","graduates say."),
     reviews_summary=("4.8",83,14,3,86),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Best intel course in MY by a country mile. The Intel Range and the dark-web monitoring labs are unique. Got promoted to senior intel analyst three months after.","rav-b","DA","Daniel Aaron","Senior Threat Intel Analyst \u00b7 Maybank","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","ACH analysis sprint changed how I look at every alert. The discipline behind 'good intel vs gossip' is genuinely teachable, and Nexperts teaches it.","rav-m","RR","Rashidah Roslan","Threat Intel Lead \u00b7 PETRONAS","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Best intel course in MY by a country mile. The Intel Range and the dark-web monitoring labs are unique. Got promoted to senior intel analyst three months after.","rav-b","DA","Daniel Aaron","Senior Threat Intel Analyst \u00b7 Financial Services","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","ACH analysis sprint changed how I look at every alert. The discipline behind 'good intel vs gossip' is genuinely teachable, and Nexperts teaches it.","rav-m","RR","Rashidah Roslan","Threat Intel Lead \u00b7 Energy Sector","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Coming from SOC L2. CTIA was the credential and the bridge into our intel team. The audience-adaptation lab is what got me an internal transfer.","rav-g","KW","Khairul Wahab","Threat Hunter \u00b7 NTT MY","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","The MISP / STIX operationalisation lab tied everything together. We're building an intel function at my company and I now own that workstream entirely.","rav-a","SS","Saraswathi Subramanian","Cyber Intel Manager \u00b7 RHB","\u2713 Passed first attempt")],
-    price="RM 5,600", price_orig="RM 6,200", price_save="Save 10%",
+    price="$1,340", price_orig="$1,490", price_save="Save 10%",
     price_note="Per person \u00b7 Includes Intel Range, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","3 days / 24 hrs"),
@@ -1015,7 +1015,7 @@ BATCH.append(dict(
     overview_p1="ISC2 CC (Certified in Cybersecurity) is the world's most-earned new cybersecurity credential. ISC2 made the exam free \u2014 and our role is to make sure you pass it on the first attempt with real understanding, not just memorisation.",
     overview_p2="At Nexperts, CC is delivered as a structured 3-day programme. Each domain is anchored to a real working scenario (an access-review at a bank, a small-business BC/DR plan, a phishing IR drill). By day 3 you've not only passed CC content \u2014 you have stories that recruiters love.",
     overview_quote="ISC2 made the CC exam free for the right reason \u2014 to grow the profession. That doesn't mean it is easy. Five domains. Real concepts. Real tradecraft.",
-    overview_p3="The 2026 CC objectives stay focused on the five core domains \u2014 we cover all five with real-world scenarios drawn from Malaysian SMEs, banks and MSSPs. Most of our graduates are in cybersecurity roles within 6 months of the cert.",
+    overview_p3="The 2026 CC objectives stay focused on the five core domains \u2014 we cover all five with real-world scenarios drawn from US SMEs, banks and MSSPs. Most of our graduates are in cybersecurity roles within 6 months of the cert.",
     who_for=[
         ("\U0001F31F","Career switchers","Coming from non-IT backgrounds. CC is the cleanest first step into cybersecurity globally."),
         ("\U0001F393","Students & graduates","University, polytechnic, TVET. CC is the most-respected entry credential and the exam is free."),
@@ -1031,7 +1031,7 @@ BATCH.append(dict(
     prereqs_note="No experience? No prereq? You are exactly the audience CC was designed for.",
     curriculum_eyebrow="Course Curriculum",
     curriculum_head=("Five domains.","One foundation."),
-    curriculum_intro="CC is structured into Security Principles, BC/DR/IR, Access Control, Network Security, and Security Operations. We deliver as five anchored stories, each tied to a real Malaysian working scenario.",
+    curriculum_intro="CC is structured into Security Principles, BC/DR/IR, Access Control, Network Security, and Security Operations. We deliver as five anchored stories, each tied to a real US working scenario.",
     modules=[
         ("01","Security Principles",[
             "CIA triad \u2014 Confidentiality, Integrity, Availability with examples",
@@ -1122,16 +1122,16 @@ BATCH.append(dict(
         ("Recommended next","Security+, CSA or SSCP","Security+ for breadth, CSA for SOC entry, SSCP for ISC2 track progression.","View Security+ \u2192")],
     path_name="cybersecurity foundation",
     path_chips=[("Tech literacy","prev"),("CC","you"),("Security+","next"),("CSA","prev"),("SSCP","prev")],
-    salary_html='Expected salary range after CC + 1 specialty: <strong style="color:#86efac">RM 4,000 \u2013 RM 7,500/month</strong> for entry-level cybersecurity roles in MY MSSPs and enterprises.',
+    salary_html='Expected salary range after CC + 1 specialty: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for entry-level cybersecurity roles in MY MSSPs and enterprises.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our CC","graduates say."),
     reviews_summary=("4.9",91,8,1,212),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","Worth way more than the free exam fee. The career-mentoring session at the end pointed me at CSA next, and I'm now a SOC analyst at an MSSP. Three weeks of life-change.","rav-b","HA","Hadi Azman","SOC Analyst T1 \u00b7 LGMS","\u2713 Passed first attempt \u00b7 858/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Career switcher from accounting. Walked in nervous. Walked out with a credential, a structured next-step plan and a confidence I didn't have before. Highly recommend.","rav-m","NT","Natasha Tan","IT Audit Analyst \u00b7 KPMG","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","Best 3-day course I've taken. The Wireshark first-look and IR-drill labs are exactly what entry-level security needs. The instructor is patient with absolute beginners.","rav-g","WL","Wong Le Yang","Cybersecurity Trainee \u00b7 PETRONAS","\u2713 Passed first attempt \u00b7 815/1000"),
+        ("\u2605\u2605\u2605\u2605\u2605","Best 3-day course I've taken. The Wireshark first-look and IR-drill labs are exactly what entry-level security needs. The instructor is patient with absolute beginners.","rav-g","WL","Wong Le Yang","Cybersecurity Trainee \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 815/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","I'm 42 and a returner. Was scared. Nexperts made me feel welcome from minute one. Cleared CC and now studying for Security+. Worth every ringgit.","rav-a","RM","Ravi Manickam","IT Support Officer \u00b7 IHH Healthcare","\u2713 Passed first attempt")],
-    price="RM 1,650", price_orig="RM 2,000", price_save="Save 18%",
+    price="$400", price_orig="$480", price_save="Save 18%",
     price_note="Per person \u00b7 ISC2 makes the exam free \u2014 fee covers training, range, mocks, mentoring",
     sidebar_meta=[
         ("Duration","3 days / 24 hrs"),
@@ -1302,16 +1302,16 @@ BATCH.append(dict(
         ("Recommended next","CISSP, CCSP or CSSLP","CISSP for senior trajectory, CCSP for cloud, CSSLP for application security.","View CISSP \u2192")],
     path_name="ISC2 practitioner",
     path_chips=[("CC","prev"),("Security+","prev"),("SSCP","you"),("CISSP","next"),("CCSP","prev")],
-    salary_html='Expected salary range after SSCP: <strong style="color:#86efac">RM 7,500 \u2013 RM 12,500/month</strong> for security analyst, security engineer and sysadmin-with-security roles.',
+    salary_html='Expected salary range after SSCP: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for security analyst, security engineer and sysadmin-with-security roles.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our SSCP","graduates say."),
     reviews_summary=("4.8",84,13,3,84),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Best operational security course I've taken. SSCP felt like a 'do' exam not a 'know' exam, and Nexperts trains you that way. The crypto modernisation sprint is genuinely the most useful single lab.","rav-b","AS","Aiman Sazali","Security Engineer \u00b7 Maybank","\u2713 Passed first attempt \u00b7 832/1000"),
-        ("\u2605\u2605\u2605\u2605\u2605","Came in as a sysadmin. Walked out a security practitioner. The Operations Range is the difference \u2014 you operate every domain, not just read about it.","rav-m","NV","Nirmala Velusamy","SysAdmin / Security \u00b7 PETRONAS ICT","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Best operational security course I've taken. SSCP felt like a 'do' exam not a 'know' exam, and Nexperts trains you that way. The crypto modernisation sprint is genuinely the most useful single lab.","rav-b","AS","Aiman Sazali","Security Engineer \u00b7 Financial Services","\u2713 Passed first attempt \u00b7 832/1000"),
+        ("\u2605\u2605\u2605\u2605\u2605","Came in as a sysadmin. Walked out a security practitioner. The Operations Range is the difference \u2014 you operate every domain, not just read about it.","rav-m","NV","Nirmala Velusamy","SysAdmin / Security \u00b7 Energy Sector","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","SSCP is brutal in seven domains. Nexperts' clearance-mock approach saved me. I went into the exam knowing I'd already passed once that week.","rav-g","DH","Devan Hari","Security Analyst \u00b7 RHB","\u2713 Passed first attempt \u00b7 802/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Now I'm building toward CISSP. SSCP was the perfect bridge. The instructor is meticulous about ISC2 tradecraft and exam wording \u2014 invaluable.","rav-a","KK","Karthik Krishnan","Security Engineer \u00b7 Sime Darby Plantation","\u2713 Passed first attempt \u00b7 868/1000")],
-    price="RM 5,300", price_orig="RM 5,800", price_save="Save 9%",
+    price="$1,270", price_orig="$1,390", price_save="Save 9%",
     price_note="Per person \u00b7 Includes Operations Range, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","5 days / 40 hrs"),

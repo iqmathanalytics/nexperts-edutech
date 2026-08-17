@@ -2,13 +2,13 @@
 {
 "@context": "https://schema.org",
 "@type": "Course",
-"@id": "https://www.nexpertsacademy.com/courses/aws-devops-engineer-professional#course",
+"@id": "https://www.nexpertsedutech.com/courses/aws-devops-engineer-professional#course",
 "name": "AWS Certified DevOps Engineer – Professional (DOP-C02)",
-"description": "Instructor-led AWS DevOps Engineer Professional (DOP-C02) training in Malaysia covering CI/CD, Infrastructure as Code, CloudFormation, AWS CDK, CodePipeline, observability, governance, security and Site Reliability Engineering with hands-on AWS labs.",
+"description": "Instructor-led AWS DevOps Engineer Professional (DOP-C02) training in the United States covering CI/CD, Infrastructure as Code, CloudFormation, AWS CDK, CodePipeline, observability, governance, security and Site Reliability Engineering with hands-on AWS labs.",
 "provider": {
 "@type": "Organization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com"
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com"
 },
 "courseCode": "DOP-C02",
 "educationalLevel": "Professional",
@@ -30,35 +30,35 @@
 "Site Reliability Engineering",
 "DevSecOps"
 ],
-"inLanguage": "en",
-"url": "https://www.nexpertsacademy.com/courses/aws-devops-engineer-professional"
+"inLanguage": "en-US",
+"url": "https://www.nexpertsedutech.com/courses/aws-devops-engineer-professional"
 }
 </script>
 <script type="application/ld+json">
 {
 "@context": "https://schema.org",
 "@type": "Product",
-"@id": "https://www.nexpertsacademy.com/courses/aws-devops-engineer-professional#product",
+"@id": "https://www.nexpertsedutech.com/courses/aws-devops-engineer-professional#product",
 "name": "AWS Certified DevOps Engineer – Professional Training (DOP-C02)",
-"description": "Professional AWS DevOps Engineer certification training in Malaysia with instructor-led delivery, AWS sandbox, official courseware and exam voucher.",
+"description": "Professional AWS DevOps Engineer certification training in the United States with instructor-led delivery, AWS sandbox, official courseware and exam voucher.",
 "brand": {
 "@type": "Brand",
-"name": "Nexperts Academy"
+"name": "Nexperts EduTech"
 },
 "category": "AWS Professional Certification Training",
-"image": "https://www.nexpertsacademy.com/images/aws-devops-engineer-professional.webp",
+"image": "https://www.nexpertsedutech.com/images/aws-devops-engineer-professional.webp",
 "sku": "AWS-DOP-C02",
 "offers": {
 "@type": "Offer",
-"url": "https://www.nexpertsacademy.com/courses/aws-devops-engineer-professional",
-"price": "5300",
-"priceCurrency": "MYR",
+    "price":"1270",
+    "priceCurrency":"USD",
+"url": "https://www.nexpertsedutech.com/courses/aws-devops-engineer-professional",
 "availability": "https://schema.org/InStock",
 "itemCondition": "https://schema.org/NewCondition",
 "priceValidUntil": "2027-12-31",
 "seller": {
 "@type": "Organization",
-"name": "Nexperts Academy"
+"name": "Nexperts EduTech"
 }
 },
 "aggregateRating": {

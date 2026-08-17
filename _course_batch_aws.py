@@ -9,15 +9,15 @@ BATCH = []
 # 1. AWS Cloud Practitioner
 BATCH.append(dict(
     slug="aws-cloud-practitioner",
-    seo_title="AWS Cloud Practitioner Essentials Training Malaysia | CLF-C02",
-    seo_description="Join AWS Cloud Practitioner Essentials Training in Malaysia. Prepare for CLF-C02 certification with hands-on labs, exam prep, AWS sandbox, and expert instructors.",
-    seo_keywords="AWS Cloud Practitioner, CLF-C02, AWS certification Malaysia, cloud practitioner training, AWS essentials, cloud computing course Malaysia",
+    seo_title="AWS Cloud Practitioner Essentials Training USA | CLF-C02",
+    seo_description="Join AWS Cloud Practitioner Essentials Training in the United States. Prepare for CLF-C02 certification with hands-on labs, exam prep, AWS sandbox, and expert instructors.",
+    seo_keywords="AWS Cloud Practitioner, CLF-C02, AWS certification United States, cloud practitioner training, AWS essentials, cloud computing course United States",
     canonical_path="/courses/aws-cloud-practitioner",
     schema_markup=AWS_CLF_SCHEMA_MARKUP,
     title="AWS Cloud Practitioner",
-    title_html='AWS Cloud Practitioner Essentials<br><em>Training in Malaysia (CLF-C02)</em>',
+    title_html='AWS Cloud Practitioner Essentials<br><em>Training in the United States (CLF-C02)</em>',
     vendor_short="AWS", watermark="AWS", crumb_vendor="AWS",
-    subtitle="Build a strong foundation in cloud computing with AWS Cloud Practitioner Essentials Training in Malaysia \u2014 cloud concepts, core services, security, pricing and CLF-C02 exam preparation.",
+    subtitle="Build a strong foundation in cloud computing with AWS Cloud Practitioner Essentials Training in the United States \u2014 cloud concepts, core services, security, pricing and CLF-C02 exam preparation.",
     badges=[("cb-level","Foundation"),("cb-new","CLF-C02 \u00b7 2026"),("cb-hot","Entry-Level Cloud Cert")],
     hero_meta=common_meta("3 days / 24 hrs","Instructor-Led + AWS Sandbox","On-site \u00b7 Virtual \u00b7 Hybrid",98,"30 June 2026"),
     hero_img=HERO_IMG,
@@ -27,11 +27,11 @@ BATCH.append(dict(
         ("\U0001F510","Security foundations","Shared responsibility, IAM and AWS security best practices"),
         ("\U0001F680","Certification-ready","Hands-on labs, mock exams and CLF-C02 exam preparation")],
     overview_eyebrow="AWS Cloud Practitioner Essentials",
-    overview_head=("Training in Malaysia", "(CLF-C02)."),
-    overview_p1="Build a strong foundation in cloud computing with AWS Cloud Practitioner Essentials Training in Malaysia. This beginner-friendly AWS certification course is designed for individuals who want to understand cloud concepts, AWS services, security, architecture, pricing, billing and support models while preparing for the AWS Certified Cloud Practitioner (CLF-C02) exam.",
+    overview_head=("Training in the United States", "(CLF-C02)."),
+    overview_p1="Build a strong foundation in cloud computing with AWS Cloud Practitioner Essentials Training in the United States. This beginner-friendly AWS certification course is designed for individuals who want to understand cloud concepts, AWS services, security, architecture, pricing, billing and support models while preparing for the AWS Certified Cloud Practitioner (CLF-C02) exam.",
     overview_p2="Whether you are an IT professional, business analyst, project manager, sales executive, finance professional, student or career switcher, this AWS Cloud Practitioner training provides the essential cloud knowledge needed to confidently participate in cloud projects and digital transformation initiatives.",
     overview_quote="Cloud literacy is no longer optional. CLF-C02 proves you can speak credibly about AWS services, security and cost with technical and business stakeholders.",
-    overview_p3="At Nexperts Academy, learners gain practical experience through instructor-led training, real-world examples, AWS sandbox environments, hands-on exercises, mock exams and certification-focused preparation aligned with the latest CLF-C02 exam objectives.",
+    overview_p3="At Nexperts EduTech, learners gain practical experience through instructor-led training, real-world examples, AWS sandbox environments, hands-on exercises, mock exams and certification-focused preparation aligned with the latest CLF-C02 exam objectives.",
     overview_sections=[
         {
             "eyebrow": "Why Choose AWS Cloud Practitioner Certification?",
@@ -39,7 +39,7 @@ BATCH.append(dict(
             "paragraphs": [
                 "The AWS Certified Cloud Practitioner certification validates your understanding of cloud computing fundamentals and demonstrates your ability to explain AWS Cloud concepts, security practices, pricing models and core AWS services.",
                 "This certification is recognized globally and serves as the ideal starting point for advanced AWS certifications such as AWS Solutions Architect Associate, AWS Developer Associate, AWS SysOps Administrator Associate, AWS Data Engineer Associate, AWS Security Specialty and AWS Machine Learning Specialty.",
-                "Organizations across Malaysia are increasingly adopting cloud technologies, making AWS Cloud Practitioner one of the most valuable entry-level cloud certifications available today."],
+                "Organizations across United States are increasingly adopting cloud technologies, making AWS Cloud Practitioner one of the most valuable entry-level cloud certifications available today."],
         },
         {
             "eyebrow": "What You Will Learn",
@@ -93,7 +93,7 @@ BATCH.append(dict(
         {
             "eyebrow": "Why Learn AWS Cloud Computing?",
             "paragraphs": [
-                "Cloud computing continues to be one of the fastest-growing technology sectors worldwide. Organizations across Malaysia are increasingly migrating applications, databases and infrastructure to the cloud to improve scalability, security and operational efficiency.",
+                "Cloud computing continues to be one of the fastest-growing technology sectors worldwide. Organizations across United States are increasingly migrating applications, databases and infrastructure to the cloud to improve scalability, security and operational efficiency.",
                 "AWS remains the world's leading cloud platform, serving millions of customers globally across industries including finance, healthcare, manufacturing, education, telecommunications and government."],
             "bullets": [
                 "Improve employability",
@@ -123,7 +123,7 @@ BATCH.append(dict(
         ("\U0001F4CA","Business & finance teams","Understand AWS billing, pricing and cost allocation in plain language."),
         ("\U0001F468\u200D\U0001F4BC","Project & sales professionals","Lead cloud conversations with developers, architects and procurement."),
         ("\U0001F393","Students & career switchers","The fastest entry point into cloud \u2014 no prior AWS experience required."),
-        ("\U0001F3DB\uFE0F","Government employees","Align with Malaysia's cloud-first and digital transformation initiatives."),
+        ("\U0001F3DB\uFE0F","Government employees","Align with United States's cloud-first and digital transformation initiatives."),
         ("\U0001F680","Pre-Associate track","Foundation step before SAA, Developer, SysOps or specialty AWS credentials.")],
     prereqs=[
         "Basic computer and internet knowledge",
@@ -141,7 +141,7 @@ BATCH.append(dict(
             "AWS Cloud Adoption Framework (CAF)",
             "AWS Well-Architected Framework pillars",
             "Migration strategies \u2014 rehost, replatform, refactor and more",
-            "Lab: Map a Malaysian use case to cloud value drivers"]),
+            "Lab: Map a US use case to cloud value drivers"]),
         ("02","Domain 3: Cloud Technology and Services (34%)",[
             "AWS Global Infrastructure \u2014 regions, AZs, edge locations",
             "Compute \u2014 EC2, Lambda, ECS and EKS overview",
@@ -206,11 +206,11 @@ BATCH.append(dict(
         ("03","Final Clearance","Full timed simulation. 86%+ before booking. Average score: 91%.")],
     pass_rate=98,
     pass_head_html='98% of our CCP candidates<br>pass <em>on first attempt.</em>',
-    pass_intro="The global CLF-C02 first-attempt pass rate is around 75%. Our 98% is our highest \u2014 driven by 30-day sandbox access, three timed mocks, and an instructor who has migrated 14 Malaysian enterprises to AWS over the past 6 years.",
+    pass_intro="The global CLF-C02 first-attempt pass rate is around 75%. Our 98% is our highest \u2014 driven by 30-day sandbox access, three timed mocks, and an instructor who has migrated 14 US enterprises to AWS over the past 6 years.",
     pass_pills=["30-day AWS sandbox","3 timed mocks","98% first attempt","Service flashcards","50% discount on next AWS exam"],
     pass_compare=[
         ("Industry average: ~75%","Most CCP candidates underestimate the breadth and overestimate the depth. They study a few services in detail and miss the spread across 100+ services."),
-        ("Nexperts: 98%","We map every service in CLF-C02 to a real Malaysian deployment. We make you launch each service in the sandbox. We don't book until your service-recall is reflexive.")],
+        ("Nexperts: 98%","We map every service in CLF-C02 to a real US deployment. We make you launch each service in the sandbox. We don't book until your service-recall is reflexive.")],
     next_eyebrow="Your Certification Journey",
     next_head=("CCP unlocks","every AWS path."),
     next_steps_intro="CCP is the foundational pass. From here you specialise \u2014 SAA for architecture, Developer for coding, SysOps for operations, or Cloud Practitioner +1 for non-technical roles.",
@@ -220,16 +220,16 @@ BATCH.append(dict(
         ("Recommended next","SAA-C03 or AI Practitioner","SAA is the most-hired Associate credential. AI Practitioner specialises into the GenAI track.","View SAA \u2192")],
     path_name="AWS career",
     path_chips=[("None","prev"),("CCP","you"),("SAA / Developer","next"),("SAP / Specialty","prev"),("AWS Hero","prev")],
-    salary_html='Expected salary range after CCP: <strong style="color:#86efac">RM 4,500 \u2013 RM 7,500/month</strong> for cloud-aware IT and project roles in Malaysian enterprises.',
+    salary_html='Expected salary range after CCP: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud-aware IT and project roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our CCP","graduates say."),
     reviews_summary=("4.9",94,5,1,341),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","I'm a project manager at a GLC. CCP gave me the language to actually run my AWS migration project credibly. The vendor calls now go differently \u2014 I lead them.","rav-b","SY","Siti Yasmin","Senior Project Manager \u00b7 Telekom Malaysia","\u2713 Passed first attempt \u00b7 832 / 700"),
-        ("\u2605\u2605\u2605\u2605\u2605","I work in IT procurement. The cost-allocation and reservation modules paid for themselves in the first month \u2014 we identified RM 28k per month in unused reserved capacity.","rav-m","BN","Boon Nee Lim","IT Procurement Lead \u00b7 PETRONAS","\u2713 Passed first attempt \u00b7 798 / 700"),
+        ("\u2605\u2605\u2605\u2605\u2605","I'm a project manager at a enterprise. CCP gave me the language to actually run my AWS migration project credibly. The vendor calls now go differently \u2014 I lead them.","rav-b","SY","Siti Yasmin","Senior Project Manager \u00b7 Telekom United States","\u2713 Passed first attempt \u00b7 832 / 700"),
+        ("\u2605\u2605\u2605\u2605\u2605","I work in IT procurement. The cost-allocation and reservation modules paid for themselves in the first month \u2014 we identified competitive US market payk per month in unused reserved capacity.","rav-m","BN","Boon Nee Lim","IT Procurement Lead \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 798 / 700"),
         ("\u2605\u2605\u2605\u2605\u2605","Came in cold with no cloud background. The 30-day sandbox gave me confidence. Passed the exam on day 21 with 851. Now starting AWS SAA.","rav-g","JC","Jordan Chia","Cloud Analyst \u00b7 KPMG MY","\u2713 Passed first attempt \u00b7 851 / 700"),
         ("\u2605\u2605\u2605\u2605\u2605","The Bedrock GenAI module made cloud feel modern again. We've already deployed an internal pilot at our company off the back of what we built in the lab.","rav-a","MA","Mohamed Aiman","BA \u00b7 EY Consulting","\u2713 Passed first attempt \u00b7 822 / 700")],
-    price="RM 2,500", price_orig="RM 3,100", price_save="Save 19%",
+    price="$600", price_orig="$740", price_save="Save 19%",
     price_note="Per person \u00b7 Includes AWS voucher, 30-day sandbox, courseware",
     sidebar_meta=[
         ("Duration","3 days / 24 hrs"),
@@ -262,8 +262,8 @@ BATCH.append(dict(
             "AWS Cloud Practitioner Essentials is a foundational AWS training course that teaches cloud concepts, AWS services, security, architecture, pricing and billing while preparing learners for the AWS Certified Cloud Practitioner (CLF-C02) certification exam.",
         ),
         (
-            "Is AWS Cloud Practitioner worth it in Malaysia?",
-            "Yes. AWS Cloud Practitioner is one of the most recognized entry-level cloud certifications and is highly valued by organizations adopting cloud technologies in Malaysia.",
+            "Is AWS Cloud Practitioner worth it in the United States?",
+            "Yes. AWS Cloud Practitioner is one of the most recognized entry-level cloud certifications and is highly valued by organizations adopting cloud technologies in the United States.",
         ),
         (
             "How much does AWS Cloud Practitioner certification cost?",
@@ -275,7 +275,7 @@ BATCH.append(dict(
         ),
         (
             "How long does AWS Cloud Practitioner training take?",
-            "Most AWS Cloud Practitioner training courses range from 1 to 3 days. Nexperts Academy provides an intensive instructor-led program designed to maximize learning outcomes.",
+            "Most AWS Cloud Practitioner training courses range from 1 to 3 days. Nexperts EduTech provides an intensive instructor-led program designed to maximize learning outcomes.",
         ),
         (
             "What are the prerequisites for AWS Cloud Practitioner?",
@@ -298,15 +298,15 @@ BATCH.append(dict(
 # 2. AWS Solutions Architect Associate (SAA)
 BATCH.append(dict(
     slug="aws-solutions-architect-associate",
-    seo_title="AWS Certified Solutions Architect Training Malaysia - Advanced Architecting on AWS",
-    seo_description="Prepare for AWS Certified Solutions Architect Associate (SAA-C03) in Malaysia. Learn secure, resilient, high-performing and cost-optimized AWS architecture with labs and exam prep.",
-    seo_keywords="AWS Solutions Architect Associate, SAA-C03, AWS certification Malaysia, AWS training Malaysia, Advanced Architecting on AWS, Architecting on AWS certification, AWS Skill Builder",
+    seo_title="AWS Certified Solutions Architect Training USA - Advanced Architecting on AWS",
+    seo_description="Prepare for AWS Certified Solutions Architect Associate (SAA-C03) in the United States. Learn secure, resilient, high-performing and cost-optimized AWS architecture with labs and exam prep.",
+    seo_keywords="AWS Solutions Architect Associate, SAA-C03, AWS certification United States, AWS training United States, Advanced Architecting on AWS, Architecting on AWS certification, AWS Skill Builder",
     canonical_path="/courses/aws-solutions-architect-associate",
     schema_markup=schema_markup_for_slug("aws-solutions-architect-associate"),
     title="AWS Solutions Architect Associate",
-    title_html='AWS Certified Solutions Architect Training Malaysia –<br><em>Advanced Architecting on AWS</em>',
+    title_html='AWS Certified Solutions Architect Training USA –<br><em>Advanced Architecting on AWS</em>',
     vendor_short="AWS", watermark="SAA", crumb_vendor="AWS",
-    subtitle="Prepare for AWS Certified Solutions Architect Associate (SAA-C03) in Malaysia. Design secure, resilient, high-performing and cost-optimized AWS architectures with hands-on labs and exam preparation.",
+    subtitle="Prepare for AWS Certified Solutions Architect Associate (SAA-C03) in the United States. Design secure, resilient, high-performing and cost-optimized AWS architectures with hands-on labs and exam preparation.",
     badges=[("cb-vendor","AWS Authorized"),("cb-level","Associate"),("cb-new","SAA-C03 \u00b7 2026"),("cb-hot","Top 5 IT Certs Globally")],
     hero_meta=common_meta("5 days / 40 hrs","Instructor-Led + Multi-Account Sandbox","On-site \u00b7 Virtual \u00b7 Hybrid",96,"7 July 2026"),
     hero_img=HERO_IMG,
@@ -336,11 +336,11 @@ BATCH.append(dict(
     prereqs_note="No CCP? Ask us about our 8-day combined CCP \u2192 SAA accelerated track.",
     overview_sections_after_who=[
         {
-            "eyebrow": "AWS Certified Solutions Architect Malaysia",
+            "eyebrow": "AWS Certified Solutions Architect United States",
             "eyebrow_class": "m",
             "paragraphs": [
-                "As organizations across Malaysia continue adopting cloud technologies, demand for AWS Certified Solutions Architect professionals continues to increase.",
-                "The AWS Certified Solutions Architect Associate credential is recognized by multinational corporations, technology consultancies, banking institutions and government-linked organizations throughout Malaysia."],
+                "As organizations across United States continue adopting cloud technologies, demand for AWS Certified Solutions Architect professionals continues to increase.",
+                "The AWS Certified Solutions Architect Associate credential is recognized by multinational corporations, technology consultancies, banking institutions and government-linked organizations throughout United States."],
             "subtitle": "Employers value AWS certification because it demonstrates practical knowledge of",
             "bullets": [
                 "Cloud architecture design",
@@ -395,7 +395,7 @@ BATCH.append(dict(
             "eyebrow": "AWS Certification Cost and Training Investment",
             "paragraphs": [
                 "Understanding AWS certification cost is an important part of planning your certification journey.",
-                "At Nexperts Academy, learners receive instructor-led training, hands-on AWS labs, multi-account sandbox environments, mock exams, architecture playbooks and certification preparation support."],
+                "At Nexperts EduTech, learners receive instructor-led training, hands-on AWS labs, multi-account sandbox environments, mock exams, architecture playbooks and certification preparation support."],
             "subtitle": "Typical investment areas include",
             "bullets": [
                 "AWS Solutions Architect Associate training",
@@ -452,7 +452,7 @@ BATCH.append(dict(
             "Infrastructure governance \u2014 AWS Organizations and CloudFormation",
             "Edge security \u2014 WAF, Shield, CloudFront signed URLs",
             "Secrets management \u2014 Secrets Manager, Parameter Store",
-            "Lab: Lock down a 3-tier app to BNM-grade security"]),
+            "Lab: Lock down a 3-tier app to US banking regulators-grade security"]),
         ("04","Design Cost-Optimised Architectures",[
             "Compute pricing optimisation \u2014 SP, RI, spot, graviton",
             "Storage tiering and lifecycle automation",
@@ -489,7 +489,7 @@ BATCH.append(dict(
     exam_optional=dict(name="AWS Career Trajectory",rows=[
         ("Pre-bridge value","SAA is prerequisite for SAP-C02"),
         ("Stacks with","CCP \u2192 SAA \u2192 Developer \u2192 SysOps \u2192 SAP"),
-        ("MY salary uplift","Average +RM 1,800/mo post-cert"),
+        ("MY salary uplift","Average +competitive US market pay post-cert"),
         ("Most-hired","#1 most requested AWS credential"),
         ("Voucher","Bundled \u2014 $150 USD AWS voucher"),
         ("Practice exam","Bundled \u2014 official AWS practice exam"),
@@ -501,7 +501,7 @@ BATCH.append(dict(
         ("03","Final Clearance","Day 5. Timed full simulation. 84%+ before booking. Average score: 88%.")],
     pass_rate=96,
     pass_head_html='96% of our SAA architects<br>pass <em>on first attempt.</em>',
-    pass_intro="The global SAA-C03 first-attempt rate is around 66%. Our 96% comes from a 4-account multi-account sandbox, 30 reference-architecture drills, and an instructor who has architected AWS migrations for two top-tier Malaysian banks.",
+    pass_intro="The global SAA-C03 first-attempt rate is around 66%. Our 96% comes from a 4-account multi-account sandbox, 30 reference-architecture drills, and an instructor who has architected AWS migrations for two top-tier US banks.",
     pass_pills=["Multi-account sandbox","30 reference architectures","96% first attempt","FinOps mini-track"],
     pass_compare=[
         ("Industry average: ~66%","Most SAA candidates know individual services but cannot make trade-offs under exam time pressure. They pick 'an answer' \u2014 not 'the best answer'."),
@@ -515,16 +515,16 @@ BATCH.append(dict(
         ("Recommended next","SAP-C02 or Specialty","SAP-C02 takes you to enterprise-scale architecture. Specialty (Security, ML) deepens specific tracks.","View SAP \u2192")],
     path_name="AWS architect",
     path_chips=[("CCP","prev"),("SAA","you"),("SAP","next"),("Specialty","prev"),("AWS Hero","prev")],
-    salary_html='Expected salary range after SAA: <strong style="color:#86efac">RM 7,500 \u2013 RM 13,500/month</strong> for cloud architect and solutions engineer roles in Malaysian enterprises.',
+    salary_html='Expected salary range after SAA: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud architect and solutions engineer roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our SAA","graduates say."),
     reviews_summary=("4.9",91,7,2,278),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","The 30 reference architectures became my exam cheat sheet. Whenever a scenario question came up, I could match it to one I'd built in the sandbox.","rav-b","HF","Hafeez Faisal","Cloud Architect \u00b7 Maxis","\u2713 Passed first attempt \u00b7 851 / 720"),
         ("\u2605\u2605\u2605\u2605\u2605","Multi-account sandbox is the differentiator. I'd done other SAA prep before. Nobody else gives you 4 real AWS accounts to architect across.","rav-m","DV","Devanshi Vijaysingh","Solutions Engineer \u00b7 Accenture MY","\u2713 Passed first attempt \u00b7 821 / 720"),
-        ("\u2605\u2605\u2605\u2605\u2605","The FinOps module saved my client RM 200k/month in over-provisioning. Worth more than the course fee in the first week.","rav-g","TJ","Tan Jian Hong","Cloud Consultant \u00b7 Deloitte MY","\u2713 Passed first attempt \u00b7 802 / 720"),
+        ("\u2605\u2605\u2605\u2605\u2605","The FinOps module saved my client competitive US market payk/month in over-provisioning. Worth more than the course fee in the first week.","rav-g","TJ","Tan Jian Hong","Cloud Consultant \u00b7 Deloitte MY","\u2713 Passed first attempt \u00b7 802 / 720"),
         ("\u2605\u2605\u2605\u2605\u2605","Trade-off thinking is what SAA actually tests. The instructor drilled that into us. The exam felt like an extension of class.","rav-a","NK","Naveen Kumar","DevOps Lead \u00b7 Petronas Digital","\u2713 Passed first attempt \u00b7 871 / 720")],
-    price="RM 3,500", price_orig="RM 4,200", price_save="Save 17%",
+    price="$840", price_orig="$1,010", price_save="Save 17%",
     price_note="Per person \u00b7 Includes AWS voucher, multi-account sandbox, courseware",
     sidebar_meta=[
         ("Duration","5 days / 40 hrs"),
@@ -546,7 +546,7 @@ BATCH.append(dict(
     verify_items=[
         "Verifiable on AWS Certified portal",
         "Digital badge via Credly",
-        "Recognised across MNCs and Malaysian banks",
+        "Recognised across MNCs and US banks",
         "Stacks toward SAP and Specialty exams"],
     guarantee_text="Follow our programme and clear the mock threshold before booking. Dedicated exam coaching and instructor support included.",
     faq_head=("AWS Solutions Architect", "FAQs."),
@@ -591,14 +591,14 @@ BATCH.append(dict(
     overview_eyebrow="What this course is",
     overview_head=("SAP is","architect mastery."),
     overview_p1="The AWS Solutions Architect Professional (SAP-C02) is the highest-tier AWS architecture credential. It validates that you can architect for AWS Organizations, govern multi-account environments, design migrations of complex enterprise workloads and optimise across cost, security, performance and reliability simultaneously.",
-    overview_p2="Nexperts SAP is delivered as a 6-day deep-dive against an enterprise-grade sandbox \u2014 6 accounts, AWS Organizations, AWS Control Tower, Service Catalog and a fictional Malaysian bank's lift-and-shift migration. You'll architect at the scale Malaysian financial services regulators actually require.",
+    overview_p2="Nexperts SAP is delivered as a 6-day deep-dive against an enterprise-grade sandbox \u2014 6 accounts, AWS Organizations, AWS Control Tower, Service Catalog and a fictional US bank's lift-and-shift migration. You'll architect at the scale US financial services regulators actually require.",
     overview_quote="At SAP level, the exam does not test what you know about AWS. It tests how you decide \u2014 across cost, security, performance and timeline \u2014 when no answer is perfect.",
-    overview_p3="SAP-C02 emphasises governance, hybrid connectivity, complex migrations, and modern application architectures. We layer Malaysian regulatory context (BNM RMiT, PDPA, MyDigital cloud-first policy) on top of every design exercise.",
+    overview_p3="SAP-C02 emphasises governance, hybrid connectivity, complex migrations, and modern application architectures. We layer US regulatory context (US banking regulatory, privacy requirements, digital transformation cloud-first policy) on top of every design exercise.",
     who_for=[
         ("\U0001F3DB\uFE0F","SAA-certified architects","The natural progression. SAA proved you can design. SAP proves you can govern."),
         ("\U0001F4BC","Enterprise consultants","Big-4 and tier-1 consultancy advisors require SAP for senior cloud advisory roles."),
         ("\U0001F4CA","Cloud migration leads","Lead enterprise lift-and-shift / re-platform migrations credibly."),
-        ("\U0001F3DC\uFE0F","Banking & telco architects","BNM RMiT cloud guidelines align directly with SAP design patterns."),
+        ("\U0001F3DC\uFE0F","Banking & telco architects","US banking regulatory cloud guidelines align directly with SAP design patterns."),
         ("\U0001F50D","Pre-AWS Hero candidates","SAP is the credible architecture base for the AWS Heroes community."),
         ("\U0001F4DA","CCoE leaders","Cloud Centre of Excellence leaders need SAP-grade governance fluency.")],
     prereqs=[
@@ -641,7 +641,7 @@ BATCH.append(dict(
             "Lab: Migrate a fictional MY bank workload end-to-end"])],
     labs_eyebrow="Hands-On Enterprise Sandbox",
     labs_head=("48 enterprise labs.","6-account AWS Org."),
-    labs_intro="The Nexperts SAP sandbox is a 6-account AWS Organization with Control Tower, Service Catalog and a fictional Malaysian bank's workload pre-loaded. You'll govern, migrate and optimise it across the 6 days.",
+    labs_intro="The Nexperts SAP sandbox is a 6-account AWS Organization with Control Tower, Service Catalog and a fictional US bank's workload pre-loaded. You'll govern, migrate and optimise it across the 6 days.",
     labs=[
         ("01","Org & Control Tower Build","Stand up a 6-account Org. Apply Control Tower guardrails. Bootstrap audit and log archive accounts.","lt-defend","Governance"),
         ("02","Hybrid Connectivity","Establish Direct Connect + Site-to-Site VPN backup. Test failover.","lt-recon","Networking"),
@@ -650,7 +650,7 @@ BATCH.append(dict(
         ("05","MAP Migration Workshop","Design and execute a 6R migration plan for a fictional 80-server MY bank workload.","lt-attack","Migration"),
         ("06","Aurora Modernisation","Migrate an on-prem MySQL to Aurora using DMS. Validate transactional integrity.","lt-attack","Database"),
         ("07","FinOps at Org Level","Implement cost categories, anomaly detection and budget alerts org-wide.","lt-defend","FinOps"),
-        ("08","BNM RMiT Compliance Map","Map your enterprise architecture to BNM RMiT cloud control requirements.","lt-defend","Compliance"),
+        ("08","US banking regulatory Compliance Map","Map your enterprise architecture to US banking regulatory cloud control requirements.","lt-defend","Compliance"),
         ("09","Final Capstone","Present your enterprise design to a fictional bank's CIO. Defend trade-offs.","lt-recon","Capstone")],
     labs_footer="+ 39 additional enterprise sandbox tasks. Sandbox access for 90 days post-course.",
     exam_eyebrow="Exam Information",
@@ -666,7 +666,7 @@ BATCH.append(dict(
         ("Nexperts pass rate",'<span class="pass-highlight">92% first attempt</span>')]),
     exam_optional=dict(name="AWS Career Apex",rows=[
         ("Top-paying AWS","Highest avg salary AWS credential globally"),
-        ("MY salary uplift","Average +RM 3,500/mo post-cert"),
+        ("MY salary uplift","Average +competitive US market pay post-cert"),
         ("Stacks with","SAA \u2192 SAP \u2192 Specialty Tracks"),
         ("Voucher","Bundled \u2014 $300 USD AWS voucher"),
         ("Practice exam","Bundled \u2014 official AWS practice exam"),
@@ -680,7 +680,7 @@ BATCH.append(dict(
     pass_rate=92,
     pass_head_html='92% of our SAP architects<br>pass <em>on first attempt.</em>',
     pass_intro="The global SAP-C02 first-attempt pass rate hovers around 53% \u2014 the lowest of any AWS Associate / Professional exam. Our 92% comes from a 6-account enterprise sandbox, hand-on multi-region migrations and an instructor who has led 5 enterprise AWS migrations in MY.",
-    pass_pills=["6-account enterprise sandbox","BNM RMiT compliance map","92% first attempt","Trade-off coaching","90-day post-course access"],
+    pass_pills=["6-account enterprise sandbox","US banking regulatory compliance map","92% first attempt","Trade-off coaching","90-day post-course access"],
     pass_compare=[
         ("Industry average: ~53%","SAP candidates often run out of time. Each scenario takes 2\u20133 minutes to read. Many candidates do not finish, or rush the last 20 questions."),
         ("Nexperts: 92%","We coach time discipline. We force you through 75-question simulations. We make trade-off thinking automatic so reading time is shorter.")],
@@ -693,16 +693,16 @@ BATCH.append(dict(
         ("Recommended next","Specialty: Security or Networking","Specialty credentials add depth. Most SAP holders pick 1\u20132 specialties for their domain.","View Security \u2192")],
     path_name="AWS principal architect",
     path_chips=[("SAA","prev"),("SAP","you"),("Specialty","next"),("Hero / Partner","prev"),("Principal Cloud Architect","prev")],
-    salary_html='Expected salary range after SAP: <strong style="color:#86efac">RM 13,000 \u2013 RM 22,000/month</strong> for principal architect and CCoE lead roles in Malaysia.',
+    salary_html='Expected salary range after SAP: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for principal architect and CCoE lead roles in the United States.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our SAP","graduates say."),
     reviews_summary=("4.9",90,8,2,124),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Hardest exam I've ever sat. Hardest course I've ever taken. Worth every ringgit. Six weeks later I led a RM 4M cloud migration tender for my GLC.","rav-b","SK","Sridhar Krishnaswamy","Principal Architect \u00b7 Tenaga Nasional","\u2713 Passed first attempt \u00b7 832 / 750"),
+        ("\u2605\u2605\u2605\u2605\u2605","Hardest exam I've ever sat. Hardest course I've ever taken. Worth every ringgit. Six weeks later I led a competitive US market payM cloud migration tender for my enterprise.","rav-b","SK","Sridhar Krishnaswamy","Principal Architect \u00b7 Tenaga Nasional","\u2713 Passed first attempt \u00b7 832 / 750"),
         ("\u2605\u2605\u2605\u2605\u2605","The 6-account enterprise sandbox is unique. Nobody else gives you a real Org with Control Tower to play with. The exam scenarios were familiar because I'd architected them all.","rav-m","DA","Dato' Aminah","Cloud CCoE Lead \u00b7 CIMB Group","\u2713 Passed first attempt \u00b7 798 / 750"),
-        ("\u2605\u2605\u2605\u2605\u2605","BNM RMiT mapping was the unexpected gem. I went into a regulator audit two months later and led the entire AWS section credibly. Promotion followed.","rav-g","JM","Joshua Mahendran","Principal Cloud Architect \u00b7 Maybank","\u2713 Passed first attempt \u00b7 821 / 750"),
+        ("\u2605\u2605\u2605\u2605\u2605","US banking regulatory mapping was the unexpected gem. I went into a regulator audit two months later and led the entire AWS section credibly. Promotion followed.","rav-g","JM","Joshua Mahendran","Principal Cloud Architect \u00b7 Financial Services","\u2713 Passed first attempt \u00b7 821 / 750"),
         ("\u2605\u2605\u2605\u2605\u2605","Time discipline was my weakness. The 75-question full simulation drilled it out of me. I finished the real exam with 14 minutes to spare. Game changer.","rav-a","WC","William Cheong","Senior Solutions Consultant \u00b7 Deloitte MY","\u2713 Passed first attempt \u00b7 868 / 750")],
-    price="RM 5,500", price_orig="RM 6,500", price_save="Save 15%",
+    price="$1,320", price_orig="$1,560", price_save="Save 15%",
     price_note="Per person \u00b7 Includes AWS voucher, enterprise sandbox, courseware",
     sidebar_meta=[
         ("Duration","6 days / 48 hrs"),
@@ -718,13 +718,13 @@ BATCH.append(dict(
         "90-day 6-account enterprise sandbox",
         "3 full timed mock exams",
         "Enterprise migration playbook",
-        "BNM RMiT compliance mapping pack",
+        "US banking regulatory compliance mapping pack",
         "Post-course instructor access (60 days)",
         "Digital badge via AWS Credly"],
     verify_items=[
         "Verifiable on AWS Certified portal",
         "Digital badge via Credly",
-        "Top-tier credential for Malaysian banks and GLCs",
+        "Top-tier credential for US banks and large enterprises",
         "Pathway to AWS Hero recognition"],
     guarantee_text="Follow our programme and clear the mock threshold before booking. Dedicated exam coaching and instructor support included.",
 ))

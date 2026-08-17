@@ -2,18 +2,18 @@
 {
 "@context": "https://schema.org",
 "@type": "Course",
-"name": "AWS Cloud Practitioner Essentials Training in Malaysia (CLF-C02)",
-"description": "AWS Cloud Practitioner Essentials Training in Malaysia covering AWS Cloud concepts, security, pricing, architecture, billing and certification preparation for the AWS Certified Cloud Practitioner CLF-C02 exam.",
+"name": "AWS Cloud Practitioner Essentials Training in the United States (CLF-C02)",
+"description": "AWS Cloud Practitioner Essentials Training in the United States covering AWS Cloud concepts, security, pricing, architecture, billing and certification preparation for the AWS Certified Cloud Practitioner CLF-C02 exam.",
 "provider": {
 "@type": "Organization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com"
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com"
 },
 "educationalCredentialAwarded": "AWS Certified Cloud Practitioner (CLF-C02)",
 "courseCode": "CLF-C02",
 "educationalLevel": "Beginner",
 "timeRequired": "P3D",
-"inLanguage": "en",
+"inLanguage": "en-US",
 "occupationalCredentialAwarded": "AWS Certified Cloud Practitioner",
 "teaches": [
 "AWS Cloud Concepts",
@@ -30,10 +30,10 @@
 ],
 "offers": {
 "@type": "Offer",
+    "price":"600",
+    "priceCurrency":"USD",
 "category": "Training Course",
 "availability": "https://schema.org/InStock",
-"priceCurrency": "MYR",
-"price": "2500"
 }
 }
 </script>
@@ -52,10 +52,10 @@
 },
 {
 "@type": "Question",
-"name": "Is AWS Cloud Practitioner worth it in Malaysia?",
+"name": "Is AWS Cloud Practitioner worth it in the United States?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "Yes. AWS Cloud Practitioner is one of the most recognized cloud certifications for beginners and professionals looking to enter cloud computing roles in Malaysia."
+"text": "Yes. AWS Cloud Practitioner is one of the most recognized cloud certifications for beginners and professionals looking to enter cloud computing roles in the United States."
 }
 },
 {

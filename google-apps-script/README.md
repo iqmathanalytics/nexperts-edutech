@@ -49,7 +49,7 @@ With **`provider: "brevo"`** in `js/enquiry-config.js`, the **`enquiry-brevo`** 
 
 ## Alternative: Brevo (transactional email via Netlify)
 
-If **Google / Apps Script mail is not reaching inboxes** (spam, Workspace routing, or group rules), use **Brevo** instead. The browser calls a **Netlify serverless function**, which sends two emails through Brevo’s API (same content as this script: student acknowledgement + internal lead to `enquiry@nexpertsacademy.com`).
+If **Google / Apps Script mail is not reaching inboxes** (spam, Workspace routing, or group rules), use **Brevo** instead. The browser calls a **Netlify serverless function**, which sends two emails through Brevo’s API (same content as this script: student acknowledgement + internal lead to `info@nexpertsedutech.com`).
 
 ### What you need to provide
 
@@ -66,11 +66,11 @@ In **Site configuration → Environment variables**, add:
 |----------|----------|-------------|
 | `BREVO_API_KEY` | Yes | Your Brevo API key (never put this in the frontend). |
 | `BREVO_SENDER_EMAIL` | Yes | Verified sender email in Brevo. |
-| `BREVO_SENDER_NAME` | No | Display name (default: `Nexperts Academy`). |
+| `BREVO_SENDER_NAME` | No | Display name (default: `Nexperts EduTech`). |
 | `BREVO_INTERNAL_TO` | No | Inbox for lead notifications (reply-to on student mail + internal `to`). Same value as `teamInbox` in `js/enquiry-config.js`. **Aliases:** `BREVO_ENQUIRY_TO`, `NEXPERTS_ENQUIRY_EMAIL`, `ENQUIRY_EMAIL` (first non-empty wins). **Multiple:** comma- or semicolon-separated list. |
 | `BREVO_ENQUIRY_SECRET` | Recommended | Same string as `secret` in `js/enquiry-config.js` to block random POSTs. |
 | `BREVO_ALLOWED_ORIGINS` | No | CORS `Access-Control-Allow-Origin` (default `*`). Set to your site origin if you lock it down. |
-| `NEXPERTS_PUBLIC_SITE_URL` | No | Base URL for CTA links in emails (default `https://www.nexpertsacademy.com`). |
+| `NEXPERTS_PUBLIC_SITE_URL` | No | Base URL for CTA links in emails (default `https://www.nexpertsedutech.com`). |
 | `NEXPERTS_LEADS_SHEET_URL` | No | Google Sheet link shown on the internal lead email (defaults to your shared Enquiries sheet). |
 | `APPS_SCRIPT_ENQUIRY_URL` | No | Google Apps Script **web app** URL (`…/macros/s/…/exec`). When set, each successful Brevo enquiry is forwarded to the script for **sheet logging**. Aliases: `NEXPERTS_APPS_SCRIPT_WEBAPP_URL`, `GOOGLE_APPS_SCRIPT_ENQUIRY_URL`. |
 | `APPS_SCRIPT_ENQUIRY_SECRET` | No | If set, overrides `secret` on the payload sent **only** to Apps Script (use when `ENQUIRY_SECRET` in Script properties must differ from the browser). Otherwise `BREVO_ENQUIRY_SECRET` or the client `secret` is used. |

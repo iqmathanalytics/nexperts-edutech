@@ -14,7 +14,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from site_nav import NAV_ASSET_TAGS, render_site_nav  # noqa: E402
 
-SITE = "https://www.nexpertsacademy.com"
+SITE = "https://www.nexpertsedutech.com"
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
 R_NS = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
@@ -314,18 +314,18 @@ def _blog_article_html(
 
     crumb = title.split(":")[0] if ":" in title else title
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{_esc(title)} | Nexperts Academy Blog</title>
+<title>{_esc(title)} | Nexperts EduTech Blog</title>
 <meta name="description" content="{_esc(description)}">
 <link rel="canonical" href="{canon}">
-<meta property="og:title" content="{_esc(title)} | Nexperts Academy">
+<meta property="og:title" content="{_esc(title)} | Nexperts EduTech">
 <meta property="og:description" content="{_esc(description)}">
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{SITE}/image/nexperts-logo.png">
-<meta property="og:site_name" content="Nexperts Academy">
+<meta property="og:site_name" content="Nexperts EduTech">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.png" type="image/png">
@@ -364,10 +364,10 @@ footer a{{color:rgba(255,255,255,.65);text-decoration:none}}
   <a class="blog-back" href="/blog">← Back to Blog</a>
     {body_html}
 {cards_html}
-  <p style="margin-top:2rem"><a href="/contact-us#enquire" style="color:var(--blue);font-weight:700">Enquire about CCNA training →</a></p>
+  <p style="margin-top:2rem"><a href="/contact#enquire" style="color:var(--blue);font-weight:700">Enquire about CCNA training →</a></p>
 </section>
 <footer>
-  <p>© Nexperts Academy Sdn Bhd · <a href="/">Home</a> · <a href="/blog">Blog</a> · <a href="/privacy-policy">Privacy</a></p>
+  <p>© Nexperts Edutech LLC · <a href="/">Home</a> · <a href="/blog">Blog</a> · <a href="/privacy-policy">Privacy</a></p>
 </footer>
 <script src="/js/site-nav-mobile.js" defer></script>
 </body>
@@ -377,23 +377,23 @@ footer a{{color:rgba(255,255,255,.65);text-decoration:none}}
 
 def build_data_science_post() -> None:
     old = ROOT / "post" / f"{DATA_SCIENCE_SLUG}.html"
-    body_parts = """    <p>Data science is no longer a Silicon Valley headline — Malaysian banks, telcos, retailers and government agencies run production models for fraud, churn, demand forecasting and personalisation. The gap is not awareness; it is disciplined execution.</p>
+    body_parts = """    <p>Data science is no longer a Silicon Valley headline — US banks, telcos, retailers and government agencies run production models for fraud, churn, demand forecasting and personalisation. The gap is not awareness; it is disciplined execution.</p>
     <p>Applications that work locally share traits: labelled data with ownership, a sponsor who accepts imperfection in v1, and engineers who can deploy — not only notebook heroes. Common wins include credit risk feature stores, network fault prediction, inventory optimisation and customer lifetime value segmentation.</p>
-    <p>Challenges are equally consistent: siloed spreadsheets as 'source of truth', under-funded data engineering, metric gaming, and procurement cycles that buy GPUs before governance. PDPA and sector guidelines (BNM, MCMC) mean consent, retention and explainability are design requirements, not legal footnotes.</p>
+    <p>Challenges are equally consistent: siloed spreadsheets as 'source of truth', under-funded data engineering, metric gaming, and procurement cycles that buy GPUs before governance. privacy requirements and sector guidelines (US banking regulators, MCMC) mean consent, retention and explainability are design requirements, not legal footnotes.</p>
     <p>A pragmatic roadmap: (1) fix data access and definitions, (2) ship one measurable model with monitoring, (3) industrialise feature pipelines, (4) scale team skills via hybrid hiring and targeted upskilling — bootcamps for literacy, certifications for platform depth.</p>
-    <p>Nexperts runs SQL for Data Professionals, AI/ML bootcamps and Microsoft DP-100 / AI-102 programmes with MY-context labs. If you are sponsoring a pilot, start with a problem owner, a baseline metric and an eight-week delivery window — not a generic 'AI strategy' slide.</p>"""
+    <p>Nexperts runs SQL for Data Professionals, AI/ML bootcamps and Microsoft DP-100 / AI-102 programmes with US-context labs. If you are sponsoring a pilot, start with a problem owner, a baseline metric and an eight-week delivery window — not a generic 'AI strategy' slide.</p>"""
 
     html = _blog_article_html(
         path=f"/blog/{DATA_SCIENCE_SLUG}",
         title="Unlocking the Power of Data Science",
         title_em="Applications & challenges",
-        description="Unlocking the power of data science — applications and challenges for Malaysian enterprises adopting analytics and machine learning.",
+        description="Unlocking the power of data science — applications and challenges for US enterprises adopting analytics and machine learning.",
         hero_meta="12 March 2025 · Nexperts Data Practice",
         body_html=body_parts,
         related_cards=[
             ("AI & ML Bootcamp", "Practitioner sprint.", "/courses/ai-ml-bootcamp"),
             ("SQL for Data Professionals", "Enterprise analytics foundation.", "/courses/sql-for-data-professionals"),
-            ("Contact", "Corporate training enquiry.", "/contact-us"),
+            ("Contact", "Corporate training enquiry.", "/contact"),
         ],
     )
     html = html.replace("Enquire about CCNA training →", "Enquire about this programme →")
@@ -414,7 +414,7 @@ def build_ccna_post() -> None:
     body_html = "    " + body.replace("\n", "\n    ")
     body_html = body_html.replace(
         "clear grasp of the CCNA certification.",
-        'clear grasp of the <a href="https://www.nexpertsacademy.com/ccna">CCNA certification</a>.',
+        'clear grasp of the <a href="https://www.nexpertsedutech.com/ccna">CCNA certification</a>.',
     )
     html = _blog_article_html(
         path=f"/blog/{CCNA_SLUG}",
@@ -426,15 +426,15 @@ def build_ccna_post() -> None:
         related_cards=[
             ("CCNA Training", "Official Cisco CCNA 200-301 programme.", "/ccna"),
             ("CCNP Enterprise", "Next step after CCNA.", "/courses/ccnp-enterprise"),
-            ("Contact", "Corporate training enquiry.", "/contact-us"),
+            ("Contact", "Corporate training enquiry.", "/contact"),
         ],
     )
     html = html.replace(
-        f"<title>{_esc(title)} | Nexperts Academy Blog</title>",
+        f"<title>{_esc(title)} | Nexperts EduTech Blog</title>",
         f"<title>{_esc(CCNA_META_TITLE)}</title>",
     )
     html = html.replace(
-        f'<meta property="og:title" content="{_esc(title)} | Nexperts Academy">',
+        f'<meta property="og:title" content="{_esc(title)} | Nexperts EduTech">',
         f'<meta property="og:title" content="{_esc(CCNA_META_TITLE)}">',
     )
     out = ROOT / "blog" / f"{CCNA_SLUG}.html"
@@ -465,7 +465,6 @@ def patch_sitemap() -> None:
         f"  <url><loc>{SITE}/blog/{DATA_SCIENCE_SLUG}</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>",
         f"  <url><loc>{SITE}/blog/{CCNA_SLUG}</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>",
         f"  <url><loc>{SITE}/blog/comptia-network-plus-certification-guide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>",
-        f"  <url><loc>{SITE}/blog/top-data-science-training-institutes-malaysia</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>",
     ]
     text = text.replace(
         f"  <url><loc>{old}</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>",

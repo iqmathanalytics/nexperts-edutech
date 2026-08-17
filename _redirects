@@ -16,7 +16,13 @@
 # =============================================================================
 
 # Vanity SEO URLs (200; canonical meta matches source path)
-/fortinet-certified-professional-network-security-course-malaysia /courses/fortinet-certified-professional-network-security.html 200
+
+# Pretty static pages: Cloudflare Pages clean URLs serve /about → about.html
+# without these lines. Netlify-style 200 rewrites here can LOOP with Pages —
+# do not re-add. Local `python scripts/local_dev_server.py` still maps pretty URLs.
+# /about /about.html 200
+# /contact /contact.html 200
+# /privacy-policy /privacy-policy.html 200
 
 # --- Trailing slash removal (301; non-trailing slash is canonical) ---
 
@@ -94,24 +100,24 @@
 /contact-us/ /contact 301
 /privacy-policy.html /privacy-policy 301
 
+# Former Wix nexpertsedutech.com URLs (301)
+/fortinet-certified-professional-network-security-course-malaysia /courses/fortinet-certified-professional-network-security 301
+/data-analytics-with-python /courses/sql-for-data-professionals 301
+/certified-ethical-hacker /ceh 301
+/azure-admin-associate /courses/az-104 301
+/digital-marketing /courses/digital-marketing 301
+/comptia-security /courses/comptia-security-plus 301
+/aws-architect /courses/aws-solutions-architect-associate 301
+/thank-you /contact 301
+/about-us /about 301
+/ccnp-dc /courses/cisco-dccor 301
+/powerbi /courses/pl-300 301
+/ai-ml /courses/ai-ml-bootcamp 301
+/ccnp /courses/ccnp-enterprise 301
+
 # Legacy singular /course → homepage courses section
 /course /#courses 301
 /course/ /#courses 301
 
 # Unknown paths: set Custom 404 document to /404.html in Cloudflare Pages (Dashboard).
 # Cloudflare Pages does not support status 404 in _redirects (unlike Netlify).
-/top-data-science-training-institutes-malaysia /blog/top-data-science-training-institutes-malaysia 301
-/top-data-science-training-institutes-malaysia/ /blog/top-data-science-training-institutes-malaysia 301
-/aws-certification-guide /blog/aws-certification-roadmap 301
-/aws-certification-guide/ /blog/aws-certification-roadmap 301
-/aws-certification-roadmap/ /blog/aws-certification-roadmap 301
-/aws-certification-roadmap /blog/aws-certification-roadmap 301
-/cisco-certification-path /blog/cisco-certification-path 301
-/cisco-certification-path/ /blog/cisco-certification-path 301
-/blog/cisco-certification-path/ /blog/cisco-certification-path 301
-/fortinet-certification /blog/fortinet-certification-guide 301
-/fortinet-certification/ /blog/fortinet-certification-guide 301
-/blog/fortinet-certification-guide/ /blog/fortinet-certification-guide 301
-/azure-certification-guide /blog/microsoft-azure-certification-guide 301
-/azure-certification-guide/ /blog/microsoft-azure-certification-guide 301
-/blog/microsoft-azure-certification-guide/ /blog/microsoft-azure-certification-guide 301

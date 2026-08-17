@@ -50,7 +50,7 @@
 
       var img = document.createElement("img");
       img.src = srcFor(file);
-      img.alt = "Nexperts Academy hackathon — event photo " + (i + 1) + " of " + FILES.length;
+      img.alt = "Nexperts EduTech hackathon — event photo " + (i + 1) + " of " + FILES.length;
       img.loading = i === 0 ? "eager" : "lazy";
       img.decoding = "async";
       img.sizes = "(max-width: 1024px) 96vw, min(94vw, 1040px)";

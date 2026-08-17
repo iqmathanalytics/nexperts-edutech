@@ -2,19 +2,19 @@
 {
 "@context": "https://schema.org",
 "@type": "Course",
-"@id": "https://www.nexpertsacademy.com/courses/hcispp#course",
-"name": "HCISPP Certification Training Malaysia",
+"@id": "https://www.nexpertsedutech.com/courses/hcispp#course",
+"name": "HCISPP Certification Training USA",
 "alternateName": "ISC2 Healthcare Information Security and Privacy Practitioner (HCISPP)",
-"description": "Instructor-led HCISPP certification training in Malaysia covering healthcare information security, privacy, HIPAA, PDPA, HL7 FHIR, healthcare governance, risk management and regulatory compliance.",
-"url": "https://www.nexpertsacademy.com/courses/hcispp",
+"description": "Instructor-led HCISPP certification training in the United States covering healthcare information security, privacy, HIPAA, privacy law, HL7 FHIR, healthcare governance, risk management and regulatory compliance.",
+"url": "https://www.nexpertsedutech.com/courses/hcispp",
 "courseCode": "HCISPP",
 "educationalLevel": "Intermediate",
 "occupationalCredentialAwarded": "ISC2 HCISPP Certification",
 "provider": {
 "@type": "EducationalOrganization",
-"@id": "https://www.nexpertsacademy.com/#organization"
+"@id": "https://www.nexpertsedutech.com/#organization"
 },
-"inLanguage": "en",
+"inLanguage": "en-US",
 "keywords": [
 "HCISPP",
 "HCISPP Training",
@@ -24,7 +24,7 @@
 "HIPAA",
 "Healthcare Security",
 "Healthcare Privacy",
-"Malaysia"
+"United States"
 ],
 "teaches": [
 "Healthcare Information Security",
@@ -33,7 +33,7 @@
 "Healthcare Information Governance",
 "Healthcare Compliance",
 "HIPAA",
-"PDPA",
+"privacy law",
 "GDPR",
 "HL7 FHIR",
 "EMR",
@@ -47,16 +47,16 @@
 {
 "@context": "https://schema.org",
 "@type": "EducationalOrganization",
-"@id": "https://www.nexpertsacademy.com/#organization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com",
-"description": "Professional IT and cybersecurity certification training provider in Malaysia.",
+"@id": "https://www.nexpertsedutech.com/#organization",
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com",
+"description": "Professional IT and cybersecurity certification training provider in the United States.",
 "knowsAbout": [
 "HCISPP",
 "Healthcare Information Security",
 "Healthcare Privacy",
 "HIPAA",
-"PDPA",
+"privacy law",
 "Healthcare Compliance",
 "Healthcare Risk Management",
 "ISC2",

@@ -8,8 +8,8 @@
   var COMPACT_MQ = "(max-width: 1024px)";
 
   var OPTIONS = [
-    ["+60", "Malaysia (+60)"],
     ["+1", "United States / Canada (+1)"],
+    ["+60", "United States (+60)"],
     ["+65", "Singapore (+65)"],
     ["+62", "Indonesia (+62)"],
     ["+66", "Thailand (+66)"],
@@ -65,7 +65,7 @@
       var hasPrev = OPTIONS.some(function (p) {
         return p[0] === prev;
       });
-      sel.value = hasPrev ? prev : "+60";
+      sel.value = hasPrev ? prev : "+1";
     });
   }
 

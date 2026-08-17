@@ -4,59 +4,59 @@
 "@graph":[
 {
 "@type":"Organization",
-"@id":"https://www.nexpertsacademy.com/#organization",
-"name":"Nexperts Academy",
-"url":"https://www.nexpertsacademy.com",
-"telephone":"+60 1112216870",
-"email":"enquiry@nexpertsacademy.com",
+"@id":"https://www.nexpertsedutech.com/#organization",
+"name":"Nexperts EduTech",
+"url":"https://www.nexpertsedutech.com",
+"telephone":"+1 (732) 266-6840",
+"email":"info@nexpertsedutech.com",
 "address":{
 "@type":"PostalAddress",
-"streetAddress":"Unit 313 Block E, Phileo Damansara 1, Jalan 16/11 off Jalan Damansara",
-"addressLocality":"Petaling Jaya",
-"addressRegion":"Selangor",
-"postalCode":"46350",
-"addressCountry":"MY"
+"streetAddress":"54 State Street, Ste 804 #13408",
+"addressLocality":"Albany",
+"addressRegion":"NY",
+"postalCode":"12207",
+"addressCountry":"US"
 }
 },
 {
 "@type":"BreadcrumbList",
-"@id":"https://www.nexpertsacademy.com/courses/full-stack-web-development#breadcrumb",
+"@id":"https://www.nexpertsedutech.com/courses/full-stack-web-development#breadcrumb",
 "itemListElement":[
 {
 "@type":"ListItem",
 "position":1,
 "name":"Home",
-"item":"https://www.nexpertsacademy.com"
+"item":"https://www.nexpertsedutech.com"
 },
 {
 "@type":"ListItem",
 "position":2,
 "name":"Courses",
-"item":"https://www.nexpertsacademy.com/courses"
+"item":"https://www.nexpertsedutech.com/courses"
 },
 {
 "@type":"ListItem",
 "position":3,
 "name":"Skill-Based",
-"item":"https://www.nexpertsacademy.com/courses"
+"item":"https://www.nexpertsedutech.com/courses"
 },
 {
 "@type":"ListItem",
 "position":4,
 "name":"Full Stack Web Development",
-"item":"https://www.nexpertsacademy.com/courses/full-stack-web-development"
+"item":"https://www.nexpertsedutech.com/courses/full-stack-web-development"
 }
 ]
 },
 {
 "@type":"Course",
-"@id":"https://www.nexpertsacademy.com/courses/full-stack-web-development#course",
-"name":"Full Stack Web Development Course in Malaysia",
-"description":"Learn HTML, CSS, JavaScript, React, Node.js, Express, SQL databases, authentication, API development and deployment through project-based Full Stack Web Development training in Malaysia.",
-"url":"https://www.nexpertsacademy.com/courses/full-stack-web-development",
+"@id":"https://www.nexpertsedutech.com/courses/full-stack-web-development#course",
+"name":"Full Stack Web Development Course in the United States",
+"description":"Learn HTML, CSS, JavaScript, React, Node.js, Express, SQL databases, authentication, API development and deployment through project-based Full Stack Web Development training in the United States.",
+"url":"https://www.nexpertsedutech.com/courses/full-stack-web-development",
 "educationalLevel":"Beginner to Intermediate",
 "provider":{
-"@id":"https://www.nexpertsacademy.com/#organization"
+"@id":"https://www.nexpertsedutech.com/#organization"
 },
 "coursePrerequisites":"Comfortable using a computer daily. No prior programming experience required. GitHub account before day one.",
 "teaches":[
@@ -86,10 +86,10 @@
 },
 "offers":{
 "@type":"Offer",
-"price":"3200",
-"priceCurrency":"MYR",
+    "price":"770",
+    "priceCurrency":"USD",
 "availability":"https://schema.org/InStock",
-"url":"https://www.nexpertsacademy.com/courses/full-stack-web-development"
+"url":"https://www.nexpertsedutech.com/courses/full-stack-web-development"
 },
 "aggregateRating":{
 "@type":"AggregateRating",

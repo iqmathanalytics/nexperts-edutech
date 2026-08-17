@@ -14,11 +14,7 @@ SLUG_ALIASES: dict[str, str] = {
 }
 
 # Marketing / legacy SEO paths (page file still under /courses/{slug}.html)
-CANONICAL_PATH_OVERRIDES: dict[str, str] = {
-    "fortinet-certified-professional-network-security": (
-        "/fortinet-certified-professional-network-security-course-malaysia"
-    ),
-}
+CANONICAL_PATH_OVERRIDES: dict[str, str] = {}
 
 
 def canonical_slug(slug: str) -> str:

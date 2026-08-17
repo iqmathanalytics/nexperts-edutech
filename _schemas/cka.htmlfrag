@@ -2,20 +2,20 @@
 {
 "@context": "https://schema.org",
 "@type": "Course",
-"@id": "https://www.nexpertsacademy.com/courses/cka#course",
-"name": "Certified Kubernetes Administrator (CKA) Training Malaysia",
-"description": "Certified Kubernetes Administrator (CKA) training in Malaysia covering Kubernetes administration, cluster operations, networking, storage, RBAC, troubleshooting and Linux Foundation CNCF certification preparation.",
-"url": "https://www.nexpertsacademy.com/courses/cka",
+"@id": "https://www.nexpertsedutech.com/courses/cka#course",
+"name": "Certified Kubernetes Administrator (CKA) Training USA",
+"description": "Certified Kubernetes Administrator (CKA) training in the United States covering Kubernetes administration, cluster operations, networking, storage, RBAC, troubleshooting and Linux Foundation CNCF certification preparation.",
+"url": "https://www.nexpertsedutech.com/courses/cka",
 "provider": {
 "@type": "EducationalOrganization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com"
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com"
 },
 "courseCode": "CKA",
 "educationalLevel": "Professional",
 "occupationalCredentialAwarded": "Certified Kubernetes Administrator (CKA)",
 "timeRequired": "P4D",
-"inLanguage": "en",
+"inLanguage": "en-US",
 "keywords": [
 "Certified Kubernetes Administrator",
 "CKA",
@@ -23,7 +23,7 @@
 "Kubernetes Administrator Certification",
 "Linux Foundation Kubernetes",
 "CNCF Certification",
-"Kubernetes Training Malaysia"
+"Kubernetes Training USA"
 ],
 "teaches": [
 "Kubernetes Administration",
@@ -50,21 +50,21 @@
 {
 "@context": "https://schema.org",
 "@type": "Product",
-"@id": "https://www.nexpertsacademy.com/courses/cka#product",
+"@id": "https://www.nexpertsedutech.com/courses/cka#product",
 "name": "Certified Kubernetes Administrator (CKA) Training",
 "description": "Hands-on Certified Kubernetes Administrator (CKA) training with Linux Foundation exam voucher, live Kubernetes clusters, mock exams and instructor-led coaching.",
 "brand": {
 "@type": "Brand",
-"name": "Nexperts Academy"
+"name": "Nexperts EduTech"
 },
 "category": "IT Certification Training",
-"url": "https://www.nexpertsacademy.com/courses/cka",
-"image": "https://www.nexpertsacademy.com/path-to-cka-image.jpg",
+"url": "https://www.nexpertsedutech.com/courses/cka",
+"image": "https://www.nexpertsedutech.com/path-to-cka-image.jpg",
 "offers": {
 "@type": "Offer",
-"url": "https://www.nexpertsacademy.com/courses/cka",
-"price": "3800",
-"priceCurrency": "MYR",
+    "price":"910",
+    "priceCurrency":"USD",
+"url": "https://www.nexpertsedutech.com/courses/cka",
 "availability": "https://schema.org/InStock",
 "itemCondition": "https://schema.org/NewCondition"
 }

@@ -2,13 +2,13 @@
 {
 "@context": "https://schema.org",
 "@type": "Course",
-"name": "AWS Certified Solutions Architect Associate Training Malaysia",
+"name": "AWS Certified Solutions Architect Associate Training USA",
 "courseCode": "SAA-C03",
 "description": "AWS Solutions Architect Associate training covering cloud architecture, networking, security, cost optimization, high availability, AWS services and certification preparation.",
 "provider": {
 "@type": "Organization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com"
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com"
 },
 "educationalLevel": "Associate",
 "occupationalCredentialAwarded": "AWS Certified Solutions Architect Associate",

@@ -27,12 +27,12 @@ NAV_RE = re.compile(
 )
 
 CONTACT_LI_RE = re.compile(
-    r"(\s*<li><a href=\"(?:\.\./)?contact-us\"[^>]*>Contact</a></li>)",
+    r"(\s*<li><a href=\"(?:\.\./)?contact(?:-us)?\"[^>]*>Contact</a></li>)",
     re.IGNORECASE,
 )
 
 WHATSAPP_SOCIAL_RE = re.compile(
-    r'\s*<a href="https://wa\.me/601112216870" class="nx-social-btn nx-social-wa"[^>]*>.*?</a>',
+    r'\s*<a href="https://wa\.me/\d+" class="nx-social-btn nx-social-wa"[^>]*>.*?</a>',
     re.DOTALL | re.IGNORECASE,
 )
 
@@ -74,7 +74,7 @@ def path_from_file(rel: str) -> str:
     if rel == "index.html":
         return "/"
     if rel == "contact.html":
-        return "/contact-us"
+        return "/contact"
     if rel == "Nexperts beyond.html":
         return "/Nexperts beyond.html"
     if rel.startswith("blog/"):
@@ -326,10 +326,10 @@ def patch_file(path: Path, mode: str, current_path: str) -> bool:
             html,
             variant="inner",
             current_path=current_path,
-            enroll_href="/contact-us#enquire",
+            enroll_href="/contact#enquire",
         )
     elif mode == "course":
-        enroll_href = "/contact-us#enquire"
+        enroll_href = "/contact#enquire"
         eh = re.search(r'href="([^"]+)" class="nav-enroll"', html)
         if eh:
             enroll_href = eh.group(1)
@@ -344,7 +344,7 @@ def patch_file(path: Path, mode: str, current_path: str) -> bool:
             html,
             variant="inner",
             current_path=current_path,
-            enroll_href="/contact-us#enquire",
+            enroll_href="/contact#enquire",
         )
 
     html = ensure_nav_assets(html, course=course)

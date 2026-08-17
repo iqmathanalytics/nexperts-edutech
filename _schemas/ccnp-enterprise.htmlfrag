@@ -2,27 +2,27 @@
 {
 "@context": "https://schema.org",
 "@type": "Course",
-"@id": "https://www.nexpertsacademy.com/courses/ccnp-enterprise#course",
-"name": "Cisco CCNP Enterprise Training Malaysia",
-"description": "Cisco CCNP Enterprise (350-401 ENCOR) training in Malaysia covering enterprise routing, SD-WAN, automation, wireless, infrastructure security and Cisco Enterprise certification preparation.",
-"url": "https://www.nexpertsacademy.com/courses/ccnp-enterprise",
+"@id": "https://www.nexpertsedutech.com/courses/ccnp-enterprise#course",
+"name": "Cisco CCNP Enterprise Training USA",
+"description": "Cisco CCNP Enterprise (350-401 ENCOR) training in the United States covering enterprise routing, SD-WAN, automation, wireless, infrastructure security and Cisco Enterprise certification preparation.",
+"url": "https://www.nexpertsedutech.com/courses/ccnp-enterprise",
 "provider": {
 "@type": "EducationalOrganization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com"
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com"
 },
 "courseCode": "350-401 ENCOR",
 "educationalLevel": "Professional",
 "occupationalCredentialAwarded": "Cisco Certified Network Professional Enterprise",
 "timeRequired": "P8D",
-"inLanguage": "en",
+"inLanguage": "en-US",
 "keywords": [
 "CCNP Enterprise",
 "CCNP Enterprise Training",
 "Cisco CCNP Enterprise",
 "ENCOR 350-401",
 "Cisco Enterprise Certification",
-"CCNP Malaysia",
+"CCNP United States",
 "Cisco Networking"
 ],
 "teaches": [
@@ -48,14 +48,14 @@
 {
 "@context": "https://schema.org",
 "@type": "AggregateRating",
-"@id": "https://www.nexpertsacademy.com/courses/ccnp-enterprise#rating",
+"@id": "https://www.nexpertsedutech.com/courses/ccnp-enterprise#rating",
 "ratingValue": "4.9",
 "reviewCount": "107",
 "bestRating": "5",
 "worstRating": "1",
 "itemReviewed": {
 "@type": "Course",
-"@id": "https://www.nexpertsacademy.com/courses/ccnp-enterprise#course"
+"@id": "https://www.nexpertsedutech.com/courses/ccnp-enterprise#course"
 }
 }
 </script>

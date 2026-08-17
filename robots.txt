@@ -3,4 +3,4 @@ Allow: /
 
 Disallow: /admin/
 
-Sitemap: https://www.nexpertsacademy.com/sitemap.xml
+Sitemap: https://www.nexpertsedutech.com/sitemap.xml

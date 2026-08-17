@@ -124,9 +124,24 @@ LEGACY_REQUESTED_MAP: dict[str, str] = {
 }
 
 # Vanity SEO paths → course HTML (200 rewrite; canonical meta uses vanity path)
-VANITY_200_REWRITES: dict[str, str] = {
+VANITY_200_REWRITES: dict[str, str] = {}
+
+# Former Wix nexpertsedutech.com URLs → pretty EduTech routes
+WIX_301_MAP: dict[str, str] = {
+    "/about-us": "/about",
+    "/aws-architect": "/courses/aws-solutions-architect-associate",
+    "/azure-admin-associate": "/courses/az-104",
+    "/certified-ethical-hacker": "/ceh",
+    "/comptia-security": "/courses/comptia-security-plus",
+    "/powerbi": "/courses/pl-300",
+    "/ai-ml": "/courses/ai-ml-bootcamp",
+    "/data-analytics-with-python": "/courses/sql-for-data-professionals",
+    "/digital-marketing": "/courses/digital-marketing",
+    "/ccnp": "/courses/ccnp-enterprise",
+    "/ccnp-dc": "/courses/cisco-dccor",
+    "/thank-you": "/contact",
     "/fortinet-certified-professional-network-security-course-malaysia": (
-        "/courses/fortinet-certified-professional-network-security.html"
+        "/courses/fortinet-certified-professional-network-security"
     ),
 }
 
@@ -150,7 +165,7 @@ def skip_regenerated_rule_line(norm: str) -> bool:
         return True
     static_200 = {
         "/about /about.html 200",
-        "/contact-us /contact.html 200",
+        "/contact /contact.html 200",
         "/privacy-policy /privacy-policy.html 200",
     }
     if norm in static_200:
@@ -293,6 +308,11 @@ def main() -> None:
     lines.extend(
         [
             "",
+            "# Pretty static pages (200 rewrite for Netlify; Cloudflare Pages maps these automatically)",
+            "/about /about.html 200",
+            "/contact /contact.html 200",
+            "/privacy-policy /privacy-policy.html 200",
+            "",
             "# --- Trailing slash removal (301; non-trailing slash is canonical) ---",
         ]
     )
@@ -318,6 +338,14 @@ def main() -> None:
             "/contact-us /contact 301",
             "/contact-us/ /contact 301",
             "/privacy-policy.html /privacy-policy 301",
+            "",
+            "# Former Wix nexpertsedutech.com URLs (301)",
+        ]
+    )
+    for s, d in sort_rules_longest_src_first(list(WIX_301_MAP.items())):
+        lines.append(f"{s} {d} 301")
+    lines.extend(
+        [
             "",
             "# Legacy singular /course → homepage courses section",
             "/course /#courses 301",

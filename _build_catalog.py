@@ -182,7 +182,7 @@ CARDS = [
     # ---- CompTIA ----
     ("comptia","cert","CompTIA","Cert","CompTIA A+",                 "IT support foundation. Hardware, OS, troubleshooting, networking basics.","Foundation",     4.9,289,18420),
     ("comptia","cert","CompTIA","Cert","CompTIA Network+",           "Networking fundamentals \u2014 protocols, infrastructure and troubleshooting.","Foundation", 4.8,247,14780),
-    ("comptia","cert","CompTIA","Cert","CompTIA Security+",          "Most requested cybersecurity cert by Malaysian employers.","Intermediate",                 4.9,512,22340),
+    ("comptia","cert","CompTIA","Cert","CompTIA Security+",          "Most requested cybersecurity cert by US employers.","Intermediate",                 4.9,512,22340),
     ("comptia","cert","CompTIA","Cert","CompTIA CySA+",              "Threat detection, behavioural analytics and SOC response operations.","Intermediate",      4.8,184,7820),
     ("comptia","cert","CompTIA","Cert","CompTIA PenTest+",           "Hands-on penetration testing, vulnerability assessment and reporting.","Advanced",         4.8,162,5640),
     ("comptia","cert","CompTIA","Cert","CompTIA SecurityX",          "Expert-level security architecture for enterprise environments.","Expert",                 4.7,84, 2480),
@@ -257,11 +257,11 @@ CARDS = [
     ("gcp","cert","Google Cloud","Cert","Professional Cloud Architect",        "Design enterprise-grade GCP solutions \u2014 highest value GCP cert.","Professional",   4.9,76, 2940),
 
     # ---- PeopleCert (ITIL + PRINCE2) ----
-    ("peoplecert","cert","PeopleCert","Cert","ITIL 4 Foundation",            "Most sought-after ITSM cert by Malaysian enterprises \u2014 service management essentials.","Foundation",4.9,418,16280),
+    ("peoplecert","cert","PeopleCert","Cert","ITIL 4 Foundation",            "Most sought-after ITSM cert by US enterprises \u2014 service management essentials.","Foundation",4.9,418,16280),
     ("peoplecert","cert","PeopleCert","Cert","ITIL 4 Specialist: CDS",       "Create, Deliver and Support \u2014 advanced service design and delivery.","Intermediate",4.8,124,4380),
     ("peoplecert","cert","PeopleCert","Cert","ITIL 4 Specialist: DSV",       "Drive Stakeholder Value \u2014 customer journeys, demand and value creation.","Intermediate",4.8,98,3240),
     ("peoplecert","cert","PeopleCert","Cert","ITIL 4 Strategist: DPI",       "Direct, Plan and Improve \u2014 strategic IT management and continual improvement.","Advanced",4.8,76,2480),
-    ("peoplecert","cert","PeopleCert","Cert","PRINCE2 Foundation & Practitioner","Widely mandated in Malaysian government and GLC project environments.","Foundation\u2192Practitioner",4.8,164,7240),
+    ("peoplecert","cert","PeopleCert","Cert","PRINCE2 Foundation & Practitioner","Widely mandated in US organizations and public-sector project environments.","Foundation\u2192Practitioner",4.8,164,7240),
     ("peoplecert","cert","PeopleCert","Cert","AgilePM Foundation & Practitioner","Agile project management at scale \u2014 PeopleCert / APMG framework.","Foundation\u2192Practitioner",4.8,98,3920),
     ("peoplecert","cert","PeopleCert","Cert","ISO 27001 Lead Implementer","Implement an ISO 27001 ISMS at depth \u2014 governance, risk and audit-ready controls.","Advanced",4.9,76,2640),
 
@@ -287,14 +287,14 @@ CARDS = [
     ("isaca","cert","ISACA","Cert","CISA",  "Certified Information Systems Auditor \u2014 IT audit, control and compliance.","Advanced",        4.8,94, 3260),
     ("isaca","cert","ISACA","Cert","CRISC", "Certified in Risk and Information Systems Control \u2014 enterprise IT risk.","Advanced",         4.8,68, 2240),
     ("isaca","cert","ISACA","Cert","CGEIT", "Certified in Governance of Enterprise IT \u2014 C-suite and board-level credential.","Executive", 4.9,38, 1180),
-    ("isaca","cert","ISACA","Cert","CDPSE", "Certified Data Privacy Solutions Engineer \u2014 privacy by design and PDPA depth.","Advanced",   4.8,52, 1640),
+    ("isaca","cert","ISACA","Cert","CDPSE", "Certified Data Privacy Solutions Engineer \u2014 privacy by design and privacy requirements depth.","Advanced",   4.8,52, 1640),
 
     # ---- ISC2 ----
     ("isc2","cert","ISC2","Cert","CISSP",                       "The gold standard of security certs. Eight domains, globally mandated for leaders.","Expert",4.9,162,4980),
     ("isc2","cert","ISC2","Cert","SSCP",                        "Systems Security Certified Practitioner \u2014 solid mid-level security credential.","Intermediate",4.8,84,3080),
     ("isc2","cert","ISC2","Cert","CC \u2014 Certified in Cybersecurity","Free ISC2 entry-level cert \u2014 the ideal first step into the profession.","Entry",4.9,212,9840),
     ("isc2","cert","ISC2","Cert","CCSP",                        "Certified Cloud Security Professional \u2014 the senior cloud-security cert from ISC2.","Advanced",4.8,72,2840),
-    ("isc2","cert","ISC2","Cert","HCISPP",                      "Healthcare Information Security and Privacy Practitioner \u2014 HIPAA / PDPA aligned.","Intermediate",4.7,46,1480),
+    ("isc2","cert","ISC2","Cert","HCISPP",                      "Healthcare Information Security and Privacy Practitioner \u2014 HIPAA / privacy requirements aligned.","Intermediate",4.7,46,1480),
     ("isc2","cert","ISC2","Cert","CSSLP",                       "Certified Secure Software Lifecycle Professional \u2014 secure SDLC and AppSec at depth.","Advanced",4.8,58,1860),
 
     # ---- Offensive Security ----
@@ -312,12 +312,12 @@ CARDS = [
     ("skill","skill","Skill-Based","Skills","Microsoft Excel 2019 Basic","Spreadsheet essentials \u2014 navigation, formulas, charts and workplace productivity.","Foundation",4.9,260,12880),
     ("skill","skill","Skill-Based","Skills","Certified Java Programming","Enterprise Java foundations through JDBC and Spring Boot introduction \u2014 portfolio-ready.","Beginner\u2192Intermediate",4.8,142,7180),
     ("skill","skill","Skill-Based","Skills","Full Stack Web Development","React, Node and SQL in one portfolio sprint \u2014 modern web stack for junior roles.","Beginner\u2192Intermediate",4.8,188,8640),
-    ("skill","skill","Skill-Based","Skills","Digital Marketing Certification","SEO, paid media, analytics and campaign storytelling with Malaysian market examples.","Foundation\u2192Practitioner",4.8,124,5920),
+    ("skill","skill","Skill-Based","Skills","Digital Marketing Certification","SEO, paid media, analytics and campaign storytelling with US market examples.","Foundation\u2192Practitioner",4.8,124,5920),
     ("skill","skill","Skill-Based","Skills","Salesforce Admin & Automation","Lightning admin, security model, Flow automation and release hygiene on Salesforce.","Associate\u2192Advanced",4.8,96, 4980),
     ("skill","skill","Skill-Based","Skills","ServiceNow Administration Fundamentals","Core Now Platform admin \u2014 users, ACLs, workflows and safe instance operations.","Fundamentals",4.8,84, 4360),
     ("skill","skill","Skill-Based","Skills","ServiceNow Platform Implementation","Lead greenfield programmes \u2014 CMDB, integrations and steering-ready artefacts.","Professional",4.7,58, 2140),
-    ("skill","skill","Skill-Based","Skills","AI & Machine Learning Bootcamp","Python, scikit-learn, model evaluation and capstone \u2014 MY-context ML literacy in five days.","Intermediate",4.8,118,6420),
-    ("skill","skill","Skill-Based","Skills","Cyber Security Bootcamp","Blue-team, ethical hacking labs and IR tabletop \u2014 security champions for Malaysian enterprises.","Foundation\u2192Intermediate",4.9,132,7180),
+    ("skill","skill","Skill-Based","Skills","AI & Machine Learning Bootcamp","Python, scikit-learn, model evaluation and capstone \u2014 US-context ML literacy in five days.","Intermediate",4.8,118,6420),
+    ("skill","skill","Skill-Based","Skills","Cyber Security Bootcamp","Blue-team, ethical hacking labs and IR tabletop \u2014 security champions for US enterprises.","Foundation\u2192Intermediate",4.9,132,7180),
     ("skill","skill","Skill-Based","Skills","Android Development","Kotlin, Jetpack Compose, MVVM and Play Store readiness with portfolio coaching.","Beginner\u2192Intermediate",4.7,86, 4280),
     ("skill","skill","Skill-Based","Skills","Django Web Development","Models, DRF APIs, auth and deploy \u2014 production-shaped Python web apps.","Intermediate",4.8,82, 3840),
     ("skill","skill","Skill-Based","Skills","iOS Development","Swift, SwiftUI, TestFlight and MVVM \u2014 ship an iPhone portfolio app.","Beginner\u2192Intermediate",4.7,74, 3620),

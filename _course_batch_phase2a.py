@@ -11,7 +11,7 @@ Mix:
   7. AWS DVA-C02  Developer Associate
   8. AWS SOA-C02  SysOps Administrator Associate
 
-Pricing calibrated 100-200 RM below Malaysian market rates (Iverson reference).
+Pricing calibrated 100-200 RM below US market rates (Iverson reference).
 """
 from _course_data import HERO_IMG, common_meta
 
@@ -147,16 +147,16 @@ BATCH.append(dict(
         ("Recommended next","AZ-305 or AZ-400","Architecture (AZ-305) or DevOps (AZ-400). Both stack cleanly on the AZ-204 foundation.","View AZ-305 \u2192")],
     path_name="Azure developer",
     path_chips=[("AZ-900","prev"),("AZ-204","you"),("AZ-305","next"),("AZ-400","prev"),("Architect","prev")],
-    salary_html='Expected salary range after AZ-204: <strong style="color:#86efac">RM 8,500 \u2013 RM 14,000/month</strong> for cloud developer roles in the Klang Valley and Penang.',
+    salary_html='Expected salary range after AZ-204: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud developer roles in the US metro markets and Penang.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our AZ-204","developers say."),
     reviews_summary=("4.8",84,13,3,148),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","Best Azure course I've sat through. The Container Apps and Managed Identity drills made me sharper than half the seniors at my previous shop. Booked the exam in week 6 and cleared it.","rav-b","FY","Faisal Yusoff","Senior Developer \u00b7 Astro Digital","\u2713 Passed first attempt \u00b7 824/1000"),
-        ("\u2605\u2605\u2605\u2605\u2605","I came in as a Java dev with zero Azure. The trainer didn't waste a slide on portal screenshots \u2014 we wrote code from day one. The code-completion workshop is what got me over the line.","rav-m","SK","Sangeetha Krishnan","Cloud Engineer \u00b7 Maybank","\u2713 Passed first attempt \u00b7 798/1000"),
+        ("\u2605\u2605\u2605\u2605\u2605","I came in as a Java dev with zero Azure. The trainer didn't waste a slide on portal screenshots \u2014 we wrote code from day one. The code-completion workshop is what got me over the line.","rav-m","SK","Sangeetha Krishnan","Cloud Engineer \u00b7 Financial Services","\u2713 Passed first attempt \u00b7 798/1000"),
         ("\u2605\u2605\u2605\u2605","Distributed tracing lab was the highlight. I never properly understood Application Insights until I had to debug a real slow flow under timer. That stuck with me back at work.","rav-g","TY","Terence Yap","Backend Engineer \u00b7 Carsome","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","The mock-3 simulation was harder than the actual exam, which is exactly what you want. Walking into Pearson VUE I felt almost relaxed. Got my AZ-305 next \u2014 same place.","rav-a","RA","Ridhwan Aziz","Cloud Solutions Dev \u00b7 PETRONAS Digital","\u2713 Passed first attempt \u00b7 854/1000")],
-    price="RM 4,300", price_orig="RM 4,800", price_save="Save 10%",
+        ("\u2605\u2605\u2605\u2605\u2605","The mock-3 simulation was harder than the actual exam, which is exactly what you want. Walking into Pearson VUE I felt almost relaxed. Got my AZ-305 next \u2014 same place.","rav-a","RA","Ridhwan Aziz","Cloud Solutions Dev \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 854/1000")],
+    price="$1,030", price_orig="$1,150", price_save="Save 10%",
     price_note="Per person \u00b7 Includes Azure sandbox, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","5 days / 40 hrs"),
@@ -320,7 +320,7 @@ BATCH.append(dict(
         ("Recommended next","AZ-305 or SC-100","Architecture (AZ-305) or cybersecurity architecture (SC-100). Both build on AZ-400 cleanly.","View AZ-305 \u2192")],
     path_name="Azure DevOps engineer",
     path_chips=[("AZ-204","prev"),("AZ-400","you"),("SC-100","next"),("AZ-305","prev"),("Platform Eng","prev")],
-    salary_html='Expected salary range after AZ-400: <strong style="color:#86efac">RM 12,000 \u2013 RM 19,000/month</strong> for senior DevOps and platform-engineering roles in MNC environments.',
+    salary_html='Expected salary range after AZ-400: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for senior DevOps and platform-engineering roles in MNC environments.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our AZ-400","engineers say."),
     reviews_summary=("4.7",78,17,3,86),
@@ -329,7 +329,7 @@ BATCH.append(dict(
         ("\u2605\u2605\u2605\u2605\u2605","I'd been doing DevOps without certification for years. AZ-400 with Nexperts was the formalisation, but the chaos engineering and SLO modules genuinely sharpened how I think about reliability.","rav-m","RG","Rajalakshmi Govindasamy","Platform Engineer \u00b7 Grab Engineering","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","The snippet workshop was the difference. I went in able to read YAML at speed. The exam still pressured me on time, but I never felt panicked.","rav-g","WX","Wong Xuan Yi","Senior Cloud Engineer \u00b7 Standard Chartered GBS","\u2713 Passed first attempt \u00b7 791/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Best part was the internal-dev-portal lab. Most courses ignore platform engineering completely. I'm now leading our internal-platform initiative.","rav-a","KL","Kelvin Lee","DevOps Lead \u00b7 RHB Banking Group","\u2713 Passed first attempt \u00b7 868/1000")],
-    price="RM 4,650", price_orig="RM 5,200", price_save="Save 11%",
+    price="$1,120", price_orig="$1,250", price_save="Save 11%",
     price_note="Per person \u00b7 Includes Azure sandbox, GitHub org, exam voucher",
     sidebar_meta=[
         ("Duration","5 days / 40 hrs"),
@@ -401,7 +401,7 @@ BATCH.append(dict(
             "Shared responsibility model in cloud environments",
             "Defence in depth and Zero Trust principles",
             "Encryption and hashing \u2014 in motion, at rest, in use",
-            "Compliance terminology \u2014 GDPR, PDPA, ISO 27001",
+            "Compliance terminology \u2014 GDPR, privacy requirements, ISO 27001",
             "Identity, authentication and authorisation",
             "Lab: Map a real workload through shared responsibility"]),
         ("02","Microsoft Entra ID Capabilities",[
@@ -479,16 +479,16 @@ BATCH.append(dict(
         ("Recommended next","SC-200, SC-300 or SC-100","SOC analyst (SC-200), identity admin (SC-300) or cybersec architect (SC-100). Pick by role.","View SC-200 \u2192")],
     path_name="Microsoft security",
     path_chips=[("AZ-900","prev"),("SC-900","you"),("SC-200","next"),("SC-300","prev"),("SC-100","prev")],
-    salary_html='Expected salary range after SC-900 + 1 specialty: <strong style="color:#86efac">RM 5,500 \u2013 RM 9,500/month</strong> for security-adjacent roles in Klang Valley.',
+    salary_html='Expected salary range after SC-900 + 1 specialty: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for security-adjacent roles in US metro markets.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our SC-900","graduates say."),
     reviews_summary=("4.9",92,7,1,212),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Two days, walked out with a real understanding of Microsoft security and a passed exam. The stack tour approach is worth ten textbook chapters.","rav-b","HZ","Hazlin Zainal","M365 Admin \u00b7 PETRONAS","\u2713 Passed first attempt \u00b7 902/1000"),
-        ("\u2605\u2605\u2605\u2605\u2605","I'm a project manager, not a technical person. SC-900 with Nexperts gave me the vocabulary to actually engage with my security architects. Now I lead better technical reviews.","rav-m","CY","Chua Yi Ling","IT PM \u00b7 KPMG Malaysia","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Two days, walked out with a real understanding of Microsoft security and a passed exam. The stack tour approach is worth ten textbook chapters.","rav-b","HZ","Hazlin Zainal","M365 Admin \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 902/1000"),
+        ("\u2605\u2605\u2605\u2605\u2605","I'm a project manager, not a technical person. SC-900 with Nexperts gave me the vocabulary to actually engage with my security architects. Now I lead better technical reviews.","rav-m","CY","Chua Yi Ling","IT PM \u00b7 KPMG United States","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","The Sentinel walkthrough was the moment it clicked. Until then it was words on slides. Seeing a real incident in the portal made the whole stack make sense.","rav-g","TR","Tharsini Rajalingam","Junior Security Analyst \u00b7 RHB","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","Best foundation cert prep I've taken across all the AZ-900s, SC-900s and others. Highly recommend if you plan to take SC-200 next.","rav-a","BJ","Brandon Jayasooria","Cybersecurity Trainee \u00b7 EY","\u2713 Passed first attempt \u00b7 875/1000")],
-    price="RM 1,850", price_orig="RM 2,200", price_save="Save 16%",
+    price="$440", price_orig="$530", price_save="Save 16%",
     price_note="Per person \u00b7 Includes M365 trial tenant, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","2 days / 16 hrs"),
@@ -544,7 +544,7 @@ BATCH.append(dict(
         ("\U0001F6E1\ufe0f","Security engineers","Owning identity-as-the-perimeter. SC-300 is the credential and the operating practice."),
         ("\U0001F4BC","IAM consultants","Designing identity programmes for clients. SC-300 sharpens you on governance and policy."),
         ("\U0001F31F","SC-900 graduates","Natural progression into the operations side of Microsoft security."),
-        ("\U0001F4C8","Compliance officers","Owning access reviews and SOX / PDPA controls. SC-300 connects policy to the technical surface."),
+        ("\U0001F4C8","Compliance officers","Owning access reviews and SOX / privacy requirements controls. SC-300 connects policy to the technical surface."),
         ("\U0001F504","On-prem AD admins","Moving to cloud-native identity. SC-300 is the bridge \u2014 with a hybrid identity track.")],
     prereqs=[
         "Working knowledge of Microsoft 365 administration",
@@ -638,16 +638,16 @@ BATCH.append(dict(
         ("Recommended next","SC-200 or SC-100","SOC operations (SC-200) or cybersecurity architecture (SC-100). Pick by role focus.","View SC-200 \u2192")],
     path_name="Microsoft identity",
     path_chips=[("SC-900","prev"),("SC-300","you"),("SC-200","next"),("SC-100","prev"),("CISO Track","prev")],
-    salary_html='Expected salary range after SC-300: <strong style="color:#86efac">RM 9,500 \u2013 RM 15,000/month</strong> for identity-administrator and IAM-engineer roles.',
+    salary_html='Expected salary range after SC-300: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for identity-administrator and IAM-engineer roles.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our SC-300","admins say."),
     reviews_summary=("4.7",81,15,4,118),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","CA decomposition drill is what I'll remember most. We took the 20 scenarios back to my team and rebuilt half our CA baseline. Cleared SC-300 in week 5.","rav-b","ZH","Zaharah Husni","Identity Engineer \u00b7 Maybank","\u2713 Passed first attempt \u00b7 856/1000"),
+        ("\u2605\u2605\u2605\u2605\u2605","CA decomposition drill is what I'll remember most. We took the 20 scenarios back to my team and rebuilt half our CA baseline. Cleared SC-300 in week 5.","rav-b","ZH","Zaharah Husni","Identity Engineer \u00b7 Financial Services","\u2713 Passed first attempt \u00b7 856/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Best identity course I've taken. The trainer's lifecycle-workflow track is what we needed for our hire-to-retire automation. Implemented at work in 3 weeks.","rav-m","NA","Nadeem Anwar","Senior IAM Consultant \u00b7 Accenture","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Coming from on-prem AD, SC-300 helped me understand Entra without the hand-holding most foundation courses do. Solid intermediate-level pace.","rav-g","WP","Wong Pei Sze","M365 Admin \u00b7 IHH Healthcare","\u2713 Passed first attempt \u00b7 802/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Mock-3 simulation was tougher than the real exam, which is exactly what you want. PIM and access-review labs were super practical.","rav-a","KS","Kamal Sundram","Cloud Security Eng \u00b7 RHB","\u2713 Passed first attempt \u00b7 838/1000")],
-    price="RM 4,000", price_orig="RM 4,500", price_save="Save 11%",
+    price="$960", price_orig="$1,080", price_save="Save 11%",
     price_note="Per person \u00b7 Includes M365 E5 tenant, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -804,16 +804,16 @@ BATCH.append(dict(
         ("Recommended next","AZ-204 or DP-100","AI-102 + AZ-204 makes you a full-stack AI developer. AI-102 + DP-100 makes you an applied data-scientist.","View AZ-204 \u2192")],
     path_name="Azure AI engineer",
     path_chips=[("AZ-900","prev"),("AI-102","you"),("AZ-204","next"),("DP-100","prev"),("Solutions Architect","prev")],
-    salary_html='Expected salary range after AI-102: <strong style="color:#86efac">RM 10,000 \u2013 RM 18,000/month</strong> for Azure AI engineering roles in MNC and tech firms.',
+    salary_html='Expected salary range after AI-102: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for Azure AI engineering roles in MNC and tech firms.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our AI-102","engineers say."),
     reviews_summary=("4.8",83,14,3,94),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","The RAG architecture lab was the highlight. We took the exact pattern back to my company and shipped a knowledge-base assistant in two weeks. Cleared AI-102 the week after.","rav-b","JL","Joel Lim","AI Engineer \u00b7 Carsome","\u2713 Passed first attempt \u00b7 822/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Came from open-source ML. Always felt Azure was 'enterprise overhead'. AI-102 with Nexperts changed my view \u2014 the integration story is genuinely powerful.","rav-m","SR","Subashini Ramalingam","ML Engineer \u00b7 Standard Chartered GBS","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605","Content safety and prompt-injection labs were unexpectedly the most useful. Most courses skip safety. This one didn't.","rav-g","ZL","Zairul Latif","Senior Developer \u00b7 PETRONAS Digital","\u2713 Passed first attempt \u00b7 786/1000"),
+        ("\u2605\u2605\u2605\u2605","Content safety and prompt-injection labs were unexpectedly the most useful. Most courses skip safety. This one didn't.","rav-g","ZL","Zairul Latif","Senior Developer \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 786/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Document Intelligence custom-model training was straight up the most valuable lab. We're now extracting invoice data at scale at work.","rav-a","CK","Catherine Khoo","Cloud Solutions Eng \u00b7 IHH Healthcare","\u2713 Passed first attempt \u00b7 858/1000")],
-    price="RM 4,350", price_orig="RM 4,800", price_save="Save 9%",
+    price="$1,040", price_orig="$1,150", price_save="Save 9%",
     price_note="Per person \u00b7 Includes Azure AI sandbox + OpenAI access, voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -862,7 +862,7 @@ BATCH.append(dict(
     overview_head=("Where M365 stops being","an admin centre."),
     overview_p1="MS-102 is the certification that proves you can run Microsoft 365 in production. It goes beyond the admin centre into the depth of Exchange Online, SharePoint, Teams governance, and the security and compliance layers that protect a real tenant.",
     overview_p2="At Nexperts, MS-102 is delivered on a real M365 E5 tenant per learner. We role-play through a fictional 1,200-seat company \u2014 onboarding, governance, security incident, compliance audit \u2014 every scenario you'd see in your first six months.",
-    overview_quote="MS-102 is not the most glamorous Microsoft cert. It is the one that hiring managers in Klang Valley enterprises trust most when they're filling an M365 admin seat.",
+    overview_quote="MS-102 is not the most glamorous Microsoft cert. It is the one that hiring managers in US metro markets enterprises trust most when they're filling an M365 admin seat.",
     overview_p3="The 2026 MS-102 objectives expanded coverage of Defender for Office 365, Purview Insider Risk Management and Microsoft Copilot administration. We cover all three with hands-on builds.",
     who_for=[
         ("\U0001F510","Junior M365 admins","Already responsible for an M365 tenant but want depth and the formal credential."),
@@ -970,16 +970,16 @@ BATCH.append(dict(
         ("Recommended next","SC-300 or SC-200","Identity admin (SC-300) or SOC analyst (SC-200). Pick by role focus.","View SC-300 \u2192")],
     path_name="M365 administrator",
     path_chips=[("SC-900","prev"),("MS-102","you"),("SC-300","next"),("SC-200","prev"),("MS-700","prev")],
-    salary_html='Expected salary range after MS-102: <strong style="color:#86efac">RM 7,500 \u2013 RM 12,500/month</strong> for M365 administrator and IT specialist roles.',
+    salary_html='Expected salary range after MS-102: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for M365 administrator and IT specialist roles.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our MS-102","admins say."),
     reviews_summary=("4.7",80,16,4,108),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","Came from on-prem Exchange. MS-102 with Nexperts was the bridge I needed. The transport-rule labs alone saved me weeks of trial and error at work.","rav-b","AS","Aizat Suhaimi","M365 Admin \u00b7 Sime Darby","\u2713 Passed first attempt \u00b7 818/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Defender for Office 365 and the anti-phishing sprint were the highlights. We rolled out the same controls at work the following Monday.","rav-m","RV","Rajesh Verma","Senior IT Specialist \u00b7 IHH Healthcare","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605","PowerShell drill is what got me over the line. I'd been admin-centre-only for two years. Now I'm comfortable in the shell.","rav-g","TM","Theresa Mok","IT Officer \u00b7 KPMG Malaysia","\u2713 Passed first attempt \u00b7 762/1000"),
-        ("\u2605\u2605\u2605\u2605\u2605","Mock-3 simulation was harder than the real exam. Walked into Pearson VUE feeling almost relaxed. Appreciate the structure.","rav-a","KH","Khairul Hisham","M365 Lead \u00b7 PETRONAS ICT","\u2713 Passed first attempt \u00b7 842/1000")],
-    price="RM 4,650", price_orig="RM 5,200", price_save="Save 11%",
+        ("\u2605\u2605\u2605\u2605","PowerShell drill is what got me over the line. I'd been admin-centre-only for two years. Now I'm comfortable in the shell.","rav-g","TM","Theresa Mok","IT Officer \u00b7 KPMG United States","\u2713 Passed first attempt \u00b7 762/1000"),
+        ("\u2605\u2605\u2605\u2605\u2605","Mock-3 simulation was harder than the real exam. Walked into Pearson VUE feeling almost relaxed. Appreciate the structure.","rav-a","KH","Khairul Hisham","M365 Lead \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 842/1000")],
+    price="$1,120", price_orig="$1,250", price_save="Save 11%",
     price_note="Per person \u00b7 Includes M365 E5 tenant, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","5 days / 40 hrs"),
@@ -1129,7 +1129,7 @@ BATCH.append(dict(
         ("Recommended next","SAA, DOP or SCS","Solutions Architect Associate (SAA) for breadth, DevOps Pro (DOP) for delivery, Security (SCS) for security.","View SAA \u2192")],
     path_name="AWS developer",
     path_chips=[("CCP","prev"),("DVA","you"),("SAA","next"),("DOP","prev"),("SAP","prev")],
-    salary_html='Expected salary range after DVA: <strong style="color:#86efac">RM 8,500 \u2013 RM 14,000/month</strong> for cloud developer roles in Klang Valley.',
+    salary_html='Expected salary range after DVA: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud developer roles in US metro markets.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our DVA","developers say."),
     reviews_summary=("4.8",83,14,3,128),
@@ -1138,7 +1138,7 @@ BATCH.append(dict(
         ("\u2605\u2605\u2605\u2605\u2605","Came in as a Java dev with no AWS. Walked out having shipped four working serverless apps. Cleared DVA two weeks after finishing the course.","rav-m","NS","Nurul Shazwani","Backend Engineer \u00b7 Carsome","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Cold-start tuning lab is the one I keep referencing at work. Before this course I couldn't tell you why my Lambdas were slow. Now I can.","rav-g","JM","Jonathan Marcus","Senior Developer \u00b7 Maxis","\u2713 Passed first attempt \u00b7 798/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Mock-3 simulation was harder than the real exam, which is exactly what you want. The code-completion drill made the difference for me.","rav-a","DR","Devikha Ravi","Software Engineer \u00b7 ASTRO Digital","\u2713 Passed first attempt \u00b7 856/1000")],
-    price="RM 4,200", price_orig="RM 4,700", price_save="Save 11%",
+    price="$1,010", price_orig="$1,130", price_save="Save 11%",
     price_note="Per person \u00b7 Includes AWS sandbox, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -1302,16 +1302,16 @@ BATCH.append(dict(
         ("Recommended next","DOP or SCS","DevOps Professional (DOP) for delivery automation, Security Specialty (SCS) for security depth.","View DOP \u2192")],
     path_name="AWS operations",
     path_chips=[("CCP","prev"),("SOA","you"),("DOP","next"),("SCS","prev"),("ANS","prev")],
-    salary_html='Expected salary range after SOA: <strong style="color:#86efac">RM 8,000 \u2013 RM 13,000/month</strong> for cloud operations and SRE roles in MNC environments.',
+    salary_html='Expected salary range after SOA: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud operations and SRE roles in MNC environments.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our SOA","operators say."),
     reviews_summary=("4.7",78,17,3,142),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","The lab drill is the only thing that saved me on exam day. I genuinely walked into the labs feeling prepared. That's worth the course fee right there.","rav-b","HZ","Hafiz Zulkarnain","SRE \u00b7 Touch 'n Go Digital","\u2713 Passed first attempt \u00b7 818/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Multi-region failover lab and Transit Gateway labs were the highlights. Took both back to my company and used them within the month.","rav-m","SU","Suganthi Uthayakumar","Cloud Operations Lead \u00b7 ING Hubs","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605","Cost cleanup sprint was unexpected gold. Took the patterns back and cut my company's AWS bill by RM 14,000/month over the next quarter.","rav-g","BL","Bryan Loh","DevOps Engineer \u00b7 Maybank","\u2713 Passed first attempt \u00b7 762/1000"),
+        ("\u2605\u2605\u2605\u2605","Cost cleanup sprint was unexpected gold. Took the patterns back and cut my company's AWS bill by competitive US market pay over the next quarter.","rav-g","BL","Bryan Loh","DevOps Engineer \u00b7 Financial Services","\u2713 Passed first attempt \u00b7 762/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Best operator-focused course I've seen. Most courses ignore the operations side completely. This one makes operations the focus.","rav-a","KK","Karthik Kumaran","SysOps Engineer \u00b7 Maxis","\u2713 Passed first attempt \u00b7 838/1000")],
-    price="RM 4,200", price_orig="RM 4,700", price_save="Save 11%",
+    price="$1,010", price_orig="$1,130", price_save="Save 11%",
     price_note="Per person \u00b7 Includes AWS sandbox, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),

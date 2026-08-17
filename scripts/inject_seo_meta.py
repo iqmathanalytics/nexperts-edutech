@@ -20,13 +20,18 @@ from seo_legacy import (  # noqa: E402
     legacy_by_slug,
     parse_seo_export,
 )
+from site_config import (  # noqa: E402
+    BRAND,
+    FAVICON_PATH,
+    LEGAL_NAME,
+    OG_IMAGE,
+    OG_IMG_H,
+    OG_IMG_W,
+    OG_SITE_NAME,
+    SITE,
+    us_localize_text,
+)
 from site_paths import ROOT_CANONICAL_FILES, canonical_path_for_slug
-
-SITE = "https://www.nexpertsacademy.com"
-OG_IMAGE = f"{SITE}/image/nexperts-logo.png"
-OG_IMG_W = "260"
-OG_IMG_H = "84"
-FAVICON_PATH = "/favicon.png"
 
 MARKER_START = "<!-- nexperts-seo-meta:v1 -->"
 MARKER_END = "<!-- /nexperts-seo-meta:v1 -->"
@@ -50,7 +55,9 @@ def decode_entities(s: str) -> str:
 
 def strip_title(raw: str) -> str:
     t = re.sub(r"\s+", " ", raw.strip())
+    t = re.sub(rf"\s*\|\s*{re.escape(BRAND)}\s*$", "", t, flags=re.I)
     t = re.sub(r"\s*\|\s*Nexperts Academy\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s*\|\s*Nexperts EduTech\s*$", "", t, flags=re.I)
     return t.strip()
 
 
@@ -63,8 +70,8 @@ def course_description(title_inner: str) -> str:
         if 3 <= len(first) <= 55:
             base = first
     tail = (
-        " Hands-on certification training in Malaysia — expert instructors, "
-        "exam-focused labs & HRD Corp options at Nexperts Academy."
+        f" Hands-on certification training in the United States — expert instructors "
+        f"and exam-focused labs at {BRAND}."
     )
     max_base = 160 - len(tail)
     if max_base < 24:
@@ -81,8 +88,8 @@ def fallback_keywords(title_inner: str, slug: str) -> str:
     base = strip_title(decode_entities(title_inner))
     core = base.replace("—", " ").split("|")[0].strip()
     return (
-        f"{core}, {slug.replace('-', ' ')}, IT certification Malaysia, "
-        "training Kuala Lumpur, Nexperts Academy"
+        f"{core}, {slug.replace('-', ' ')}, IT certification USA, "
+        f"training United States, {BRAND}"
     )
 
 
@@ -153,18 +160,40 @@ def inject_block_after_title(html: str, block: str) -> str:
 def pick_verifications(
     legacy: LegacySeo | None, home: LegacySeo | None
 ) -> tuple[list[str], str, str, str]:
-    """google tokens, facebook domain, fb meta tag content, fb:admins."""
-    gsv: list[str] = []
-    fd = ""
-    fb_meta = ""
-    fb_admins = ""
-    src = legacy or home
-    if src:
-        gsv = list(src.google_site_verification)
-        fd = src.facebook_domain_verification or ""
-        fb_admins = src.fb_admins or ""
-        fb_meta = fb_admins
-    return gsv, fd, fb_meta, fb_admins
+    """EduTech GSC/Facebook tokens only — never copy Academy HTML tokens.
+
+    Set ``NEXPERTS_GSC_VERIFICATION`` (comma-separated) and/or
+    ``config/site_verification.json`` when IDs are ready. Empty = omit tags.
+    """
+    import json
+    import os
+
+    tokens: list[str] = []
+    env = os.environ.get("NEXPERTS_GSC_VERIFICATION", "").strip()
+    if env:
+        tokens.extend([t.strip() for t in env.split(",") if t.strip()])
+    fd = os.environ.get("NEXPERTS_FB_DOMAIN_VERIFICATION", "").strip()
+    path = ROOT / "config" / "site_verification.json"
+    if path.is_file():
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            raw = data.get("google_site_verification") or ""
+            if isinstance(raw, list):
+                tokens.extend([str(t).strip() for t in raw if str(t).strip()])
+            elif str(raw).strip():
+                tokens.append(str(raw).strip())
+            if not fd:
+                fd = str(data.get("facebook_domain_verification") or "").strip()
+        except (OSError, json.JSONDecodeError):
+            pass
+    # Dedupe, preserve order
+    seen: set[str] = set()
+    uniq: list[str] = []
+    for t in tokens:
+        if t not in seen:
+            seen.add(t)
+            uniq.append(t)
+    return uniq, fd, "", ""
 
 
 def build_course_seo_block(
@@ -177,16 +206,16 @@ def build_course_seo_block(
     gsv, fd, fb_meta, fb_admins = pick_verifications(legacy, home)
 
     if legacy:
-        desc = legacy.description or course_description(title_inner)
-        kw = legacy.keywords or fallback_keywords(title_inner, slug)
-        og_t = legacy.og_title or legacy.title or title_inner
-        og_d = legacy.og_description or desc
-        tw_t = legacy.twitter_title or og_t
-        tw_d = legacy.twitter_description or og_d
+        desc = us_localize_text(legacy.description or "") or course_description(title_inner)
+        kw = us_localize_text(legacy.keywords or "") or fallback_keywords(title_inner, slug)
+        og_t = us_localize_text(legacy.og_title or legacy.title or title_inner)
+        og_d = us_localize_text(legacy.og_description or desc)
+        tw_t = us_localize_text(legacy.twitter_title or og_t)
+        tw_d = us_localize_text(legacy.twitter_description or og_d)
     else:
         desc = course_description(title_inner)
         kw = fallback_keywords(title_inner, slug)
-        og_t = decode_entities(title_inner.strip())
+        og_t = us_localize_text(decode_entities(title_inner.strip()))
         og_d = desc
         tw_t = og_t
         tw_d = desc
@@ -208,7 +237,7 @@ def build_course_seo_block(
             f'<meta property="og:image:width" content="{OG_IMG_W}">',
             f'<meta property="og:image:height" content="{OG_IMG_H}">',
             f'<meta property="og:url" content="{canon}">',
-            '<meta property="og:site_name" content="Nexperts Academy">',
+            f'<meta property="og:site_name" content="{esc_attr(OG_SITE_NAME)}">',
             '<meta property="og:type" content="website">',
             f'<meta name="keywords" content="{esc_attr(kw)}">',
         ]
@@ -251,15 +280,19 @@ def build_legacy_static_page_block(
     Omits <meta name="keywords"> if legacy has no keywords and include_keywords_fallback is empty.
     """
     if legacy:
-        desc = (legacy.description or "").strip() or decode_entities(title_inner.strip())
-        og_t = legacy.og_title or legacy.title or decode_entities(title_inner.strip())
-        og_d = (legacy.og_description or desc).strip() or desc
-        tw_t = legacy.twitter_title or og_t
-        tw_d = legacy.twitter_description or og_d
+        desc = us_localize_text((legacy.description or "").strip()) or decode_entities(
+            title_inner.strip()
+        )
+        og_t = us_localize_text(
+            legacy.og_title or legacy.title or decode_entities(title_inner.strip())
+        )
+        og_d = us_localize_text((legacy.og_description or desc).strip()) or desc
+        tw_t = us_localize_text(legacy.twitter_title or og_t)
+        tw_d = us_localize_text(legacy.twitter_description or og_d)
         gsv, fd, fb_meta, fb_admins = pick_verifications(legacy, home_fb)
-        kw = (legacy.keywords or "").strip()
+        kw = us_localize_text((legacy.keywords or "").strip())
     else:
-        desc = decode_entities(title_inner.strip())
+        desc = us_localize_text(decode_entities(title_inner.strip()))
         og_t = desc
         og_d = desc
         tw_t = og_t
@@ -287,7 +320,7 @@ def build_legacy_static_page_block(
             f'<meta property="og:image:width" content="{OG_IMG_W}">',
             f'<meta property="og:image:height" content="{OG_IMG_H}">',
             f'<meta property="og:url" content="{canon}">',
-            '<meta property="og:site_name" content="Nexperts Academy">',
+            f'<meta property="og:site_name" content="{esc_attr(OG_SITE_NAME)}">',
             '<meta property="og:type" content="website">',
         ]
     )
@@ -322,12 +355,12 @@ def build_home_seo_block(home: LegacySeo | None, title_inner: str) -> str:
     home_extra = (
         '<meta name="robots" content="index, follow">',
         '<meta name="language" content="English">',
-        '<meta name="author" content="Nexperts Academy">',
+        f'<meta name="author" content="{esc_attr(BRAND)}">',
         '<meta http-equiv="X-UA-Compatible" content="IE=edge">',
     )
     fb_kw = (
         "ccna, cisco, azure, python, data science, networking,web development,frontend,"
-        "ccnp,sql,Networking Course Malaysia,Computer Networking Course,It Training"
+        "ccnp,sql,IT certification USA,cybersecurity training United States,cloud training"
     )
     if not home:
         return build_legacy_static_page_block(
@@ -389,7 +422,7 @@ def process_courses(
         html = remove_existing_block(html)
         legacy = by_slug.get(slug) or seo_pages.get(canonical_path_for_slug(slug))
         if legacy and legacy.title:
-            html = replace_title_tag(html, legacy.title)
+            html = replace_title_tag(html, us_localize_text(legacy.title))
         title_inner = extract_title(html)
         if not title_inner:
             print(f"SKIP (no title): {path.name}")
@@ -414,9 +447,9 @@ def process_root_pages(home: LegacySeo | None, seo_pages: dict[str, LegacySeo]):
             html_i = idx.read_text(encoding="utf-8")
             html_i = remove_existing_block(html_i)
             ti = extract_title(html_i)
-            if ti and home.title:
-                html_i = replace_title_tag(html_i, home.title)
-            ti = extract_title(html_i) or ti
+            us_home_title = f"{BRAND} | IT Certification Training in the USA"
+            html_i = replace_title_tag(html_i, us_home_title)
+            ti = extract_title(html_i) or us_home_title
             block = build_home_seo_block(home, ti or "")
             try:
                 html_i = inject_block_after_title(html_i, block)
@@ -431,7 +464,7 @@ def process_root_pages(home: LegacySeo | None, seo_pages: dict[str, LegacySeo]):
             (
                 "index.html",
                 SITE,
-                "Nexperts Academy offers IT certification training in Malaysia. CCNA, CEH, CISSP, AWS, Azure and 120+ courses delivered by certified practitioners in Kuala Lumpur.",
+                f"{BRAND} offers IT certification training in the United States. CCNA, CEH, CISSP, AWS, Azure and 120+ courses with instructor-led labs.",
             ),
         ]
         for fname, canon, desc in pages:
@@ -455,17 +488,17 @@ def process_root_pages(home: LegacySeo | None, seo_pages: dict[str, LegacySeo]):
         (
             "about.html",
             "/about",
-            "About Nexperts Academy — IT certification training in Malaysia & the US. Meet our instructors, Kuala Lumpur HQ & Albany NY offices, and hands-on exam-ready programmes.",
+            f"About {BRAND} — IT certification training in the United States. Meet our instructors, Albany NY office, and hands-on exam-ready programs.",
         ),
         (
             "contact.html",
             "/contact",
-            "Contact Nexperts Academy for course enquiries, corporate training & HRD Corp in Kuala Lumpur (HQ) and Albany NY. Fast replies within 4 business hours.",
+            f"Contact {BRAND} in Albany, NY for course enquiries and corporate training. We reply within one business day.",
         ),
         (
             "privacy-policy.html",
             "/privacy-policy",
-            "Privacy Policy for Nexperts Academy Sdn Bhd — how we collect, use and protect personal data under the Malaysian PDPA.",
+            f"Privacy Policy for {LEGAL_NAME} — how we collect, use and protect personal data.",
         ),
     ]
     for fname, export_key, desc_fallback in static_specs:
@@ -477,7 +510,10 @@ def process_root_pages(home: LegacySeo | None, seo_pages: dict[str, LegacySeo]):
         html = remove_existing_block(html)
         if fname == "contact.html":
             html = remove_contact_legacy_meta(html)
-        leg = seo_pages.get(export_key) if seo_pages else None
+        if fname in ("contact.html", "privacy-policy.html"):
+            leg = None
+        else:
+            leg = seo_pages.get(export_key) if seo_pages else None
         if leg and leg.title:
             html = replace_title_tag(html, leg.title)
         ti = extract_title(html)
@@ -504,10 +540,10 @@ def process_admin_and_beyond():
     if admin_path.exists():
         html = admin_path.read_text(encoding="utf-8")
         html = remove_existing_block(html)
-        title_inner = extract_title(html) or "Admin — Nexperts Academy"
+        title_inner = extract_title(html) or f"Admin — {BRAND}"
         title_inner = decode_entities(title_inner)
         desc = (
-            "Internal catalogue tools for Nexperts Academy — not intended for public search results."
+            f"Internal catalogue tools for {BRAND} — not intended for public search results."
         )
         canon = f"{SITE}/admin/"
         block = (
@@ -527,7 +563,7 @@ def process_admin_and_beyond():
         html = remove_existing_block(html)
         title_inner = decode_entities(extract_title(html) or "Nexperts Beyond")
         desc = (
-            "Extended learning paths from Nexperts Academy Malaysia — programmes and resources beyond the core certification catalogue."
+            f"Extended learning paths from {BRAND} — programs and resources beyond the core certification catalog."
         )
         if len(desc) > 160:
             desc = desc[:157] + "..."

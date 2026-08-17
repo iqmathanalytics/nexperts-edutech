@@ -11,7 +11,7 @@ Mix:
   7. GCP CDL       Cloud Digital Leader
   8. GCP ACE       Associate Cloud Engineer
 
-Pricing calibrated 100-200 RM below Malaysian market rates (Iverson reference).
+Pricing calibrated 100-200 RM below US market rates (Iverson reference).
 """
 from _course_data import HERO_IMG, common_meta
 from _course_schema_loader import schema_markup_for_slug
@@ -24,13 +24,13 @@ BATCH = []
 # ============================================================================
 BATCH.append(dict(
     slug="aws-devops-engineer-professional",
-    seo_title="AWS Certified DevOps Engineer Professional Training Malaysia | DOP-C02",
-    seo_description="Join AWS DevOps Engineer Professional (DOP-C02) training in Malaysia. Master CI/CD, CloudFormation, CDK, observability, governance and SRE with hands-on AWS labs and exam voucher.",
-    seo_keywords="AWS DevOps Engineer Professional, DOP-C02, AWS DevOps certification Malaysia, AWS CodePipeline, CloudFormation, AWS CDK, DevOps training Malaysia, AWS Professional certification",
+    seo_title="AWS Certified DevOps Engineer Professional Training USA | DOP-C02",
+    seo_description="Join AWS DevOps Engineer Professional (DOP-C02) training in the United States. Master CI/CD, CloudFormation, CDK, observability, governance and SRE with hands-on AWS labs and exam voucher.",
+    seo_keywords="AWS DevOps Engineer Professional, DOP-C02, AWS DevOps certification United States, AWS CodePipeline, CloudFormation, AWS CDK, DevOps training United States, AWS Professional certification",
     canonical_path="/courses/aws-devops-engineer-professional",
     schema_markup=schema_markup_for_slug("aws-devops-engineer-professional"),
     title="AWS DevOps Engineer Professional",
-    title_html='AWS Certified DevOps Engineer \u2013 Professional<br><em>(DOP-C02) Training Malaysia</em>',
+    title_html='AWS Certified DevOps Engineer \u2013 Professional<br><em>(DOP-C02) Training USA</em>',
     vendor_short="AWS", watermark="DOP", crumb_vendor="AWS",
     subtitle="Advanced AWS DevOps certification training covering CI/CD, Infrastructure as Code, multi-account governance, observability and Site Reliability Engineering \u2014 mapped to DOP-C02.",
     badges=[("cb-vendor","AWS Authorised"),("cb-level","Professional \u00b7 DevOps"),("cb-new","DOP-C02"),("cb-hot","Top-paying AWS Cert")],
@@ -46,7 +46,7 @@ BATCH.append(dict(
     overview_p1="The AWS Certified DevOps Engineer \u2013 Professional (DOP-C02) certification validates advanced technical expertise in implementing, operating and managing continuous delivery systems, cloud automation, observability and security on Amazon Web Services (AWS).",
     overview_p2="Designed for experienced DevOps professionals, this certification demonstrates your ability to automate software delivery pipelines, manage infrastructure as code, implement governance across multi-account AWS environments and improve application reliability using Site Reliability Engineering (SRE) practices.",
     overview_quote="Whether you are preparing for an AWS DevOps Engineer Professional certification or advancing your cloud career, this course provides practical experience with enterprise-scale AWS deployments.",
-    overview_p3="Our AWS DevOps Professional training in Malaysia is delivered against a multi-account AWS Organizations sandbox. Participants implement real-world DevOps workflows using AWS native services and prepare for DOP-C02 through hands-on labs and scenario-based exercises.",
+    overview_p3="Our AWS DevOps Professional training in the United States is delivered against a multi-account AWS Organizations sandbox. Participants implement real-world DevOps workflows using AWS native services and prepare for DOP-C02 through hands-on labs and scenario-based exercises.",
     who_for=[
         ("\u2699\ufe0f","DevOps Engineers","Build and operate CI/CD, automation and cloud delivery platforms on AWS."),
         ("\u2601\ufe0f","Cloud Engineers","Advance from associate-level AWS skills into professional DevOps practice."),
@@ -108,7 +108,7 @@ BATCH.append(dict(
             "eyebrow": "AWS DevOps Certification Cost & Exam Voucher",
             "paragraphs": [
                 "Many professionals search for AWS DevOps certification cost, AWS DevOps Engineer Professional exam cost and AWS DevOps Professional training price.",
-                "At Nexperts Academy, eligible course packages include the AWS Certified DevOps Engineer \u2013 Professional (DOP-C02) examination voucher, instructor-led training, official courseware, AWS sandbox access, practice exams and post-course mentoring."],
+                "At Nexperts EduTech, eligible course packages include the AWS Certified DevOps Engineer \u2013 Professional (DOP-C02) examination voucher, instructor-led training, official courseware, AWS sandbox access, practice exams and post-course mentoring."],
         },
         {
             "eyebrow": "Career Opportunities After AWS DevOps Professional",
@@ -221,7 +221,7 @@ BATCH.append(dict(
         ("Recommended next","SAP or SCS","Solutions Architect Pro (SAP) for breadth, Security Specialty (SCS) for security depth.","View SAP \u2192")],
     path_name="AWS DevOps engineer",
     path_chips=[("DVA","prev"),("SOA","prev"),("DOP","you"),("SAP","next"),("SCS","prev")],
-    salary_html='Expected salary range after DOP: <strong style="color:#86efac">RM 13,000 \u2013 RM 21,000/month</strong> for senior DevOps and platform-engineering roles in MNCs.',
+    salary_html='Expected salary range after DOP: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for senior DevOps and platform-engineering roles in MNCs.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our DOP","engineers say."),
     reviews_summary=("4.7",78,17,3,118),
@@ -230,7 +230,7 @@ BATCH.append(dict(
         ("\u2605\u2605\u2605\u2605\u2605","Chaos experiment lab was the highlight. We're now running monthly FIS experiments at work. The SLO discipline transferred directly.","rav-m","SK","Surekha Kumar","Platform Engineer \u00b7 Grab Engineering","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Came in as a SOA holder. The depth jump to DOP is real. The supply-chain hardening sprint is what got me over the line in my exam scenarios.","rav-g","WJ","Wong Jee Heng","Senior Cloud Engineer \u00b7 Standard Chartered GBS","\u2713 Passed first attempt \u00b7 791/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","CDK re-platform sprint was the labs I'll keep referencing at work. Most courses ignore CDK. This one made it the focus.","rav-a","KL","Kelvin Liew","DevOps Lead \u00b7 RHB Banking Group","\u2713 Passed first attempt \u00b7 858/1000")],
-    price="RM 5,300", price_orig="RM 5,900", price_save="Save 10%",
+    price="$1,270", price_orig="$1,420", price_save="Save 10%",
     price_note="Per person \u00b7 Includes multi-account sandbox, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","5 days / 40 hrs"),
@@ -416,16 +416,16 @@ BATCH.append(dict(
         ("Recommended next","DOP or SAP","DevOps Pro for delivery, SAP for breadth.","View DOP \u2192")],
     path_name="AWS security",
     path_chips=[("SAA","prev"),("SCS","you"),("DOP","next"),("SAP","prev"),("CISSP","prev")],
-    salary_html='Expected salary range after SCS: <strong style="color:#86efac">RM 12,000 \u2013 RM 19,500/month</strong> for cloud security and AWS-security roles in MY MNCs and banks.',
+    salary_html='Expected salary range after SCS: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud security and AWS-security roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our SCS","engineers say."),
     reviews_summary=("4.8",83,14,3,96),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","ABAC refactor sprint was career-changing. We took the exact pattern back to my company and decommissioned 200+ stale IAM users in two months.","rav-b","HK","Hafiz Kassim","Cloud Security Engineer \u00b7 Maybank","\u2713 Passed first attempt \u00b7 826/1000"),
+        ("\u2605\u2605\u2605\u2605\u2605","ABAC refactor sprint was career-changing. We took the exact pattern back to my company and decommissioned 200+ stale IAM users in two months.","rav-b","HK","Hafiz Kassim","Cloud Security Engineer \u00b7 Financial Services","\u2713 Passed first attempt \u00b7 826/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Coming from CISSP. SCS gave me the AWS-operational depth my theory was missing. Detective + GuardDuty investigations are now how I think about cloud IR.","rav-m","DK","Devagi Krishnan","Senior Security Engineer \u00b7 Standard Chartered GBS","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","IAM policy drill is the only reason I cleared this exam. The JSON questions in the real exam are brutal. Without practising under timer I'd have failed for sure.","rav-g","RT","Ramesh Thurairajah","DevSecOps Engineer \u00b7 Astro Digital","\u2713 Passed first attempt \u00b7 798/1000"),
         ("\u2605\u2605\u2605\u2605\u2605","Best AWS security course I've taken. The seeded-finding sandbox makes you actually do the work, not memorise it. Highly recommend.","rav-a","WS","Wendy Sim","Cloud Security Architect \u00b7 IHH Healthcare","\u2713 Passed first attempt \u00b7 858/1000")],
-    price="RM 5,000", price_orig="RM 5,500", price_save="Save 9%",
+    price="$1,200", price_orig="$1,320", price_save="Save 9%",
     price_note="Per person \u00b7 Includes multi-account sandbox, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -472,7 +472,7 @@ BATCH.append(dict(
         ("\U0001F510","Data governance","Lake Formation, IAM, KMS, Macie, lineage and access patterns")],
     overview_eyebrow="What this course is",
     overview_head=("Where AWS data stops","being a stack of services."),
-    overview_p1="DEA-C01 is AWS's data-engineer associate certification. It validates that you can design, build, operate and govern data pipelines on AWS at production scale \u2014 not just list services. It's the most-hired-for cloud-data cert in Malaysia today.",
+    overview_p1="DEA-C01 is AWS's data-engineer associate certification. It validates that you can design, build, operate and govern data pipelines on AWS at production scale \u2014 not just list services. It's the most-hired-for cloud-data cert in the United States today.",
     overview_p2="At Nexperts, DEA-C01 is delivered against a real AWS data sandbox with seeded ingestion streams. By day 4 you've shipped a Glue + Iceberg lakehouse, a Step Functions orchestration, a Redshift Serverless warehouse and a governed Lake Formation domain.",
     overview_quote="Cloud data engineering is not 'put data on S3 and write SQL'. DEA-C01 tests whether you can design pipelines that survive scale, audit and incident.",
     overview_p3="The DEA-C01 (released March 2024, refreshed for 2026) leans heavily into lakehouse patterns, Glue 4.0 / 5.0, Lake Formation governance and observability. We cover all four with hands-on builds.",
@@ -575,16 +575,16 @@ BATCH.append(dict(
         ("Recommended next","MLS or SAP","Machine Learning Specialty for ML-platform, SAP for breadth.","View MLS \u2192")],
     path_name="AWS data engineer",
     path_chips=[("CCP","prev"),("DEA","you"),("MLS","next"),("DOP","prev"),("SAP","prev")],
-    salary_html='Expected salary range after DEA: <strong style="color:#86efac">RM 9,500 \u2013 RM 16,500/month</strong> for cloud data engineer roles in MY MNCs and banks.',
+    salary_html='Expected salary range after DEA: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud data engineer roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our DEA","engineers say."),
     reviews_summary=("4.8",84,13,3,134),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Bronze-Silver-Gold lakehouse lab is the only data-engineering training I've taken that maps directly to what we ship at work. Cleared DEA two weeks after.","rav-b","SR","Sridhar Rajendran","Senior Data Engineer \u00b7 Maybank Data Platform","\u2713 Passed first attempt \u00b7 836/1000"),
-        ("\u2605\u2605\u2605\u2605\u2605","Cost-optimisation sprint cut my company's pipeline spend by RM 22,000/month. The course paid for itself before I'd even sat the exam.","rav-m","NW","Nigel Wong","Data Engineer \u00b7 Carsome","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Bronze-Silver-Gold lakehouse lab is the only data-engineering training I've taken that maps directly to what we ship at work. Cleared DEA two weeks after.","rav-b","SR","Sridhar Rajendran","Senior Data Engineer \u00b7 Financial Services Data Platform","\u2713 Passed first attempt \u00b7 836/1000"),
+        ("\u2605\u2605\u2605\u2605\u2605","Cost-optimisation sprint cut my company's pipeline spend by competitive US market pay. The course paid for itself before I'd even sat the exam.","rav-m","NW","Nigel Wong","Data Engineer \u00b7 Carsome","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Lake Formation governance lab is what most courses skip. Nexperts puts it front and centre. We're now using LF-Tags as our governance baseline at Astro.","rav-g","TY","Theresa Yap","Data Platform Engineer \u00b7 Astro Digital","\u2713 Passed first attempt \u00b7 798/1000"),
-        ("\u2605\u2605\u2605\u2605\u2605","Mock-3 simulation was harder than the real exam. Trade-off drill made the difference \u2014 I went into the exam knowing how to read those scenarios.","rav-a","BD","Balachandran Devan","Senior Cloud Engineer \u00b7 PETRONAS Digital","\u2713 Passed first attempt \u00b7 858/1000")],
-    price="RM 4,300", price_orig="RM 4,800", price_save="Save 10%",
+        ("\u2605\u2605\u2605\u2605\u2605","Mock-3 simulation was harder than the real exam. Trade-off drill made the difference \u2014 I went into the exam knowing how to read those scenarios.","rav-a","BD","Balachandran Devan","Senior Cloud Engineer \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 858/1000")],
+    price="$1,030", price_orig="$1,150", price_save="Save 10%",
     price_note="Per person \u00b7 Includes data sandbox, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -734,16 +734,16 @@ BATCH.append(dict(
         ("Recommended next","DEA or SAP","Data Engineer Associate (DEA) for data depth, SAP for architecture.","View DEA \u2192")],
     path_name="AWS machine learning",
     path_chips=[("CCP","prev"),("DEA","prev"),("MLS","you"),("DOP","next"),("SAP","prev")],
-    salary_html='Expected salary range after MLS: <strong style="color:#86efac">RM 13,000 \u2013 RM 22,000/month</strong> for ML platform engineer and senior data-scientist roles in MY MNCs.',
+    salary_html='Expected salary range after MLS: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for ML platform engineer and senior data-scientist roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our MLS","engineers say."),
     reviews_summary=("4.8",83,14,3,82),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","Bedrock RAG and Agent labs were the most valuable single labs of any cert I've taken. Took the patterns straight back to my company and shipped two GenAI features.","rav-b","SR","Sasidaran Ramachandran","Senior ML Engineer \u00b7 Carsome","\u2713 Passed first attempt \u00b7 826/1000"),
-        ("\u2605\u2605\u2605\u2605\u2605","Came in as a data scientist who avoided AWS. MLS with Nexperts was the bridge \u2014 I now confidently own deployment and monitoring at work, not just modelling.","rav-m","FA","Fatimah Akram","ML Engineer \u00b7 Maybank Innovation","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","Came in as a data scientist who avoided AWS. MLS with Nexperts was the bridge \u2014 I now confidently own deployment and monitoring at work, not just modelling.","rav-m","FA","Fatimah Akram","ML Engineer \u00b7 Financial Services","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","SageMaker Pipelines + Model Monitor lab solved a problem we'd been struggling with for 6 months. Best ROI I've ever had on a course fee.","rav-g","BR","Brendan Robertson","ML Platform Engineer \u00b7 Standard Chartered GBS","\u2713 Passed first attempt \u00b7 802/1000"),
-        ("\u2605\u2605\u2605\u2605\u2605","Mock-3 simulation was tougher than the real exam. The decision drill makes you think like AWS thinks. Career-defining course.","rav-a","NK","Nazreen Kassim","Senior Data Scientist \u00b7 PETRONAS Digital","\u2713 Passed first attempt \u00b7 858/1000")],
-    price="RM 5,000", price_orig="RM 5,500", price_save="Save 9%",
+        ("\u2605\u2605\u2605\u2605\u2605","Mock-3 simulation was tougher than the real exam. The decision drill makes you think like AWS thinks. Career-defining course.","rav-a","NK","Nazreen Kassim","Senior Data Scientist \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 858/1000")],
+    price="$1,200", price_orig="$1,320", price_save="Save 9%",
     price_note="Per person \u00b7 Includes ML sandbox + Bedrock, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -900,16 +900,16 @@ BATCH.append(dict(
         ("Recommended next","CKA or CKS","Operator's view (CKA) or security depth (CKS, requires CKA).","View CKA \u2192")],
     path_name="Kubernetes engineer",
     path_chips=[("Linux+","prev"),("CKAD","you"),("CKA","next"),("CKS","prev"),("KCSA","prev")],
-    salary_html='Expected salary range after CKAD: <strong style="color:#86efac">RM 8,500 \u2013 RM 14,500/month</strong> for cloud-native developer and platform engineer roles.',
+    salary_html='Expected salary range after CKAD: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud-native developer and platform engineer roles.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our CKAD","candidates say."),
     reviews_summary=("4.9",90,9,1,108),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","kubectl speed drill is what got me over the line. Without practising under timer I'd have failed for sure. The exam is brutal on time.","rav-b","HF","Hafiz Faisal","Senior Developer \u00b7 Astro Digital","\u2713 Passed first attempt \u00b7 91%"),
-        ("\u2605\u2605\u2605\u2605\u2605","Best K8s course in MY by a mile. The troubleshooting sprint is genuinely the most useful single drill I've done in 8 years of certs.","rav-m","NL","Nirmala Letchumi","DevOps Engineer \u00b7 Maybank","\u2713 Passed first attempt \u00b7 88%"),
+        ("\u2605\u2605\u2605\u2605\u2605","Best K8s course in MY by a mile. The troubleshooting sprint is genuinely the most useful single drill I've done in 8 years of certs.","rav-m","NL","Nirmala Letchumi","DevOps Engineer \u00b7 Financial Services","\u2713 Passed first attempt \u00b7 88%"),
         ("\u2605\u2605\u2605\u2605","Pod Security Standards and NetworkPolicy labs were the highlights. We hardened our cluster the week after using exactly those patterns.","rav-g","TM","Terence Ma","Platform Engineer \u00b7 Carsome","\u2713 Passed first attempt \u00b7 84%"),
-        ("\u2605\u2605\u2605\u2605\u2605","Came in as a Java developer with surface-level K8s. Walked out comfortable on the cluster. The 30-day post-course access is gold for keeping the muscle memory sharp.","rav-a","RR","Rishi Ramesh","Senior Backend Eng \u00b7 PETRONAS Digital","\u2713 Passed first attempt \u00b7 89%")],
-    price="RM 4,000", price_orig="RM 4,400", price_save="Save 9%",
+        ("\u2605\u2605\u2605\u2605\u2605","Came in as a Java developer with surface-level K8s. Walked out comfortable on the cluster. The 30-day post-course access is gold for keeping the muscle memory sharp.","rav-a","RR","Rishi Ramesh","Senior Backend Eng \u00b7 Energy Sector","\u2713 Passed first attempt \u00b7 89%")],
+    price="$960", price_orig="$1,060", price_save="Save 9%",
     price_note="Per person \u00b7 Includes live cluster, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),
@@ -942,15 +942,15 @@ BATCH.append(dict(
 # ============================================================================
 BATCH.append(dict(
     slug="terraform-associate",
-    seo_title="Terraform Associate Certification Training Malaysia | 003",
-    seo_description="Prepare for the HashiCorp Terraform Associate (003) certification with hands-on Terraform training in Malaysia. Learn Infrastructure as Code, modules, state and multi-cloud automation.",
-    seo_keywords="Terraform Associate, Terraform Associate Certification, Terraform Associate Training Malaysia, HashiCorp Certification, Infrastructure as Code, Terraform Cloud, Terraform Enterprise, Terraform Certification",
+    seo_title="Terraform Associate Certification Training USA | 003",
+    seo_description="Prepare for the HashiCorp Terraform Associate (003) certification with hands-on Terraform training in the United States. Learn Infrastructure as Code, modules, state and multi-cloud automation.",
+    seo_keywords="Terraform Associate, Terraform Associate Certification, Terraform Associate Training USA, HashiCorp Certification, Infrastructure as Code, Terraform Cloud, Terraform Enterprise, Terraform Certification",
     canonical_path="/courses/terraform-associate",
     schema_markup=schema_markup_for_slug("terraform-associate"),
     title="Terraform Associate",
-    title_html='HashiCorp Terraform Associate Certification<br><em>Training Malaysia (003)</em>',
+    title_html='HashiCorp Terraform Associate Certification<br><em>Training USA (003)</em>',
     vendor_short="HashiCorp", watermark="TF", crumb_vendor="HashiCorp",
-    subtitle="HashiCorp Certified: Terraform Associate (003) training in Malaysia \u2014 Infrastructure as Code, Terraform Cloud, modules, state management, AWS, Azure and multi-cloud automation.",
+    subtitle="HashiCorp Certified: Terraform Associate (003) training in the United States \u2014 Infrastructure as Code, Terraform Cloud, modules, state management, AWS, Azure and multi-cloud automation.",
     badges=[("cb-vendor","HashiCorp Authorised"),("cb-level","Associate"),("cb-new","003 Objectives"),("cb-hot","DevOps Foundation")],
     hero_meta=common_meta("3 days / 24 hrs","Instructor-Led + Multi-Cloud Sandbox","On-site \u00b7 Virtual \u00b7 Hybrid",95,"12 May 2026"),
     hero_img=HERO_IMG,
@@ -960,11 +960,11 @@ BATCH.append(dict(
         ("\U0001F4E6","Modules","Build, version and consume modules from a registry or git"),
         ("\U0001F510","State & secrets","Remote state, locking, sensitive variables and secret backends")],
     overview_eyebrow="HashiCorp Terraform Associate Certification",
-    overview_head=("Training &amp; certification", "in Malaysia."),
+    overview_head=("Training &amp; certification", "in the United States."),
     overview_p1="The HashiCorp Certified: Terraform Associate (003) certification validates your ability to provision, manage and automate infrastructure using Terraform. It demonstrates practical knowledge of Infrastructure as Code (IaC), Terraform workflows, modules, state management, providers and cloud automation across AWS, Microsoft Azure and Google Cloud Platform.",
     overview_p2="The certification is recognised by organisations adopting DevOps, platform engineering and cloud automation practices. It is suitable for cloud engineers, DevOps engineers, platform engineers, system administrators and infrastructure specialists seeking to validate their Terraform skills.",
     overview_quote="Terraform looks easy until you ship a 100-resource module across three clouds and need to refactor without an outage. The associate cert tests the basics; this course teaches the discipline.",
-    overview_p3="At Nexperts Academy, Terraform Associate training combines instructor-led sessions, practical labs and multi-cloud deployment exercises aligned with the latest HashiCorp Terraform Associate (003) objectives.",
+    overview_p3="At Nexperts EduTech, Terraform Associate training combines instructor-led sessions, practical labs and multi-cloud deployment exercises aligned with the latest HashiCorp Terraform Associate (003) objectives.",
     who_for=[
         ("\u2699\ufe0f","DevOps engineers","Already using Terraform and want the formal credential."),
         ("\u2601\ufe0f","Cloud engineers","Operating multi-cloud environments. Terraform is the lingua franca."),
@@ -980,10 +980,10 @@ BATCH.append(dict(
     prereqs_note="No cloud experience? Ask about our AZ-900 \u2192 Terraform Associate bundle.",
     overview_sections_after_who=[
         {
-            "eyebrow": "Terraform Associate Training in Malaysia",
+            "eyebrow": "Terraform Associate Training in the United States",
             "eyebrow_class": "m",
             "paragraphs": [
-                "Our Terraform Associate training in Malaysia prepares learners for the HashiCorp Terraform Associate (003) certification through instructor-led sessions, practical labs and multi-cloud deployment exercises.",
+                "Our Terraform Associate training in the United States prepares learners for the HashiCorp Terraform Associate (003) certification through instructor-led sessions, practical labs and multi-cloud deployment exercises.",
                 "The course is suitable for professionals working with AWS, Azure, Google Cloud Platform and hybrid infrastructure."],
             "subtitle": "Throughout the course you will",
             "bullets": [
@@ -1036,8 +1036,8 @@ BATCH.append(dict(
             "eyebrow": "Terraform Certification Cost & Exam Voucher",
             "paragraphs": [
                 "Many learners search for Terraform certification cost, Terraform Associate exam cost, Terraform certification voucher and HashiCorp certification cost.",
-                "At Nexperts Academy, eligible course packages include the HashiCorp Terraform Associate examination voucher, instructor support, official curriculum mapping, practice exams and cloud sandbox access.",
-                "Please contact our training advisors for the latest Malaysia pricing and available promotions."],
+                "At Nexperts EduTech, eligible course packages include the HashiCorp Terraform Associate examination voucher, instructor support, official curriculum mapping, practice exams and cloud sandbox access.",
+                "Please contact our training advisors for the latest United States pricing and available promotions."],
         },
         {
             "eyebrow": "HashiCorp Certifications Path",
@@ -1183,16 +1183,16 @@ BATCH.append(dict(
         ("Recommended next","CKA, AZ-400 or DOP","CKA for Kubernetes, AZ-400 / DOP for delivery automation.","View CKA \u2192")],
     path_name="IaC engineer",
     path_chips=[("AZ-900 / CCP","prev"),("Terraform Assoc.","you"),("CKA","next"),("AZ-400","prev"),("DOP","prev")],
-    salary_html='Expected salary range after Terraform Associate + 1 cloud cert: <strong style="color:#86efac">RM 8,000 \u2013 RM 13,500/month</strong> for cloud / DevOps engineer roles in MNCs.',
+    salary_html='Expected salary range after Terraform Associate + 1 cloud cert: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud / DevOps engineer roles in MNCs.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our Terraform","graduates say."),
     reviews_summary=("4.8",85,12,3,156),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Best Terraform course in MY. The HCL refactor and module-build labs are exactly what working engineers need. Cleared the exam two weeks after.","rav-b","SS","Saiful Sazali","DevOps Engineer \u00b7 Maybank","\u2713 Passed first attempt \u00b7 89%"),
+        ("\u2605\u2605\u2605\u2605\u2605","Best Terraform course in MY. The HCL refactor and module-build labs are exactly what working engineers need. Cleared the exam two weeks after.","rav-b","SS","Saiful Sazali","DevOps Engineer \u00b7 Financial Services","\u2713 Passed first attempt \u00b7 89%"),
         ("\u2605\u2605\u2605\u2605\u2605","Backend migration drill saved me at work. We had a state-corruption incident a month after the course \u2014 I knew exactly what to do thanks to the course.","rav-m","HK","Harini Kumar","Cloud Engineer \u00b7 Carsome","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605","Sentinel policy lab was unexpected gold. We're now using policy-as-code as a release gate in our company. Best ROI lab in the course.","rav-g","NM","Nasir Mohamad","Platform Engineer \u00b7 PETRONAS Digital","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605","Sentinel policy lab was unexpected gold. We're now using policy-as-code as a release gate in our company. Best ROI lab in the course.","rav-g","NM","Nasir Mohamad","Platform Engineer \u00b7 Energy Sector","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","Multi-cloud pattern was the breakthrough. I'd been treating AWS and Azure as separate worlds. Terraform makes them one. Career-defining course.","rav-a","BL","Bryan Lim","Senior Cloud Engineer \u00b7 IHH Healthcare","\u2713 Passed first attempt")],
-    price="RM 3,650", price_orig="RM 4,000", price_save="Save 9%",
+    price="$880", price_orig="$960", price_save="Save 9%",
     price_note="Per person \u00b7 Includes AWS + Azure sandboxes, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","3 days / 24 hrs"),
@@ -1364,16 +1364,16 @@ BATCH.append(dict(
         ("Recommended next","ACE, PCA or PDE","Associate Cloud Engineer (hands-on), PCA (architect), PDE (data).","View ACE \u2192")],
     path_name="Google Cloud",
     path_chips=[("AZ-900 / CCP","prev"),("CDL","you"),("ACE","next"),("PCA","prev"),("PDE","prev")],
-    salary_html='Expected salary range after CDL + 1 specialty: <strong style="color:#86efac">RM 5,500 \u2013 RM 9,500/month</strong> for cloud-adjacent roles in Klang Valley.',
+    salary_html='Expected salary range after CDL + 1 specialty: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud-adjacent roles in US metro markets.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our CDL","graduates say."),
     reviews_summary=("4.7",87,11,2,98),
     reviews=[
         ("\u2605\u2605\u2605\u2605\u2605","Two days, walked out with real GCP literacy and a passed exam. The stack-tour approach works \u2014 I now confidently engage with our GCP architects.","rav-b","FT","Faisal Tan","Pre-Sales Solutions Engineer \u00b7 NTT MY","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","I'm a project manager. CDL gave me the vocabulary. Now I lead better technical reviews and our GCP estimations are more grounded.","rav-m","CL","Christine Lim","IT PM \u00b7 KPMG Malaysia","\u2713 Passed first attempt"),
+        ("\u2605\u2605\u2605\u2605\u2605","I'm a project manager. CDL gave me the vocabulary. Now I lead better technical reviews and our GCP estimations are more grounded.","rav-m","CL","Christine Lim","IT PM \u00b7 KPMG United States","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","BigQuery walkthrough was the breakthrough. Until then it was words on slides. Running queries against a real public dataset made the whole stack make sense.","rav-g","RV","Ramaiya Vasudevan","Junior Cloud Analyst \u00b7 Sime Darby","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","Best foundation cert prep I've taken across AZ-900, CCP and now CDL. Highly recommend if you plan ACE next.","rav-a","DT","Devika Thirumalai","Cybersecurity Trainee \u00b7 EY","\u2713 Passed first attempt")],
-    price="RM 2,000", price_orig="RM 2,400", price_save="Save 17%",
+    price="$480", price_orig="$580", price_save="Save 17%",
     price_note="Per person \u00b7 Includes GCP tenant, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","2 days / 16 hrs"),
@@ -1530,7 +1530,7 @@ BATCH.append(dict(
         ("Recommended next","PCA, PDE or PCSE","PCA for architecture, PDE for data, PCSE for security.","View PCA \u2192")],
     path_name="Google Cloud engineer",
     path_chips=[("CDL","prev"),("ACE","you"),("PCA","next"),("PDE","prev"),("PCSE","prev")],
-    salary_html='Expected salary range after ACE: <strong style="color:#86efac">RM 7,500 \u2013 RM 12,500/month</strong> for cloud engineer roles in MY MNCs and tech firms.',
+    salary_html='Expected salary range after ACE: <strong style="color:#86efac">competitive US market pay \u2013 competitive US market pay</strong> for cloud engineer roles in the US market.',
     reviews_eyebrow="Student Reviews",
     reviews_head=("What our ACE","engineers say."),
     reviews_summary=("4.8",84,13,3,142),
@@ -1538,8 +1538,8 @@ BATCH.append(dict(
         ("\u2605\u2605\u2605\u2605\u2605","Best GCP course in MY. The GKE Autopilot lab and gcloud drill were exactly what I needed. Cleared ACE one week after.","rav-b","ZS","Zaharah Sulaiman","Cloud Engineer \u00b7 Carsome","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605\u2605","Came from AWS. ACE with Nexperts was the bridge \u2014 same patterns, different vocabulary. The IAM refactor lab was career-defining.","rav-m","KP","Kamala Pillay","Senior Cloud Engineer \u00b7 IHH Healthcare","\u2713 Passed first attempt"),
         ("\u2605\u2605\u2605\u2605","Cost cleanup sprint cut 35% off our sandbox spend during the lab itself. We're now running monthly cleanup at work using the same patterns.","rav-g","BC","Brendan Choo","DevOps Engineer \u00b7 Astro Digital","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","Mock-3 was harder than the real exam. Walked into the exam confident and cleared it in under 90 minutes. Worth every ringgit.","rav-a","RM","Ravi Murugan","Cloud Operations Engineer \u00b7 PETRONAS Digital","\u2713 Passed first attempt")],
-    price="RM 4,200", price_orig="RM 4,700", price_save="Save 11%",
+        ("\u2605\u2605\u2605\u2605\u2605","Mock-3 was harder than the real exam. Walked into the exam confident and cleared it in under 90 minutes. Worth every ringgit.","rav-a","RM","Ravi Murugan","Cloud Operations Engineer \u00b7 Energy Sector","\u2713 Passed first attempt")],
+    price="$1,010", price_orig="$1,130", price_save="Save 11%",
     price_note="Per person \u00b7 Includes GCP sandbox, exam voucher, courseware",
     sidebar_meta=[
         ("Duration","4 days / 32 hrs"),

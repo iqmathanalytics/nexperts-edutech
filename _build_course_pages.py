@@ -7,6 +7,11 @@ unique HTML page under courses/<slug>.html.
 from pathlib import Path
 import re
 from urllib.parse import quote
+import sys
+
+ROOT = Path(__file__).parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from site_config import BRAND, CONTACT_PATH, SITE, strip_invented_course_prices, us_localize_text  # noqa: E402
 
 ROOT = Path(__file__).parent
 _TEMPLATE_CANDIDATES = (
@@ -358,7 +363,7 @@ def contact_link_query(c, intent=None):
 
 
 def contact_href(c, intent=None):
-    return f"/contact-us?{contact_link_query(c, intent)}#enquire"
+    return f"{CONTACT_PATH}?{contact_link_query(c, intent)}#enquire"
 
 
 SECTION_IDS = (
@@ -418,7 +423,7 @@ def build_page(c):
     html = TEMPLATE
 
     # ── <title> + meta
-    page_title = c.get("seo_title") or f'{c["title"]} — {c["vendor_short"]} | Nexperts Academy'
+    page_title = c.get("seo_title") or f'{c["title"]} — {c["vendor_short"]} | {BRAND}'
     html = re.sub(r'<title>.*?</title>', f'<title>{page_title}</title>', html, count=1)
     if c.get("seo_description"):
         desc = c["seo_description"]
@@ -464,7 +469,7 @@ def build_page(c):
     from _course_schema_loader import align_schema_urls
 
     canon_slug_path = c.get("canonical_path") or canonical_path_for_slug(c["slug"])
-    canon_url = f"https://www.nexpertsacademy.com{canon_slug_path}"
+    canon_url = f"{SITE}{canon_slug_path}"
 
     if c.get("schema_markup"):
         markup = align_schema_urls(c["schema_markup"].strip(), canon_url)
@@ -573,7 +578,7 @@ def build_page(c):
     # ── Hero image
     html = re.sub(
         r'<img src="\.\./image/happy-student-girl-holding-notebook\.jpg"[^>]*>',
-        f'<img src="{c["hero_img"]}" alt="{c["title"]} training session at Nexperts Academy" width="400" height="300" loading="lazy">',
+        f'<img src="{c["hero_img"]}" alt="{c["title"]} training session at {BRAND}" width="400" height="300" loading="lazy">',
         html, count=1,
     )
 
@@ -620,6 +625,9 @@ def build_page(c):
         count=1,
     )
 
+    html = us_localize_text(html)
+    html = html.replace("/contact", CONTACT_PATH)
+    html = strip_invented_course_prices(html)
     return html
 
 

@@ -6,75 +6,16 @@
 export const KV_KEY = "published";
 
 export const DEFAULT_PRICING = {
-  enabled: true,
-  base: "my",
-  regions: {
-    my: {
-      label: "Malaysia",
-      countries: ["MY"],
-      currency: "MYR",
-      symbol: "RM",
-      rate_from_myr: 1,
-    },
-    uk: {
-      label: "United Kingdom",
-      countries: ["GB"],
-      currency: "GBP",
-      symbol: "£",
-      rate_from_myr: 0.18,
-      rounding: 10,
-    },
-    dubai: {
-      label: "Dubai / UAE",
-      countries: ["AE"],
-      currency: "AED",
-      symbol: "AED",
-      rate_from_myr: 0.85,
-      rounding: 10,
-    },
-    india: {
-      label: "India",
-      countries: ["IN"],
-      currency: "INR",
-      symbol: "₹",
-      rate_from_myr: 20,
-      rounding: 10,
-    },
-  },
+  enabled: false,
 };
-
-const REGION_KEYS = ["my", "uk", "dubai", "india"];
 
 function cloneDefaultPricing() {
   return JSON.parse(JSON.stringify(DEFAULT_PRICING));
 }
 
 export function normalizePricing(raw) {
-  const fallback = cloneDefaultPricing();
-  if (!raw || typeof raw !== "object") return fallback;
-  const regions = {};
-  for (const key of REGION_KEYS) {
-    const d = fallback.regions[key];
-    const r = raw.regions && typeof raw.regions[key] === "object" ? raw.regions[key] : {};
-    const rate = Number(r.rate_from_myr);
-    const rounding = Number(r.rounding);
-    const countries = Array.isArray(r.countries)
-      ? r.countries.map((c) => String(c || "").toUpperCase()).filter(Boolean)
-      : [];
-    regions[key] = {
-      label: String(r.label || d.label),
-      countries: countries.length ? countries : d.countries.slice(),
-      currency: String(r.currency || d.currency),
-      symbol: String(r.symbol != null && r.symbol !== "" ? r.symbol : d.symbol),
-      rate_from_myr: Number.isFinite(rate) && rate > 0 ? rate : d.rate_from_myr,
-      rounding: Number.isFinite(rounding) && rounding > 0 ? rounding : d.rounding || 1,
-    };
-  }
-  return {
-    enabled: raw.enabled !== false,
-    base: "my",
-    regions,
-  };
+  if (!raw || typeof raw !== "object") return cloneDefaultPricing();
+  return { enabled: false };
 }
 
 const EMPTY = {
@@ -219,7 +160,7 @@ export async function loadStaticFallback(event, runtimeEnv = {}) {
     event.headers.Origin ||
     env.URL ||
     env.NEXPERTS_PUBLIC_SITE_URL ||
-    "https://www.nexpertsacademy.com";
+    "https://www.nexpertsedutech.com";
   const url = `${String(base).replace(/\/$/, "")}/data/course-overrides.json`;
   try {
     const res = await fetch(url, { cache: "no-store" });

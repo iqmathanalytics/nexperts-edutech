@@ -2,20 +2,20 @@
 {
 "@context": "https://schema.org",
 "@type": "Course",
-"@id": "https://www.nexpertsacademy.com/courses/dp-900#course",
-"name": "Microsoft Azure Data Fundamentals (DP-900) Training Malaysia",
-"description": "Microsoft Azure Data Fundamentals (DP-900) training in Malaysia covering Azure SQL, Azure Cosmos DB, Azure Synapse Analytics, Microsoft Fabric, Power BI, relational and non-relational databases, analytics workloads and DP-900 certification preparation.",
-"url": "https://www.nexpertsacademy.com/courses/dp-900",
+"@id": "https://www.nexpertsedutech.com/courses/dp-900#course",
+"name": "Microsoft Azure Data Fundamentals (DP-900) Training USA",
+"description": "Microsoft Azure Data Fundamentals (DP-900) training in the United States covering Azure SQL, Azure Cosmos DB, Azure Synapse Analytics, Microsoft Fabric, Power BI, relational and non-relational databases, analytics workloads and DP-900 certification preparation.",
+"url": "https://www.nexpertsedutech.com/courses/dp-900",
 "provider": {
 "@type": "EducationalOrganization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com"
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com"
 },
 "courseCode": "DP-900",
 "educationalLevel": "Foundation",
 "occupationalCredentialAwarded": "Microsoft Certified: Azure Data Fundamentals",
 "timeRequired": "P2D",
-"inLanguage": "en",
+"inLanguage": "en-US",
 "keywords": [
 "Azure Data Fundamentals",
 "DP-900",
@@ -46,8 +46,8 @@
 ],
 "offers": {
 "@type": "Offer",
-"price": "1650",
-"priceCurrency": "MYR",
+    "price":"400",
+    "priceCurrency":"USD",
 "availability": "https://schema.org/InStock",
 "category": "Training Course"
 }
@@ -81,11 +81,11 @@
 {
 "@context": "https://schema.org",
 "@type": "EducationalOrganization",
-"@id": "https://www.nexpertsacademy.com/#organization",
-"name": "Nexperts Academy",
-"url": "https://www.nexpertsacademy.com",
-"logo": "https://www.nexpertsacademy.com/logo.png",
-"description": "Nexperts Academy delivers instructor-led Microsoft Azure, AWS, Cybersecurity, AI, Data Engineering, Power BI and Cloud Computing certification training in Malaysia.",
+"@id": "https://www.nexpertsedutech.com/#organization",
+"name": "Nexperts EduTech",
+"url": "https://www.nexpertsedutech.com",
+"logo": "https://www.nexpertsedutech.com/logo.png",
+"description": "Nexperts EduTech delivers instructor-led Microsoft Azure, AWS, Cybersecurity, AI, Data Engineering, Power BI and Cloud Computing certification training in the United States.",
 "knowsAbout": [
 "Microsoft Azure",
 "Azure Data Fundamentals",

@@ -1,5 +1,5 @@
 {
-  "name": "nexperts-website",
+  "name": "nexperts-edutech",
   "private": true,
   "scripts": {
     "dev": "netlify dev",

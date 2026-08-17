@@ -38,28 +38,28 @@ def render_sidebar_enquiry_form(*, course_title: str, course_slug: str = "") -> 
       <div class="cef-row">
         <div class="cef-field">
           <label>First name <span class="cef-req">*</span></label>
-          <input type="text" name="first" placeholder="Ahmad" required autocomplete="given-name">
+          <input type="text" name="first" placeholder="Jordan" required autocomplete="given-name">
         </div>
         <div class="cef-field">
           <label>Last name <span class="cef-req">*</span></label>
-          <input type="text" name="last" placeholder="Raza" required autocomplete="family-name">
+          <input type="text" name="last" placeholder="Lee" required autocomplete="family-name">
         </div>
       </div>
       <div class="cef-field">
         <label>Email <span class="cef-req">*</span></label>
-        <input type="email" name="email" placeholder="ahmad@company.com.my" required autocomplete="email">
+        <input type="email" name="email" placeholder="jordan@company.com" required autocomplete="email">
       </div>
       <div class="cef-field">
         <label>Phone / WhatsApp</label>
         <div class="enquiry-phone-row">
           <select name="phoneCountry" class="enquiry-phone-cc enquiry-phone-cc--dial-only" aria-label="Country calling code"></select>
-          <input type="tel" name="phone" class="enquiry-phone-num" placeholder="12-345 6789" autocomplete="tel-national" inputmode="tel">
+          <input type="tel" name="phone" class="enquiry-phone-num" placeholder="732-555-0123" autocomplete="tel-national" inputmode="tel">
         </div>
       </div>
       <div class="cef-field">
         <label>Preferred office</label>
         <select name="office">
-          <option>Malaysia — Petaling Jaya (HQ)</option>
+          <option>Malaysia — Albany, NY</option>
           <option>United States — Albany, NY</option>
           <option>Online / Virtual</option>
         </select>
@@ -69,7 +69,7 @@ def render_sidebar_enquiry_form(*, course_title: str, course_slug: str = "") -> 
         <select name="type">
           <option>Individual enrolment</option>
           <option>Corporate / group training (5+ people)</option>
-          <option>HRD Corp claim assistance</option>
+          <option>Corporate / group training quote</option>
           <option>Schedule / intake dates</option>
           <option>Pricing &amp; payment options</option>
           <option>Course eligibility question</option>

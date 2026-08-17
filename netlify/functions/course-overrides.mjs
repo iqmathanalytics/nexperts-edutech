@@ -11,7 +11,7 @@ import { getStore } from "@netlify/blobs";
 const BLOB_KEY = "published";
 const STORE_NAME = "nexperts-course-overrides";
 const DEFAULT_PRICING = {
-  enabled: true,
+  enabled: false,
   base: "my",
   regions: {
     my: {
@@ -157,7 +157,7 @@ async function loadStaticFallback(event) {
     event.headers.origin ||
     event.headers.Origin ||
     process.env.URL ||
-    "https://www.nexpertsacademy.com";
+    "https://www.nexpertsedutech.com";
   const url = `${String(base).replace(/\/$/, "")}/data/course-overrides.json`;
   try {
     const res = await fetch(url, { cache: "no-store" });

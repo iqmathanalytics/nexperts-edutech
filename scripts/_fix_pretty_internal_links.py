@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""One-shot: root + courses hrefs → pretty paths (/ /about /contact-us /privacy-policy)."""
+"""One-shot: root + courses hrefs → pretty paths (/ /about /contact /privacy-policy)."""
 from __future__ import annotations
 
 import re
@@ -15,12 +15,12 @@ def fix_href_text(t: str, *, in_course_dir: bool) -> str:
             ("href='../index.html#", "href='/#"),
             ('href="../index.html"', 'href="/"'),
             ("href='../index.html'", "href='/'"),
-            ('href="../contact.html?', 'href="/contact-us?'),
-            ("href='../contact.html?", "href='/contact-us?"),
-            ('href="../contact.html#', 'href="/contact-us#'),
-            ("href='../contact.html#", "href='/contact-us#"),
-            ('href="../contact.html"', 'href="/contact-us"'),
-            ("href='../contact.html'", "href='/contact-us'"),
+            ('href="../contact.html?', 'href="/contact?'),
+            ("href='../contact.html?", "href='/contact?"),
+            ('href="../contact.html#', 'href="/contact#'),
+            ("href='../contact.html#", "href='/contact#"),
+            ('href="../contact.html"', 'href="/contact"'),
+            ("href='../contact.html'", "href='/contact'"),
             ('href="../about.html#', 'href="/about#'),
             ("href='../about.html#", "href='/about#"),
             ('href="../about.html"', 'href="/about"'),
@@ -34,12 +34,12 @@ def fix_href_text(t: str, *, in_course_dir: bool) -> str:
             ("href='index.html#", "href='/#"),
             ('href="index.html"', 'href="/"'),
             ("href='index.html'", "href='/'"),
-            ('href="contact.html?', 'href="/contact-us?'),
-            ("href='contact.html?", "href='/contact-us?"),
-            ('href="contact.html#', 'href="/contact-us#'),
-            ("href='contact.html#", "href='/contact-us#"),
-            ('href="contact.html"', 'href="/contact-us"'),
-            ("href='contact.html'", "href='/contact-us'"),
+            ('href="contact.html?', 'href="/contact?'),
+            ("href='contact.html?", "href='/contact?"),
+            ('href="contact.html#', 'href="/contact#'),
+            ("href='contact.html#", "href='/contact#"),
+            ('href="contact.html"', 'href="/contact"'),
+            ("href='contact.html'", "href='/contact'"),
             ('href="about.html#', 'href="/about#'),
             ("href='about.html#", "href='/about#"),
             ('href="about.html"', 'href="/about"'),
@@ -110,20 +110,20 @@ def main() -> None:
     if sm.exists():
         text = sm.read_text(encoding="utf-8")
         text2 = text.replace(
-            "https://www.nexpertsacademy.com/about.html",
-            "https://www.nexpertsacademy.com/about",
+            "https://www.nexpertsedutech.com/about.html",
+            "https://www.nexpertsedutech.com/about",
         )
         text2 = text2.replace(
-            "https://www.nexpertsacademy.com/contact.html",
-            "https://www.nexpertsacademy.com/contact-us",
+            "https://www.nexpertsedutech.com/contact.html",
+            "https://www.nexpertsedutech.com/contact",
         )
         text2 = text2.replace(
-            "https://www.nexpertsacademy.com/privacy-policy.html",
-            "https://www.nexpertsacademy.com/privacy-policy",
+            "https://www.nexpertsedutech.com/privacy-policy.html",
+            "https://www.nexpertsedutech.com/privacy-policy",
         )
         text2 = re.sub(
             r"https://www\.nexpertsacademy\.com/courses/([\w.-]+)\.html",
-            r"https://www.nexpertsacademy.com/courses/\1",
+            r"https://www.nexpertsedutech.com/courses/\1",
             text2,
         )
         if text2 != text:

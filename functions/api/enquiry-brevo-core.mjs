@@ -6,14 +6,12 @@
 const BREVO_URL = "https://api.brevo.com/v3/smtp/email";
 
 /** All public links inside Brevo HTML/text emails use this host (never preview / Netlify). */
-const PRODUCTION_PUBLIC_SITE = "https://www.nexpertsacademy.com";
+const PRODUCTION_PUBLIC_SITE = "https://www.nexpertsedutech.com";
 
-const DEFAULT_SHEET_URL =
-  "https://docs.google.com/spreadsheets/d/1vuZbvwAkuwIFU1F-CLjz8xMOKRXpJp0vqKCGbiZt0PE/edit?usp=sharing";
+const DEFAULT_SHEET_URL = "";
 
 /** Keep in sync with webAppUrl in js/enquiry-config.js — used when hosting env omits APPS_SCRIPT_ENQUIRY_URL. */
-const DEFAULT_APPS_SCRIPT_ENQUIRY_URL =
-  "https://script.google.com/macros/s/AKfycbyNSKTV_CkeClhp0_dNkDRmWZR67iAvzvZe4e_uSjNV1djhswzm1W6SE1_D1Ky2d47ULQ/exec";
+const DEFAULT_APPS_SCRIPT_ENQUIRY_URL = "";
 
 function corsHeaders() {
   const allow = String(process.env.BREVO_ALLOWED_ORIGINS || "*").trim() || "*";
@@ -187,12 +185,12 @@ function ctaButton(href, label, bg = "#1d4ed8") {
 
 function emailWrapper(inner, footerLines) {
   const foot = footerLines || [
-    "Nexperts Academy · IT certifications &amp; training Malaysia",
+    "Nexperts EduTech · IT certifications &amp; training Malaysia",
     "You received this because you submitted an enquiry on our website.",
   ];
   const footHtml = foot.map((l) => `${l}<br/>`).join("");
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="X-UA-Compatible" content="IE=edge"></head>
 <body style="margin:0;padding:0;background:#f1f5f9;-webkit-text-size-adjust:100%;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f1f5f9;padding:24px 12px;">
@@ -213,7 +211,7 @@ function buildStudentEmailHtml(data, ctx) {
   const inner = `
 <tr><td style="background:linear-gradient(135deg,#1e40af 0%,#2563eb 55%,#3b82f6 100%);padding:28px 28px 24px;">
   <p style="margin:0 0 6px;font-family:Georgia,'Times New Roman',serif;font-size:22px;font-weight:400;color:#ffffff;line-height:1.25;">Thank you, ${escapeHtml(fullName)}</p>
-  <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#dbeafe;line-height:1.55;opacity:.95;">Your enquiry is in good hands. A member of our team will respond within <strong style="color:#fff;">4 business hours</strong> (Kuala Lumpur time).</p>
+  <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#dbeafe;line-height:1.55;opacity:.95;">Your enquiry is in good hands. A member of our team will respond within <strong style="color:#fff;">4 business hours</strong> (Albany time).</p>
 </td></tr>
 <tr><td style="padding:26px 24px 8px;">
   <p style="margin:0 0 14px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1d4ed8;">What you sent us</p>
@@ -242,7 +240,7 @@ ${
     <tr><td style="padding:18px 20px;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#1e3a8a;line-height:1.6;">
       <strong style="display:block;margin-bottom:8px;color:#1d4ed8;">What happens next</strong>
       · We review your goals and match you to the right intake.<br/>
-      · If you asked about <strong>corporate training</strong> or <strong>HRD Corp</strong>, we may include a tailored outline.<br/>
+      · If you asked about <strong>corporate training</strong> or <strong>corporate training</strong>, we may include a tailored outline.<br/>
       · Need something sooner? Reply to this email or write to <a href="mailto:${escapeHtml(internal)}" style="color:#1d4ed8;font-weight:600;">${escapeHtml(internal)}</a>
     </td></tr>
   </table>
@@ -300,7 +298,7 @@ function buildInternalEmailHtml(data, ctx) {
   <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#94a3b8;">Quick links: <a href="${escapeHtml(emailSite)}/admin/" style="color:#64748b;">Admin</a> · <a href="${escapeHtml(emailSite)}/contact" style="color:#64748b;">Contact page</a></p>
 </td></tr>`;
   return emailWrapper(inner, [
-    "Internal lead notification · Nexperts Academy",
+    "Internal lead notification · Nexperts EduTech",
     "Do not forward this email to untrusted recipients (contains lead data).",
   ]);
 }
@@ -313,7 +311,7 @@ function buildStudentEmailText(data, ctx) {
     : "";
   return (
     `Hi ${fullName},\n\n` +
-    `Thank you for contacting Nexperts Academy. We will reply within 4 business hours (KL time).\n\n` +
+    `Thank you for contacting Nexperts EduTech. We will reply within 4 business hours (KL time).\n\n` +
     curriculumLine +
     `WHAT YOU SENT\n` +
     `-------------\n` +
@@ -329,7 +327,7 @@ function buildStudentEmailText(data, ctx) {
     `Explore: ${emailSite}/#courses\n` +
     `Contact: ${emailSite}/contact\n` +
     `Nexperts AI: https://nexpertsai.com\n\n` +
-    `— Nexperts Academy\n`
+    `— Nexperts EduTech\n`
   );
 }
 
@@ -513,7 +511,7 @@ export async function handler(event) {
 
   const apiKey = process.env.BREVO_API_KEY || "";
   const senderEmail = process.env.BREVO_SENDER_EMAIL || "";
-  const senderName = process.env.BREVO_SENDER_NAME || "Nexperts Academy";
+  const senderName = process.env.BREVO_SENDER_NAME || "Nexperts EduTech";
   const internalRecipients = internalRecipientsList(process.env);
   const internalTo = internalRecipients[0].email;
   const expectedSecret = String(process.env.BREVO_ENQUIRY_SECRET || "").trim();
@@ -591,7 +589,7 @@ export async function handler(event) {
       sender: { name: senderName, email: senderEmail },
       to: [{ email, name: studentName }],
       replyTo: { email: internalTo, name: senderName },
-      subject: "We received your enquiry — Nexperts Academy",
+      subject: "We received your enquiry — Nexperts EduTech",
       textContent: studentText,
       htmlContent: studentHtml,
     });

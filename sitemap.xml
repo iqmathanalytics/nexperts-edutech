@@ -3,597 +3,597 @@
 
   <!-- Main pages (files that exist in repo) -->
   <url>
-    <loc>https://www.nexpertsacademy.com/</loc>
+    <loc>https://www.nexpertsedutech.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/about</loc>
+    <loc>https://www.nexpertsedutech.com/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/contact-us</loc>
+    <loc>https://www.nexpertsedutech.com/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/privacy-policy</loc>
+    <loc>https://www.nexpertsedutech.com/privacy-policy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
 
   <!-- Legacy Wix SEO & community pages -->
-  <url><loc>https://www.nexpertsacademy.com/workshops</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/upcoming-events</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/past-events</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/blog</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/blog/unlocking-the-power-of-data-science-applications-and-challenges</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/blog/microsoft-azure-certification-guide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/blog/fortinet-certification-guide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/blog/cisco-certification-path</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/blog/aws-certification-roadmap</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/blog/top-data-science-training-institutes-malaysia</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/blog/comptia-network-plus-certification-guide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/blog/ccna-certification-guide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/catalyst-for-change</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/empowering-community-throught-technology</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/chinese-new-year</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/tan-boon-heong-event</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://www.nexpertsacademy.com/nexpert-x-universiti-teknologi-mara</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/workshops</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/upcoming-events</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/past-events</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/blog</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/blog/unlocking-the-power-of-data-science-applications-and-challenges</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/blog/microsoft-azure-certification-guide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/blog/fortinet-certification-guide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/blog/cisco-certification-path</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/blog/aws-certification-roadmap</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  
+  <url><loc>https://www.nexpertsedutech.com/blog/comptia-network-plus-certification-guide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/blog/ccna-certification-guide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/catalyst-for-change</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.nexpertsedutech.com/empowering-community-throught-technology</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  
+  
+  
   <!-- Course pages -->
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/agilepm-foundation-practitioner</loc>
+    <loc>https://www.nexpertsedutech.com/courses/agilepm-foundation-practitioner</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/android-development</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/artificial-intelligence</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/ai-ml-bootcamp</loc>
+    <loc>https://www.nexpertsedutech.com/courses/android-development</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/ai-900</loc>
+    <loc>https://www.nexpertsedutech.com/courses/artificial-intelligence</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/aws-cloud-practitioner</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/aws-data-engineer-associate</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/aws-developer-associate</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/aws-devops-engineer-professional</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/aws-machine-learning-specialty</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/aws-security-specialty</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/aws-solutions-architect-associate</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/aws-solutions-architect-professional</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/aws-sysops-administrator</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/az-104</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/az-140</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/az-204</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/az-305</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/az-400</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/az-500</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/az-700</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/az-900</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/capm</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/cc-certified-in-cybersecurity</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/cciso</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/ccna</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/ccnp-collaboration</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/ccnp-enterprise</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/ccnp-security</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/ccsp</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/cct-cybersecurity-technician</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/cdpse</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/ceh</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/certified-scrum-master-csm</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/certified-soc-analyst-csa</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/cgeit</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/chfi-v11</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/cicd-jenkins-gitlab</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/cisa</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.nexpertsacademy.com/courses/cyber-security-bootcamp</loc>
+    <loc>https://www.nexpertsedutech.com/courses/ai-ml-bootcamp</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/cisco-dccor</loc>
+    <loc>https://www.nexpertsedutech.com/courses/ai-900</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/cisco-spcor</loc>
+    <loc>https://www.nexpertsedutech.com/courses/aws-cloud-practitioner</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/cism</loc>
+    <loc>https://www.nexpertsedutech.com/courses/aws-data-engineer-associate</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/cissp</loc>
+    <loc>https://www.nexpertsedutech.com/courses/aws-developer-associate</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/cka</loc>
+    <loc>https://www.nexpertsedutech.com/courses/aws-devops-engineer-professional</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/ckad-kubernetes-app-developer</loc>
+    <loc>https://www.nexpertsedutech.com/courses/aws-machine-learning-specialty</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/cnd-v3</loc>
+    <loc>https://www.nexpertsedutech.com/courses/aws-security-specialty</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/fortinet-certified-professional-network-security-course-malaysia</loc>
+    <loc>https://www.nexpertsedutech.com/courses/aws-solutions-architect-associate</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/comptia-a-plus</loc>
+    <loc>https://www.nexpertsedutech.com/courses/aws-solutions-architect-professional</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/comptia-cloud-plus</loc>
+    <loc>https://www.nexpertsedutech.com/courses/aws-sysops-administrator</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/comptia-cysa-plus</loc>
+    <loc>https://www.nexpertsedutech.com/courses/az-104</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/comptia-linux-plus</loc>
+    <loc>https://www.nexpertsedutech.com/courses/az-140</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/comptia-network-plus</loc>
+    <loc>https://www.nexpertsedutech.com/courses/az-204</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/comptia-pentest-plus</loc>
+    <loc>https://www.nexpertsedutech.com/courses/az-305</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/comptia-secai-plus</loc>
+    <loc>https://www.nexpertsedutech.com/courses/az-400</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/comptia-security-plus</loc>
+    <loc>https://www.nexpertsedutech.com/courses/az-500</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/comptia-securityx</loc>
+    <loc>https://www.nexpertsedutech.com/courses/az-700</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/comptia-tech-plus</loc>
+    <loc>https://www.nexpertsedutech.com/courses/az-900</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/cpent-ai</loc>
+    <loc>https://www.nexpertsedutech.com/courses/capm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/crisc</loc>
+    <loc>https://www.nexpertsedutech.com/courses/cc-certified-in-cybersecurity</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/csslp</loc>
+    <loc>https://www.nexpertsedutech.com/courses/cciso</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/ctia</loc>
+    <loc>https://www.nexpertsedutech.com/ccna</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/devnet-associate</loc>
+    <loc>https://www.nexpertsedutech.com/courses/ccnp-collaboration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/digital-marketing</loc>
+    <loc>https://www.nexpertsedutech.com/courses/ccnp-enterprise</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/docker-containers</loc>
+    <loc>https://www.nexpertsedutech.com/courses/ccnp-security</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/django</loc>
+    <loc>https://www.nexpertsedutech.com/courses/ccsp</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/cct-cybersecurity-technician</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/cdpse</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/ceh</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/certified-scrum-master-csm</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/certified-soc-analyst-csa</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/cgeit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/chfi-v11</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/cicd-jenkins-gitlab</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/cisa</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/cyber-security-bootcamp</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/dp-100</loc>
+    <loc>https://www.nexpertsedutech.com/courses/cisco-dccor</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/dp-203</loc>
+    <loc>https://www.nexpertsedutech.com/courses/cisco-spcor</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/dp-300</loc>
+    <loc>https://www.nexpertsedutech.com/courses/cism</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/dp-900</loc>
+    <loc>https://www.nexpertsedutech.com/courses/cissp</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/ecih</loc>
+    <loc>https://www.nexpertsedutech.com/courses/cka</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/excel-advanced-analytics</loc>
+    <loc>https://www.nexpertsedutech.com/courses/ckad-kubernetes-app-developer</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/excel-basic</loc>
+    <loc>https://www.nexpertsedutech.com/courses/cnd-v3</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/full-stack-web-development</loc>
+    <loc>https://www.nexpertsedutech.com/courses/fortinet-certified-professional-network-security</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/gcp-associate-cloud-engineer</loc>
+    <loc>https://www.nexpertsedutech.com/courses/comptia-a-plus</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/gcp-cloud-digital-leader</loc>
+    <loc>https://www.nexpertsedutech.com/courses/comptia-cloud-plus</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/gcp-professional-cloud-architect</loc>
+    <loc>https://www.nexpertsedutech.com/courses/comptia-cysa-plus</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/hcispp</loc>
+    <loc>https://www.nexpertsedutech.com/courses/comptia-linux-plus</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/iso-27001-lead-implementer</loc>
+    <loc>https://www.nexpertsedutech.com/courses/comptia-network-plus</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/ios-development</loc>
+    <loc>https://www.nexpertsedutech.com/courses/comptia-pentest-plus</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/comptia-secai-plus</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/comptia-security-plus</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/comptia-securityx</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/comptia-tech-plus</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/cpent-ai</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/crisc</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/csslp</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/ctia</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/devnet-associate</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/digital-marketing</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/docker-containers</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/django</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/itil-4-foundation</loc>
+    <loc>https://www.nexpertsedutech.com/courses/dp-100</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/itil-4-specialist-cds</loc>
+    <loc>https://www.nexpertsedutech.com/courses/dp-203</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/itil-4-specialist-dsv</loc>
+    <loc>https://www.nexpertsedutech.com/courses/dp-300</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/itil-4-strategist-dpi</loc>
+    <loc>https://www.nexpertsedutech.com/courses/dp-900</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/java-programming</loc>
+    <loc>https://www.nexpertsedutech.com/courses/ecih</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/linux-administration</loc>
+    <loc>https://www.nexpertsedutech.com/courses/excel-advanced-analytics</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/md-102</loc>
+    <loc>https://www.nexpertsedutech.com/courses/excel-basic</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/netflix-data-analysis</loc>
+    <loc>https://www.nexpertsedutech.com/courses/full-stack-web-development</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/gcp-associate-cloud-engineer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/gcp-cloud-digital-leader</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/gcp-professional-cloud-architect</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/hcispp</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/iso-27001-lead-implementer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/ios-development</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/itil-4-foundation</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/itil-4-specialist-cds</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/itil-4-specialist-dsv</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/itil-4-strategist-dpi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/java-programming</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/linux-administration</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/md-102</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.nexpertsedutech.com/courses/netflix-data-analysis</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/ms-102</loc>
+    <loc>https://www.nexpertsedutech.com/courses/ms-102</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/ms-700</loc>
+    <loc>https://www.nexpertsedutech.com/courses/ms-700</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/oscp</loc>
+    <loc>https://www.nexpertsedutech.com/courses/oscp</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/oswe</loc>
+    <loc>https://www.nexpertsedutech.com/courses/oswe</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/pl-100</loc>
+    <loc>https://www.nexpertsedutech.com/courses/pl-100</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/pl-200</loc>
+    <loc>https://www.nexpertsedutech.com/courses/pl-200</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/pl-300</loc>
+    <loc>https://www.nexpertsedutech.com/courses/pl-300</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/pl-400</loc>
+    <loc>https://www.nexpertsedutech.com/courses/pl-400</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/pl-600</loc>
+    <loc>https://www.nexpertsedutech.com/courses/pl-600</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/pmp</loc>
+    <loc>https://www.nexpertsedutech.com/courses/pmp</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/prince2-foundation-practitioner</loc>
+    <loc>https://www.nexpertsedutech.com/courses/prince2-foundation-practitioner</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/python-for-it-automation</loc>
+    <loc>https://www.nexpertsedutech.com/courses/python-for-it-automation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/salesforce-admin</loc>
+    <loc>https://www.nexpertsedutech.com/courses/salesforce-admin</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/sc-200</loc>
+    <loc>https://www.nexpertsedutech.com/courses/sc-200</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/sc-300</loc>
+    <loc>https://www.nexpertsedutech.com/courses/sc-300</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/sc-900</loc>
+    <loc>https://www.nexpertsedutech.com/courses/sc-900</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/sdwan</loc>
+    <loc>https://www.nexpertsedutech.com/courses/sdwan</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/servicenow-admin</loc>
+    <loc>https://www.nexpertsedutech.com/courses/servicenow-admin</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/servicenow-platform</loc>
+    <loc>https://www.nexpertsedutech.com/courses/servicenow-platform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/sql-for-data-professionals</loc>
+    <loc>https://www.nexpertsedutech.com/courses/sql-for-data-professionals</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/sscp</loc>
+    <loc>https://www.nexpertsedutech.com/courses/sscp</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/tableau-desktop-specialist</loc>
+    <loc>https://www.nexpertsedutech.com/courses/tableau-desktop-specialist</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.nexpertsacademy.com/courses/terraform-associate</loc>
+    <loc>https://www.nexpertsedutech.com/courses/terraform-associate</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
