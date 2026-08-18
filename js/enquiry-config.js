@@ -5,8 +5,8 @@ window.NEXPERTS_ENQUIRY_CONFIG = {
   /** US EduTech Apps Script — set after creating a dedicated sheet. Do not use Academy. */
   webAppUrl: "",
 
-  /** Same value as BREVO_ENQUIRY_SECRET on the EduTech host. Leave empty until configured. */
-  secret: "",
+  /** Same value as BREVO_ENQUIRY_SECRET on the EduTech host. */
+  secret: "JsdQGNFXr0iEiVr1HfKo8fQ-Wi3Plcn8oN8gOgeA_EM",
 
   /** General enquiries — must match BREVO_INTERNAL_TO on the EduTech host. */
   teamInbox: "info@nexpertsedutech.com",

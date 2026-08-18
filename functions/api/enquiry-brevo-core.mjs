@@ -43,7 +43,7 @@ const INTERNAL_INBOX_ENV_KEYS = [
   "ENQUIRY_EMAIL",
 ];
 
-const FALLBACK_INTERNAL_INBOX = "vaheed.2000@gmail.com";
+const FALLBACK_INTERNAL_INBOX = "info@nexpertsedutech.com";
 
 /** First non-empty env among common names (avoids typos / wrong var on Netlify). */
 function resolveInternalInboxRaw(env) {
@@ -240,7 +240,7 @@ ${
     <tr><td style="padding:18px 20px;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#1e3a8a;line-height:1.6;">
       <strong style="display:block;margin-bottom:8px;color:#1d4ed8;">What happens next</strong>
       · We review your goals and match you to the right intake.<br/>
-      · If you asked about <strong>corporate training</strong> or <strong>corporate training</strong>, we may include a tailored outline.<br/>
+      · If you asked about <strong>corporate training</strong>, we may include a tailored outline.<br/>
       · Need something sooner? Reply to this email or write to <a href="mailto:${escapeHtml(internal)}" style="color:#1d4ed8;font-weight:600;">${escapeHtml(internal)}</a>
     </td></tr>
   </table>
@@ -250,8 +250,6 @@ ${
   ${ctaButton(`${emailSite}/#courses`, "Browse certification courses")}
   ${ctaButton(`${emailSite}/contact`, "Contact & offices", "#0f172a")}
   <p style="margin:16px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#475569;">
-    <a href="https://nexpertsai.com" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:700;text-decoration:none;">Nexperts AI →</a>
-    <span style="color:#94a3b8;"> &nbsp;·&nbsp; </span>
     <a href="${escapeHtml(emailSite)}/#roadmap" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:600;text-decoration:none;">Career roadmaps</a>
   </p>
 </td></tr>`;
@@ -311,7 +309,7 @@ function buildStudentEmailText(data, ctx) {
     : "";
   return (
     `Hi ${fullName},\n\n` +
-    `Thank you for contacting Nexperts EduTech. We will reply within 4 business hours (KL time).\n\n` +
+    `Thank you for contacting Nexperts EduTech. We will reply within 4 business hours (ET).\n\n` +
     curriculumLine +
     `WHAT YOU SENT\n` +
     `-------------\n` +
@@ -325,8 +323,7 @@ function buildStudentEmailText(data, ctx) {
     `Submitted: ${dash(data.submittedAt)}\n\n` +
     `Urgent? Email us: ${internal}\n\n` +
     `Explore: ${emailSite}/#courses\n` +
-    `Contact: ${emailSite}/contact\n` +
-    `Nexperts AI: https://nexpertsai.com\n\n` +
+    `Contact: ${emailSite}/contact\n\n` +
     `— Nexperts EduTech\n`
   );
 }

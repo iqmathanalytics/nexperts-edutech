@@ -60,7 +60,7 @@ This repo’s **`wrangler.toml`** includes `pages_build_output_dir`, so Cloudfla
 ```toml
 [[kv_namespaces]]
 binding = "COURSE_OVERRIDES"
-id = "paste-your-namespace-id-here"
+id = "7fc12889e78d4f8ab8e376210ab64347"
 ```
 
 4. Commit, push, and wait for the Pages deploy to finish.

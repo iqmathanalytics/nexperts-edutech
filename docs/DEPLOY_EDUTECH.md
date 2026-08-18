@@ -59,16 +59,17 @@ id = "YOUR_NEW_NAMESPACE_ID"
 
 | Variable | Notes |
 |----------|--------|
-| `BREVO_API_KEY` | EduTech Brevo |
-| `BREVO_SENDER_EMAIL` | Verified sender |
-| `BREVO_INTERNAL_TO` | `info@nexpertsedutech.com` |
-| `BREVO_ENQUIRY_SECRET` | Must match `js/enquiry-config.js` |
+| `BREVO_API_KEY` | Same Brevo account as Academy is OK for sending |
+| `BREVO_SENDER_EMAIL` | `info@nexpertsedutech.com` — must be **verified in Brevo** (not `info@nexpertsai.com`) |
+| `BREVO_SENDER_NAME` | `Nexperts EduTech` |
+| `BREVO_INTERNAL_TO` | `info@nexpertsedutech.com` (not `enquiry@nexpertsacademy.com`) |
+| `BREVO_ENQUIRY_SECRET` | Must match `secret` in `js/enquiry-config.js` |
 | `ADMIN_USER` / `ADMIN_PASS` | `/admin/` login |
-| `APPS_SCRIPT_ENQUIRY_URL` | Optional; EduTech sheet only |
+| `APPS_SCRIPT_ENQUIRY_URL` | Leave unset until EduTech has its own sheet — **never** the Academy script URL |
 | `NEXPERTS_GA4_ID` | Optional until GA4 property exists |
 | `NEXPERTS_GSC_VERIFICATION` | Optional; or fill `config/site_verification.json` |
 
-Do **not** paste Academy Brevo secrets, Apps Script URLs, or GA4 `G-V7NE6K78L4`.
+Do **not** copy Academy sender, Academy inbox, Academy Apps Script URL, or GA4 `G-V7NE6K78L4`. If Cloudflare Pages already has Academy values, **edit Production env and redeploy**.
 
 ## 7. Smoke tests (after HTTPS)
 
