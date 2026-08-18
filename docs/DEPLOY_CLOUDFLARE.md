@@ -32,10 +32,10 @@ This site is static HTML at the repository root, with a **Pages Function** at `/
 | `BREVO_API_KEY` | Brevo API key |
 | `BREVO_SENDER_EMAIL` | Verified sender address |
 | `BREVO_SENDER_NAME` | Display name (optional) |
-| `BREVO_INTERNAL_TO` or `BREVO_ENQUIRY_TO` | Internal enquiry inbox (use `info@nexpertsedutech.com`) |
+| `BREVO_INTERNAL_TO` or `BREVO_ENQUIRY_TO` | Shared inbox `enquiry@nexpertsacademy.com` |
 | `BREVO_ENQUIRY_SECRET` | Must match `secret` in `js/enquiry-config.js` if you use server-side verification |
 | `BREVO_ALLOWED_ORIGINS` | CORS origin(s); use `*` or your site origin |
-| `APPS_SCRIPT_ENQUIRY_URL` | Optional; EduTech Google Apps Script only |
+| `APPS_SCRIPT_ENQUIRY_URL` | Same Academy web app URL (shared sheet; EduTech leads are tagged) |
 | `APPS_SCRIPT_ENQUIRY_SECRET` | Optional; aligns with Apps Script if used |
 | `NEXPERTS_PUBLIC_SITE_URL` | Optional; reserved for other server logic (enquiry **email buttons** always use `https://www.nexpertsedutech.com` unless overridden below) |
 | `NEXPERTS_EMAIL_SITE_URL` | Optional; override base URL for **all public links inside Brevo emails** (defaults to `https://www.nexpertsedutech.com`) |

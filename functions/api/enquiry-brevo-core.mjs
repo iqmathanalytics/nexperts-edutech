@@ -11,7 +11,7 @@ const PRODUCTION_PUBLIC_SITE = "https://www.nexpertsedutech.com";
 const DEFAULT_SHEET_URL = "";
 
 /** Keep in sync with webAppUrl in js/enquiry-config.js — used when hosting env omits APPS_SCRIPT_ENQUIRY_URL. */
-const DEFAULT_APPS_SCRIPT_ENQUIRY_URL = "";
+const DEFAULT_APPS_SCRIPT_ENQUIRY_URL = "https://script.google.com/macros/s/AKfycbyNSKTV_CkeClhp0_dNkDRmWZR67iAvzvZe4e_uSjNV1djhswzm1W6SE1_D1Ky2d47ULQ/exec";
 
 function corsHeaders() {
   const allow = String(process.env.BREVO_ALLOWED_ORIGINS || "*").trim() || "*";
@@ -43,7 +43,7 @@ const INTERNAL_INBOX_ENV_KEYS = [
   "ENQUIRY_EMAIL",
 ];
 
-const FALLBACK_INTERNAL_INBOX = "info@nexpertsedutech.com";
+const FALLBACK_INTERNAL_INBOX = "enquiry@nexpertsacademy.com";
 
 /** First non-empty env among common names (avoids typos / wrong var on Netlify). */
 function resolveInternalInboxRaw(env) {
@@ -185,7 +185,7 @@ function ctaButton(href, label, bg = "#1d4ed8") {
 
 function emailWrapper(inner, footerLines) {
   const foot = footerLines || [
-    "Nexperts EduTech · IT certifications &amp; training Malaysia",
+    "Nexperts EduTech · IT certification training in the United States",
     "You received this because you submitted an enquiry on our website.",
   ];
   const footHtml = foot.map((l) => `${l}<br/>`).join("");
@@ -260,13 +260,14 @@ function buildInternalEmailHtml(data, ctx) {
   const { emailSite, sheet, fullName } = ctx;
   const inner = `
 <tr><td style="background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%);padding:24px 26px;">
-  <p style="margin:0 0 4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fbbf24;">New website lead</p>
+  <p style="margin:0 0 4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fbbf24;">New EduTech US lead</p>
   <p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:21px;color:#ffffff;line-height:1.3;">${escapeHtml(fullName)}</p>
   <p style="margin:8px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#94a3b8;">${escapeHtml(dash(data.course))}</p>
 </td></tr>
 <tr><td style="padding:24px;">
   <p style="margin:0 0 14px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#1d4ed8;">Submission details</p>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;">
+    ${trRow("Property", "Nexperts EduTech (US) — www.nexpertsedutech.com")}
     ${trRow("First name", data.first)}
     ${trRow("Last name", data.last)}
     ${trRow("Email", data.email)}
@@ -331,8 +332,9 @@ function buildStudentEmailText(data, ctx) {
 function buildInternalEmailText(data, ctx) {
   const { sheet } = ctx;
   return (
-    `NEW WEBSITE LEAD\n` +
-    `================\n\n` +
+    `NEW EDUTECH US WEBSITE LEAD\n` +
+    `===========================\n\n` +
+    `Property: Nexperts EduTech (US) — https://www.nexpertsedutech.com\n` +
     `Name: ${data.first || ""} ${data.last || ""}\n` +
     `Email: ${data.email || ""}\n` +
     `Phone: ${data.phone || ""}\n` +
@@ -418,6 +420,13 @@ function buildPayloadForSheet(data, env) {
   const out = { ...data };
   const s = String(e.APPS_SCRIPT_ENQUIRY_SECRET || e.BREVO_ENQUIRY_SECRET || "").trim();
   if (s) out.secret = s;
+  out.property = "Nexperts EduTech (US)";
+  out.site = PRODUCTION_PUBLIC_SITE;
+  if (out.source && !String(out.source).includes("edutech")) {
+    out.source = `${out.source} | edutech-us`;
+  } else if (!out.source) {
+    out.source = "edutech-us";
+  }
   return out;
 }
 
@@ -573,7 +582,7 @@ export async function handler(event) {
   }
 
   const studentName = `${first} ${last}`.trim();
-  const internalSubject = `[Website enquiry] ${studentName} — ${String(data.course || "Course not selected").slice(0, 80)}`;
+  const internalSubject = `[EduTech US] ${studentName} — ${String(data.course || "Course not selected").slice(0, 80)}`;
   const ctx = getCtx(data, process.env);
 
   const studentHtml = buildStudentEmailHtml(data, ctx);
