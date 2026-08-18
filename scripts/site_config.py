@@ -25,7 +25,18 @@ ADDRESS_COUNTRY = "US"
 ADDRESS_COUNTRY_NAME = "United States"
 ADDRESS_FULL = "54 State Street, Ste 804 #13408, Albany, New York 12207"
 OFFICE_LABEL = "United States — Albany, NY"
+OFFICE_LABEL_MY = "Malaysia — Petaling Jaya"
 HOURS = "Monday–Friday, 9:00 AM – 5:00 PM ET"
+
+SOCIAL_LINKS = {
+    "linkedin": "https://www.linkedin.com/company/nexperts-academy-sdn-bhd/",
+    "facebook": "https://www.facebook.com/Nexpertsacademy",
+    "instagram": "https://www.instagram.com/nexperts?igshid=YmMyMTA2M2Y%3D",
+    "youtube": "https://www.youtube.com/channel/UC9yAHm3DmVqrVf4fJFKWEQA",
+    "tiktok": "https://www.tiktok.com/@nexperts_academy",
+}
+
+ACADEMY_SITE = "https://www.nexpertsacademy.com"
 
 LOGO_PATH = "/image/nexperts-logo.png"
 FAVICON_PATH = "/favicon.png"
@@ -58,6 +69,10 @@ def us_localize_text(s: str) -> str:
     if not s:
         return s
     out = s
+    # Keep real office labels (otherwise "Malaysia"/"Petaling Jaya" become a second Albany option).
+    out = out.replace("Malaysia — Petaling Jaya (HQ)", "\0MY_OFFICE\0")
+    out = out.replace("Malaysia — Petaling Jaya", "\0MY_OFFICE\0")
+    out = out.replace("Malaysia — Albany, NY", "\0MY_OFFICE\0")
     pairs = (
         ("https://www.nexpertsacademy.com", SITE),
         ("nexpertsacademy.com", "nexpertsedutech.com"),
@@ -97,7 +112,6 @@ def us_localize_text(s: str) -> str:
         (", TM,", ", telecom,"),
         ("Klang Valley", "US metro markets"),
         ("Kuala Lumpur", "Albany"),
-        ("Petaling Jaya", "Albany"),
         ("Malaysian", "US"),
         ("in Malaysia", "in the United States"),
         ("IT Training in Malaysia", "IT Training in the USA"),
@@ -122,6 +136,7 @@ def us_localize_text(s: str) -> str:
     )
     for a, b in pairs:
         out = out.replace(a, b)
+    out = out.replace("\0MY_OFFICE\0", "Malaysia — Petaling Jaya")
     return out
 
 

@@ -59,8 +59,8 @@ def render_sidebar_enquiry_form(*, course_title: str, course_slug: str = "") -> 
       <div class="cef-field">
         <label>Preferred office</label>
         <select name="office">
-          <option>Malaysia — Albany, NY</option>
-          <option>United States — Albany, NY</option>
+          <option selected>United States — Albany, NY</option>
+          <option>Malaysia — Petaling Jaya</option>
           <option>Online / Virtual</option>
         </select>
       </div>

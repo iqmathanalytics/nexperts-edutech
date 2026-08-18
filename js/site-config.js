@@ -14,4 +14,11 @@ window.NEXPERTS_SITE = {
   officeLabel: "United States — Albany, NY",
   hours: "Monday–Friday, 9:00 AM – 5:00 PM ET",
   htmlLang: "en-US",
+  social: {
+    linkedin: "https://www.linkedin.com/company/nexperts-academy-sdn-bhd/",
+    facebook: "https://www.facebook.com/Nexpertsacademy",
+    instagram: "https://www.instagram.com/nexperts?igshid=YmMyMTA2M2Y%3D",
+    youtube: "https://www.youtube.com/channel/UC9yAHm3DmVqrVf4fJFKWEQA",
+    tiktok: "https://www.tiktok.com/@nexperts_academy",
+  },
 };
