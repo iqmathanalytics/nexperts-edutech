@@ -93,7 +93,7 @@ For local testing with `netlify dev`, the function URL is the same path on `http
 
 ### Local machine (`netlify dev`)
 
-1. Copy `.env.example` → `.env` and fill `BREVO_API_KEY`, `BREVO_SENDER_EMAIL` (must be **verified** in Brevo for your domain, e.g. `noreply@nexpertsai.com`), optionally `BREVO_INTERNAL_TO`, and optionally **`APPS_SCRIPT_ENQUIRY_URL`** (same as `webAppUrl` in `enquiry-config.js`) to test sheet logging locally. The file `.env` is **gitignored** — do not commit it.
+1. Copy `.env.example` → `.env` and fill `BREVO_API_KEY`, `BREVO_SENDER_EMAIL` (must be **verified** in Brevo for your domain, e.g. `noreply@nexpertsedutech.com`), optionally `BREVO_INTERNAL_TO`, and optionally **`APPS_SCRIPT_ENQUIRY_URL`** (same as `webAppUrl` in `enquiry-config.js`) to test sheet logging locally. The file `.env` is **gitignored** — do not commit it.
 2. In `js/enquiry-config.js` set `provider: "brevo"`.
 3. From the repo root: `npm install` then `npm run dev` (or `npx netlify dev` if you prefer not to install deps).
 4. Open the URL Netlify prints (often `http://localhost:8888`) and submit **contact.html** or the home “Enquire” modal. Watch the terminal for function logs if something fails.

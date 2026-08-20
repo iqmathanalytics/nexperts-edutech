@@ -95,7 +95,7 @@ BATCH.append(dict(
             "Lab: Run a SecAI risk assessment on a real internal AI use-case"])],
     labs_eyebrow="Hands-On AI Lab Range",
     labs_head=("9 builds.","Real attack and defence."),
-    labs_intro="Every learner gets access to the Nexperts AI lab range \u2014 a curated stack of intentionally vulnerable LLM apps, RAG pipelines and agent systems for safe attack-and-defend exercises.",
+    labs_intro="Every learner gets access to the Nexperts EduTech lab range \u2014 a curated stack of intentionally vulnerable LLM apps, RAG pipelines and agent systems for safe attack-and-defend exercises.",
     labs=[
         ("01","Threat-Modelling Workshop","Take a real RAG chatbot architecture. Threat-model it under MITRE ATLAS in 90 minutes.","lt-recon","Threat Model"),
         ("02","Prompt Injection Sprint","Jailbreak 5 progressively hardened LLM apps. Document every successful injection.","lt-attack","Offence"),
@@ -169,7 +169,7 @@ BATCH.append(dict(
     whats_included=[
         "CompTIA SecAI+ official courseware",
         "Pearson VUE exam voucher",
-        "Nexperts AI lab range access (90 days)",
+        "Nexperts EduTech lab range access (90 days)",
         "3 timed mock exams + adversarial workshop",
         "Threat-modelling templates (MITRE ATLAS)",
         "NIST AI RMF audit pack",

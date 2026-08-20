@@ -60,7 +60,7 @@ id = "YOUR_NEW_NAMESPACE_ID"
 | Variable | Notes |
 |----------|--------|
 | `BREVO_API_KEY` | Same Brevo account as Academy |
-| `BREVO_SENDER_EMAIL` | `info@nexpertsai.com` (verified Academy sender) |
+| `BREVO_SENDER_EMAIL` | `info@nexpertsedutech.com` (verified Academy sender) |
 | `BREVO_SENDER_NAME` | `Nexperts EduTech` (student From display name) |
 | `BREVO_INTERNAL_TO` | `enquiry@nexpertsacademy.com` (shared team inbox) |
 | `BREVO_ENQUIRY_SECRET` | Must match `secret` in `js/enquiry-config.js` |

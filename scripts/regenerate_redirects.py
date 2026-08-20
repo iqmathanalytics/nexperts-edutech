@@ -135,6 +135,8 @@ WIX_301_MAP: dict[str, str] = {
     "/comptia-security": "/courses/comptia-security-plus",
     "/powerbi": "/courses/pl-300",
     "/ai-ml": "/courses/ai-ml-bootcamp",
+    "/gen-ai": "/courses/gen-ai",
+    "/agentic-ai": "/courses/agentic-ai",
     "/data-analytics-with-python": "/courses/sql-for-data-professionals",
     "/digital-marketing": "/courses/digital-marketing",
     "/ccnp": "/courses/ccnp-enterprise",

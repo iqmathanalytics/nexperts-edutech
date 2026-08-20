@@ -139,6 +139,8 @@ P1 = {
     "ServiceNow Platform Implementation": "servicenow-platform",
     # Legacy Wix bootcamps & skills (detail under /courses/{slug})
     "AI & Machine Learning Bootcamp": "ai-ml-bootcamp",
+    "Gen AI": "gen-ai",
+    "Agentic AI": "agentic-ai",
     "Cyber Security Bootcamp": "cyber-security-bootcamp",
     "Android Development": "android-development",
     "Django Web Development": "django",
@@ -317,6 +319,8 @@ CARDS = [
     ("skill","skill","Skill-Based","Skills","ServiceNow Administration Fundamentals","Core Now Platform admin \u2014 users, ACLs, workflows and safe instance operations.","Fundamentals",4.8,84, 4360),
     ("skill","skill","Skill-Based","Skills","ServiceNow Platform Implementation","Lead greenfield programmes \u2014 CMDB, integrations and steering-ready artefacts.","Professional",4.7,58, 2140),
     ("skill","skill","Skill-Based","Skills","AI & Machine Learning Bootcamp","Python, scikit-learn, model evaluation and capstone \u2014 US-context ML literacy in five days.","Intermediate",4.8,118,6420),
+    ("skill","skill","Skill-Based","AI 2026","Gen AI","Prompt engineering, RAG, evaluation and safe deployment \u2014 production-minded Gen AI literacy in five days.","Intermediate",4.9,94,5280),
+    ("skill","skill","Skill-Based","AI 2026","Agentic AI","Multi-step agents, tool orchestration, memory and human-in-the-loop \u2014 agentic systems you can audit and scale.","Advanced",4.8,78,4620),
     ("skill","skill","Skill-Based","Skills","Cyber Security Bootcamp","Blue-team, ethical hacking labs and IR tabletop \u2014 security champions for US enterprises.","Foundation\u2192Intermediate",4.9,132,7180),
     ("skill","skill","Skill-Based","Skills","Android Development","Kotlin, Jetpack Compose, MVVM and Play Store readiness with portfolio coaching.","Beginner\u2192Intermediate",4.7,86, 4280),
     ("skill","skill","Skill-Based","Skills","Django Web Development","Models, DRF APIs, auth and deploy \u2014 production-shaped Python web apps.","Intermediate",4.8,82, 3840),
@@ -394,9 +398,12 @@ def brand_block(brand_meta, cards):
     count = len(cards)
     cards_html = "\n".join(card_html(c) for c in cards)
     initials = "".join(part[0] for part in label.split()[:2]).upper()
+    # Use data-course-count (NOT data-count) — data-count is reserved for the
+    # hero animated counter which replaces element textContent.
+    size_cls = f" brand-block--n{count}" if count <= 2 else ""
     return (
-        f'    <div class="brand-block" data-brand="{key}" '
-        f'style="--bk:{color};--bk-tint:{tint}">\n'
+        f'    <div class="brand-block{size_cls}" data-brand="{key}" '
+        f'data-course-count="{count}" style="--bk:{color};--bk-tint:{tint}">\n'
         f'      <div class="brand-head">\n'
         f'        <div class="bh-mark" aria-hidden="true">{initials}</div>\n'
         f'        <div class="bh-text">\n'

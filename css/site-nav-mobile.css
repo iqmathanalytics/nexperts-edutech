@@ -71,7 +71,7 @@ body {
     object-fit: contain;
   }
 
-  /* Always show Nexperts AI + Enquire in the header */
+  /* Always show Nexperts EduTech + Enquire in the header */
   nav.site-nav .nav-right {
     display: flex !important;
     flex-shrink: 0;

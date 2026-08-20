@@ -141,15 +141,17 @@ def _catalog_menu_data() -> tuple[dict[str, dict[str, int]], dict[str, str]]:
 
 def courses_dropdown_li(*, variant: str, current_path: str = "") -> str:
     counts, brand_labels = _catalog_menu_data()
-    courses_href = "#courses" if variant == "home" else "/#courses"
-    cols: list[str] = []
     import sys
     from pathlib import Path
 
     root = Path(__file__).resolve().parents[1]
     if str(root) not in sys.path:
         sys.path.insert(0, str(root))
-    from _build_catalog import BRANDS  # noqa: WPS433
+    from _build_catalog import BRANDS, CARDS  # noqa: WPS433
+
+    catalog_total = len(CARDS)
+    courses_href = "#courses" if variant == "home" else "/#courses"
+    cols: list[str] = []
 
     sections: list[str] = []
     for cat_key, title in COURSE_CATALOG_SECTIONS:
@@ -188,7 +190,7 @@ def courses_dropdown_li(*, variant: str, current_path: str = "") -> str:
       <div class="nav-addons-panel nav-courses-panel nav-panel--courses" id="navCoursesPanel" role="menu" hidden>
         <div class="nav-panel-head nav-panel-head--courses">
           <p class="nav-panel-eyebrow">Certification catalog</p>
-          <p class="nav-panel-title">Browse 110+ courses</p>
+          <p class="nav-panel-title">Browse {catalog_total}+ courses</p>
         </div>
         <div class="nav-courses-stack">
 {stack}
@@ -264,17 +266,9 @@ def _nav_links(variant: str, current_path: str) -> str:
 
 
 def _nav_ai_block(*, show_mobile_hint: bool) -> str:
-    hint = ""
-    if show_mobile_hint:
-        hint = (
-            '<span class="nav-ai-mobile-hint"><span class="nav-ai-mobile-up">&uarr;</span>'
-            '<span class="nav-ai-mobile-text">Click here</span></span>'
-        )
-    return (
-        f'<div class="nav-ai-wrap">{hint}'
-        '<a href="https://nexpertsai.com" class="nav-ai">'
-        '<span class="ldot"></span><span class="nav-ai-label">Nexperts AI</span></a></div>'
-    )
+    # External AI-platform CTA removed — keep empty for layout compatibility.
+    return ""
+
 
 
 def render_site_nav(

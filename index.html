@@ -546,6 +546,10 @@ h2.head em.m{color:var(--marM)}
 .brand-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line)}
 .brand-grid > .cc{background:#fff;border:none;margin:0}
 
+/* Sparse vendors: size the grid to the course count (no empty 3rd column) */
+.brand-block--n1 .brand-grid{grid-template-columns:1fr}
+.brand-block--n2 .brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+
 .cc{display:none;flex-direction:column;background:#fff;padding:24px 22px 20px;transition:transform .3s cubic-bezier(.22,.61,.36,1),background .25s ease,box-shadow .3s ease;cursor:pointer;position:relative}
 .cc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--bk,var(--blue));transform:scaleY(0);transform-origin:top;transition:transform .35s cubic-bezier(.22,.61,.36,1);z-index:2}
 .cc::after{content:'';position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at 50% 0%,color-mix(in srgb,var(--bk,var(--blue)) 12%,transparent),transparent 65%);opacity:0;transition:opacity .3s ease;pointer-events:none;z-index:0}
@@ -581,8 +585,11 @@ h2.head em.m{color:var(--marM)}
 .cc:hover .c-cta{background:linear-gradient(135deg,var(--bk,var(--blue)),color-mix(in srgb,var(--bk,var(--blue)) 70%,#000));color:#fff;border-color:transparent;box-shadow:0 8px 18px -8px color-mix(in srgb,var(--bk,var(--blue)) 60%,transparent)}
 .cc:hover .cta-arr{transform:translateX(3px)}
 
-@media(max-width:1024px){.brand-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:680px){.brand-grid{grid-template-columns:1fr}.bh-tag{display:none}.brand-head{padding:18px 20px 14px;gap:14px}.bh-mark{width:42px;height:42px;font-size:.85rem;border-radius:12px}.bh-name{font-size:1rem}.cc{padding:20px 18px 16px}.c-stats{font-size:.66rem}}
+@media(max-width:1024px){
+  .brand-grid{grid-template-columns:repeat(2,1fr)}
+  .brand-block--n1 .brand-grid{grid-template-columns:1fr}
+}
+@media(max-width:680px){.brand-grid{grid-template-columns:1fr}.brand-block--n1 .brand-grid,.brand-block--n2 .brand-grid{grid-template-columns:1fr}.bh-tag{display:none}.brand-head{padding:18px 20px 14px;gap:14px}.bh-mark{width:42px;height:42px;font-size:.85rem;border-radius:12px}.bh-name{font-size:1rem}.cc{padding:20px 18px 16px}.c-stats{font-size:.66rem}}
 
 /* ── ROADMAP ── */
 .roadmap-section{background:var(--bg2);border-top:1px solid var(--line)}
@@ -927,7 +934,7 @@ body.em-open{overflow:hidden}
       <div class="nav-addons-panel nav-courses-panel nav-panel--courses" id="navCoursesPanel" role="menu" hidden>
         <div class="nav-panel-head nav-panel-head--courses">
           <p class="nav-panel-eyebrow">Certification catalog</p>
-          <p class="nav-panel-title">Browse 110+ courses</p>
+          <p class="nav-panel-title">Browse 114+ courses</p>
         </div>
         <div class="nav-courses-stack">
       <div class="nav-courses-section">
@@ -1024,8 +1031,7 @@ body.em-open{overflow:hidden}
   </ul>
   </div>
   <div class="nav-right nav-actions">
-    <div class="nav-ai-wrap"><span class="nav-ai-mobile-hint"><span class="nav-ai-mobile-up">&uarr;</span><span class="nav-ai-mobile-text">Click here</span></span><a href="https://nexpertsai.com" class="nav-ai"><span class="ldot"></span><span class="nav-ai-label">Nexperts AI</span></a></div>
-    <a href="#enquire-modal" class="nav-enroll" onclick="openEnquireModal(event)"><span class="nav-enroll-text">Enquire Now</span><span class="nav-enroll-arrow" aria-hidden="true">→</span></a>
+<a href="#enquire-modal" class="nav-enroll" onclick="openEnquireModal(event)"><span class="nav-enroll-text">Enquire Now</span><span class="nav-enroll-arrow" aria-hidden="true">→</span></a>
   </div>
   <button type="button" class="nav-menu-btn" id="siteNavMenuBtn" aria-controls="sitePrimaryNav" aria-expanded="false" aria-label="Open menu"><span class="nav-menu-bar" aria-hidden="true"></span><span class="nav-menu-bar" aria-hidden="true"></span><span class="nav-menu-bar" aria-hidden="true"></span></button>
 </nav>
@@ -1034,8 +1040,7 @@ body.em-open{overflow:hidden}
 <!-- HERO -->
 
 <section class="hero hero-split" id="heroSection">
-  <div class="hero-ai-overlay" aria-hidden="true"><span class="hero-ai-text">Click here →</span></div>
-  <div class="hero-spotlight" aria-hidden="true"></div>
+<div class="hero-spotlight" aria-hidden="true"></div>
   <div class="hero-streams" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   <div class="hero-motion" aria-hidden="true">
     <div class="hero-circuit"></div>
@@ -1338,7 +1343,7 @@ body.em-open{overflow:hidden}
       <p class="catalog-search-meta" id="catalogSearchMeta" aria-live="polite"></p>
     </div>
     <div class="cg">
-    <div class="brand-block" data-brand="comptia" style="--bk:#ef4444;--bk-tint:#fef2f2">
+    <div class="brand-block" data-brand="comptia" data-course-count="10" style="--bk:#ef4444;--bk-tint:#fef2f2">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">C</div>
         <div class="bh-text">
@@ -1360,7 +1365,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/comptia-secai-plus" class="cc show" data-cat="spec" data-brand="comptia" data-slug="comptia-secai-plus" data-vendor="CompTIA" data-level="Intermediate"><div class="cv2">CompTIA <span class="cbadge nw">New 2026</span></div><div class="cname2">CompTIA SecAI+</div><div class="cdesc2">Secure and govern AI in cybersecurity operations. First cert of its kind.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.9 <em>(46)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 1,840+ enrolled</span></div><div class="cmeta">  <span class="clevel">Intermediate</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="eccouncil" style="--bk:#7c3aed;--bk-tint:#f5f3ff">
+    <div class="brand-block" data-brand="eccouncil" data-course-count="9" style="--bk:#7c3aed;--bk-tint:#f5f3ff">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">E</div>
         <div class="bh-text">
@@ -1381,7 +1386,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/ecih" class="cc show" data-cat="cert" data-brand="eccouncil" data-slug="ecih" data-vendor="EC-Council" data-level="Intermediate"><div class="cv2">EC-Council <span class="cbadge">Cert</span></div><div class="cname2">E|CIH</div><div class="cdesc2">Certified Incident Handler — structured IR, playbooks and EC-Council exam readiness.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(156)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 6,820+ enrolled</span></div><div class="cmeta">  <span class="clevel">Intermediate</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="aws" style="--bk:#ff9900;--bk-tint:#fff7ed">
+    <div class="brand-block" data-brand="aws" data-course-count="9" style="--bk:#ff9900;--bk-tint:#fff7ed">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">A</div>
         <div class="bh-text">
@@ -1402,7 +1407,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/aws-machine-learning-specialty" class="cc show" data-cat="cert" data-brand="aws" data-slug="aws-machine-learning-specialty" data-vendor="AWS" data-level="Specialty"><div class="cv2">AWS <span class="cbadge">Cert</span></div><div class="cname2">AWS Machine Learning Specialty</div><div class="cdesc2">ML models, SageMaker, and AI services on AWS — for data scientists.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(82)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 2,680+ enrolled</span></div><div class="cmeta">  <span class="clevel">Specialty</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="microsoft" style="--bk:#0078d4;--bk-tint:#eff6ff">
+    <div class="brand-block" data-brand="microsoft" data-course-count="25" style="--bk:#0078d4;--bk-tint:#eff6ff">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">M</div>
         <div class="bh-text">
@@ -1439,7 +1444,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/pl-600" class="cc show" data-cat="cert" data-brand="microsoft" data-slug="pl-600" data-vendor="Microsoft" data-level="Expert"><div class="cv2">Microsoft <span class="cbadge">Cert</span></div><div class="cname2">PL-600: Power Platform Architect</div><div class="cdesc2">Design end-to-end Power Platform solutions across data, security, integrations and governance.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.9 <em>(52)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 1,820+ enrolled</span></div><div class="cmeta">  <span class="clevel">Expert</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="cisco" style="--bk:#1ba0d7;--bk-tint:#ecfeff">
+    <div class="brand-block" data-brand="cisco" data-course-count="8" style="--bk:#1ba0d7;--bk-tint:#ecfeff">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">C</div>
         <div class="bh-text">
@@ -1459,7 +1464,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/sdwan" class="cc show" data-cat="cert" data-brand="cisco" data-slug="sdwan" data-vendor="Cisco" data-level="Professional"><div class="cv2">Cisco <span class="cbadge">Cert</span></div><div class="cname2">Cisco SD-WAN ENSDWI</div><div class="cdesc2">Design, deploy and operate Cisco SD-WAN with policy-driven enterprise WANs.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(104)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 4,120+ enrolled</span></div><div class="cmeta">  <span class="clevel">Professional</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="gcp" style="--bk:#4285f4;--bk-tint:#eff6ff">
+    <div class="brand-block" data-brand="gcp" data-course-count="3" style="--bk:#4285f4;--bk-tint:#eff6ff">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">GC</div>
         <div class="bh-text">
@@ -1474,7 +1479,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/gcp-professional-cloud-architect" class="cc show" data-cat="cert" data-brand="gcp" data-slug="gcp-professional-cloud-architect" data-vendor="Google Cloud" data-level="Professional"><div class="cv2">Google Cloud <span class="cbadge">Cert</span></div><div class="cname2">Professional Cloud Architect</div><div class="cdesc2">Design enterprise-grade GCP solutions — highest value GCP cert.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.9 <em>(76)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 2,940+ enrolled</span></div><div class="cmeta">  <span class="clevel">Professional</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="peoplecert" style="--bk:#ec4899;--bk-tint:#fdf2f8">
+    <div class="brand-block" data-brand="peoplecert" data-course-count="7" style="--bk:#ec4899;--bk-tint:#fdf2f8">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">P</div>
         <div class="bh-text">
@@ -1493,7 +1498,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/iso-27001-lead-implementer" class="cc show" data-cat="cert" data-brand="peoplecert" data-slug="iso-27001-lead-implementer" data-vendor="PeopleCert" data-level="Advanced"><div class="cv2">PeopleCert <span class="cbadge">Cert</span></div><div class="cname2">ISO 27001 Lead Implementer</div><div class="cdesc2">Implement an ISO 27001 ISMS at depth — governance, risk and audit-ready controls.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.9 <em>(76)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 2,640+ enrolled</span></div><div class="cmeta">  <span class="clevel">Advanced</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="pmi" style="--bk:#1e40af;--bk-tint:#eff6ff">
+    <div class="brand-block brand-block--n2" data-brand="pmi" data-course-count="2" style="--bk:#1e40af;--bk-tint:#eff6ff">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">P</div>
         <div class="bh-text">
@@ -1507,7 +1512,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/capm" class="cc show" data-cat="cert" data-brand="pmi" data-slug="capm" data-vendor="PMI" data-level="Entry"><div class="cv2">PMI <span class="cbadge">Cert</span></div><div class="cname2">CAPM</div><div class="cdesc2">Certified Associate in Project Management — entry-level PM certification.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(128)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 5,640+ enrolled</span></div><div class="cmeta">  <span class="clevel">Entry</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="scrum" style="--bk:#f97316;--bk-tint:#fff7ed">
+    <div class="brand-block brand-block--n1" data-brand="scrum" data-course-count="1" style="--bk:#f97316;--bk-tint:#fff7ed">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">SA</div>
         <div class="bh-text">
@@ -1520,7 +1525,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/certified-scrum-master-csm" class="cc show" data-cat="cert" data-brand="scrum" data-slug="certified-scrum-master-csm" data-vendor="Scrum Alliance" data-level="Foundation"><div class="cv2">Scrum Alliance <span class="cbadge">Cert</span></div><div class="cname2">Certified ScrumMaster (CSM)</div><div class="cdesc2">Agile project delivery — essential for any IT or software delivery team.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(234)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 11,420+ enrolled</span></div><div class="cmeta">  <span class="clevel">Foundation</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="linuxfdn" style="--bk:#326ce5;--bk-tint:#eff6ff">
+    <div class="brand-block brand-block--n2" data-brand="linuxfdn" data-course-count="2" style="--bk:#326ce5;--bk-tint:#eff6ff">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">LF</div>
         <div class="bh-text">
@@ -1534,7 +1539,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/ckad-kubernetes-app-developer" class="cc show" data-cat="cert" data-brand="linuxfdn" data-slug="ckad-kubernetes-app-developer" data-vendor="Linux Foundation" data-level="Intermediate"><div class="cv2">Linux Foundation <span class="cbadge">Cert</span></div><div class="cname2">CKAD — Kubernetes App Developer</div><div class="cdesc2">Design, build and deploy applications on Kubernetes environments.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(108)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 3,840+ enrolled</span></div><div class="cmeta">  <span class="clevel">Intermediate</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="hashicorp" style="--bk:#7b42bc;--bk-tint:#f5f3ff">
+    <div class="brand-block brand-block--n1" data-brand="hashicorp" data-course-count="1" style="--bk:#7b42bc;--bk-tint:#f5f3ff">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">H</div>
         <div class="bh-text">
@@ -1547,7 +1552,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/terraform-associate" class="cc show" data-cat="cert" data-brand="hashicorp" data-slug="terraform-associate" data-vendor="HashiCorp" data-level="Associate"><div class="cv2">HashiCorp <span class="cbadge">Cert</span></div><div class="cname2">Terraform Associate</div><div class="cdesc2">Infrastructure as Code — provision and manage cloud with Terraform.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(156)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 6,920+ enrolled</span></div><div class="cmeta">  <span class="clevel">Associate</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="tableau" style="--bk:#e8762d;--bk-tint:#fff7ed">
+    <div class="brand-block brand-block--n1" data-brand="tableau" data-course-count="1" style="--bk:#e8762d;--bk-tint:#fff7ed">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">T</div>
         <div class="bh-text">
@@ -1560,7 +1565,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/tableau-desktop-specialist" class="cc show" data-cat="cert" data-brand="tableau" data-slug="tableau-desktop-specialist" data-vendor="Tableau" data-level="Foundation"><div class="cv2">Tableau <span class="cbadge">Cert</span></div><div class="cname2">Tableau Desktop Specialist</div><div class="cdesc2">Data visualisation and analytics used globally by enterprise BI teams.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.7 <em>(98)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 4,280+ enrolled</span></div><div class="cmeta">  <span class="clevel">Foundation</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="isaca" style="--bk:#a30729;--bk-tint:#fef2f2">
+    <div class="brand-block" data-brand="isaca" data-course-count="5" style="--bk:#a30729;--bk-tint:#fef2f2">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">I</div>
         <div class="bh-text">
@@ -1577,7 +1582,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/cdpse" class="cc show" data-cat="cert" data-brand="isaca" data-slug="cdpse" data-vendor="ISACA" data-level="Advanced"><div class="cv2">ISACA <span class="cbadge">Cert</span></div><div class="cname2">CDPSE</div><div class="cdesc2">Certified Data Privacy Solutions Engineer — privacy by design and privacy requirements depth.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(52)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 1,640+ enrolled</span></div><div class="cmeta">  <span class="clevel">Advanced</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="isc2" style="--bk:#082c5e;--bk-tint:#eef2ff">
+    <div class="brand-block" data-brand="isc2" data-course-count="6" style="--bk:#082c5e;--bk-tint:#eef2ff">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">I</div>
         <div class="bh-text">
@@ -1595,7 +1600,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/csslp" class="cc show" data-cat="cert" data-brand="isc2" data-slug="csslp" data-vendor="ISC2" data-level="Advanced"><div class="cv2">ISC2 <span class="cbadge">Cert</span></div><div class="cname2">CSSLP</div><div class="cdesc2">Certified Secure Software Lifecycle Professional — secure SDLC and AppSec at depth.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(58)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 1,860+ enrolled</span></div><div class="cmeta">  <span class="clevel">Advanced</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="offsec" style="--bk:#0ea5e9;--bk-tint:#f0f9ff">
+    <div class="brand-block brand-block--n2" data-brand="offsec" data-course-count="2" style="--bk:#0ea5e9;--bk-tint:#f0f9ff">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">OS</div>
         <div class="bh-text">
@@ -1609,7 +1614,7 @@ body.em-open{overflow:hidden}
       <a href="/courses/oswe" class="cc show" data-cat="cert" data-brand="offsec" data-slug="oswe" data-vendor="Offensive Security" data-level="Expert"><div class="cv2">Offensive Security <span class="cbadge">Cert</span></div><div class="cname2">OSWE</div><div class="cdesc2">Offensive Security Web Expert — advanced web-application exploitation. WEB-300.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.9 <em>(42)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 1,240+ enrolled</span></div><div class="cmeta">  <span class="clevel">Expert</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="fortinet" style="--bk:#ee3124;--bk-tint:#fef2f2">
+    <div class="brand-block brand-block--n1" data-brand="fortinet" data-course-count="1" style="--bk:#ee3124;--bk-tint:#fef2f2">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">F</div>
         <div class="bh-text">
@@ -1622,14 +1627,14 @@ body.em-open{overflow:hidden}
       <a href="/courses/fortinet-certified-professional-network-security" class="cc show" data-cat="cert" data-brand="fortinet" data-slug="fortinet-certified-professional-network-security" data-vendor="Fortinet" data-level="Professional"><div class="cv2">Fortinet <span class="cbadge">Cert</span></div><div class="cname2">Fortinet FCP Network Security</div><div class="cdesc2">Fortinet Certified Professional — FortiGate, VPN, SD-WAN and Security Fabric.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(118)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 6,420+ enrolled</span></div><div class="cmeta">  <span class="clevel">Professional</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       </div>
     </div>
-    <div class="brand-block" data-brand="skill" style="--bk:#10b981;--bk-tint:#ecfdf5">
+    <div class="brand-block" data-brand="skill" data-course-count="22" style="--bk:#10b981;--bk-tint:#ecfdf5">
       <div class="brand-head">
         <div class="bh-mark" aria-hidden="true">S</div>
         <div class="bh-text">
           <div class="bh-name">Skill-Based</div>
           <div class="bh-tag">Hands-on, role-ready skills — outcome over paperwork.</div>
         </div>
-        <div class="bh-count"><span>20</span> courses</div>
+        <div class="bh-count"><span>22</span> courses</div>
       </div>
       <div class="brand-grid">
       <a href="/courses/docker-containers" class="cc show" data-cat="skill" data-brand="skill" data-slug="docker-containers" data-vendor="Skill-Based" data-level="Foundation"><div class="cv2">Skill-Based <span class="cbadge sk">Skills</span></div><div class="cname2">Docker & Containers</div><div class="cdesc2">Containerisation fundamentals — build, ship and run applications anywhere.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(196)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 9,420+ enrolled</span></div><div class="cmeta">  <span class="clevel">Foundation</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
@@ -1647,6 +1652,8 @@ body.em-open{overflow:hidden}
       <a href="/courses/servicenow-admin" class="cc show" data-cat="skill" data-brand="skill" data-slug="servicenow-admin" data-vendor="Skill-Based" data-level="Fundamentals"><div class="cv2">Skill-Based <span class="cbadge sk">Skills</span></div><div class="cname2">ServiceNow Administration Fundamentals</div><div class="cdesc2">Core Now Platform admin — users, ACLs, workflows and safe instance operations.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(84)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 4,360+ enrolled</span></div><div class="cmeta">  <span class="clevel">Fundamentals</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       <a href="/courses/servicenow-platform" class="cc show" data-cat="skill" data-brand="skill" data-slug="servicenow-platform" data-vendor="Skill-Based" data-level="Professional"><div class="cv2">Skill-Based <span class="cbadge sk">Skills</span></div><div class="cname2">ServiceNow Platform Implementation</div><div class="cdesc2">Lead greenfield programmes — CMDB, integrations and steering-ready artefacts.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.7 <em>(58)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 2,140+ enrolled</span></div><div class="cmeta">  <span class="clevel">Professional</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       <a href="/courses/ai-ml-bootcamp" class="cc show" data-cat="skill" data-brand="skill" data-slug="ai-ml-bootcamp" data-vendor="Skill-Based" data-level="Intermediate"><div class="cv2">Skill-Based <span class="cbadge sk">Skills</span></div><div class="cname2">AI & Machine Learning Bootcamp</div><div class="cdesc2">Python, scikit-learn, model evaluation and capstone — US-context ML literacy in five days.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(118)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 6,420+ enrolled</span></div><div class="cmeta">  <span class="clevel">Intermediate</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
+      <a href="/courses/gen-ai" class="cc show" data-cat="skill" data-brand="skill" data-slug="gen-ai" data-vendor="Skill-Based" data-level="Intermediate"><div class="cv2">Skill-Based <span class="cbadge mr">AI 2026</span></div><div class="cname2">Gen AI</div><div class="cdesc2">Prompt engineering, RAG, evaluation and safe deployment — production-minded Gen AI literacy in five days.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.9 <em>(94)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 5,280+ enrolled</span></div><div class="cmeta">  <span class="clevel">Intermediate</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
+      <a href="/courses/agentic-ai" class="cc show" data-cat="skill" data-brand="skill" data-slug="agentic-ai" data-vendor="Skill-Based" data-level="Advanced"><div class="cv2">Skill-Based <span class="cbadge mr">AI 2026</span></div><div class="cname2">Agentic AI</div><div class="cdesc2">Multi-step agents, tool orchestration, memory and human-in-the-loop — agentic systems you can audit and scale.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(78)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 4,620+ enrolled</span></div><div class="cmeta">  <span class="clevel">Advanced</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       <a href="/courses/cyber-security-bootcamp" class="cc show" data-cat="skill" data-brand="skill" data-slug="cyber-security-bootcamp" data-vendor="Skill-Based" data-level="Foundation→Intermediate"><div class="cv2">Skill-Based <span class="cbadge sk">Skills</span></div><div class="cname2">Cyber Security Bootcamp</div><div class="cdesc2">Blue-team, ethical hacking labs and IR tabletop — security champions for US enterprises.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.9 <em>(132)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 7,180+ enrolled</span></div><div class="cmeta">  <span class="clevel">Foundation→Intermediate</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       <a href="/courses/android-development" class="cc show" data-cat="skill" data-brand="skill" data-slug="android-development" data-vendor="Skill-Based" data-level="Beginner→Intermediate"><div class="cv2">Skill-Based <span class="cbadge sk">Skills</span></div><div class="cname2">Android Development</div><div class="cdesc2">Kotlin, Jetpack Compose, MVVM and Play Store readiness with portfolio coaching.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.7 <em>(86)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 4,280+ enrolled</span></div><div class="cmeta">  <span class="clevel">Beginner→Intermediate</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
       <a href="/courses/django" class="cc show" data-cat="skill" data-brand="skill" data-slug="django" data-vendor="Skill-Based" data-level="Intermediate"><div class="cv2">Skill-Based <span class="cbadge sk">Skills</span></div><div class="cname2">Django Web Development</div><div class="cdesc2">Models, DRF APIs, auth and deploy — production-shaped Python web apps.</div><div class="c-stats">  <span class="c-rate"><span class="c-star">★</span> 4.8 <em>(82)</em></span>  <span class="c-enrol"><span class="c-people">👥</span> 3,840+ enrolled</span></div><div class="cmeta">  <span class="clevel">Intermediate</span>  <span class="c-cta">View Details <span class="cta-arr">→</span></span></div></a>
@@ -2130,19 +2137,6 @@ body.em-open{overflow:hidden}
   </div>
 </section>
 
-<!-- AI REDIRECT -->
-
-<div class="ai-band">
-  <div class="ai-inner">
-    <div class="ai-left">
-      <div class="ai-pill"><span class="ldot"></span>Separate Platform</div>
-      <h3>Looking for <em>AI courses?</em></h3>
-      <p>Nexperts AI is our dedicated platform for Agentic AI, LLMs, Prompt Engineering, AI Governance and the EC-Council AI Security suite — built for the AI-first era.</p>
-    </div>
-    <a href="https://nexpertsai.com" class="btn-maroon">Visit Nexperts AI →</a>
-  </div>
-</div>
-
 <!-- CTA -->
 
 <section class="cta-sec" id="enroll">
@@ -2392,8 +2386,8 @@ body.em-open{overflow:hidden}
       </div>
     </div>
     <div class="fcol"><h4>Courses</h4><ul><li><a href="#courses">CompTIA</a></li><li><a href="/ceh">EC-Council · CEH</a></li><li><a href="#courses">AWS</a></li><li><a href="#courses">Microsoft Azure</a></li><li><a href="#courses">Cisco</a></li><li><a href="#courses">Google Cloud</a></li><li><a href="#courses">ITIL · PM</a></li><li><a href="#courses">DevOps · Data</a></li></ul></div>
-    <div class="fcol"><h4>EduTech</h4><ul><li><a href="#roadmap">Career Roadmaps</a></li><li><a href="#paths">Career Paths</a></li><li><a href="/about">About Us</a></li><li><a href="#verify">Cert Verification</a></li><li><a href="#enroll">Corporate Training</a></li><li><a href="/contact">Contact</a></li><li><a href="https://nexpertsai.com" style="color:#bfdbfe">→ Nexperts AI</a></li></ul></div>
-    <div class="fcol"><h4>Contact</h4><ul><li><a class="nexperts-team-inbox" href="mailto:info@nexpertsedutech.com"><span class="nexperts-team-inbox-label">info@nexpertsedutech.com</span></a></li><li><a href="/contact#enquire">54 State Street, Ste 804 #13408, Albany, New York 12207</a></li><li><a href="https://www.linkedin.com/company/nexperts-academy-sdn-bhd/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="mailto:info@nexpertsai.com">Corporate training</a></li></ul></div>
+    <div class="fcol"><h4>EduTech</h4><ul><li><a href="#roadmap">Career Roadmaps</a></li><li><a href="#paths">Career Paths</a></li><li><a href="/about">About Us</a></li><li><a href="#verify">Cert Verification</a></li><li><a href="#enroll">Corporate Training</a></li><li><a href="/contact">Contact</a></li></ul></div>
+    <div class="fcol"><h4>Contact</h4><ul><li><a class="nexperts-team-inbox" href="mailto:info@nexpertsedutech.com"><span class="nexperts-team-inbox-label">info@nexpertsedutech.com</span></a></li><li><a href="/contact#enquire">54 State Street, Ste 804 #13408, Albany, New York 12207</a></li><li><a href="https://www.linkedin.com/company/nexperts-academy-sdn-bhd/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="mailto:info@nexpertsedutech.com">Corporate training</a></li></ul></div>
   </div>
   <div class="fbot">
     <p>© 2026 Nexperts EduTech · Albany, NY · 98% First-Attempt Pass Rate</p>
@@ -2526,7 +2520,8 @@ releaseInitialLoadEffects();
 /* ── Animated count-up for hero stats ── */
 (function(){
   const reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const els=document.querySelectorAll('[data-count]');
+  // Only true counters (e.g. hero strong[data-count]) — never catalog brand-blocks.
+  const els=document.querySelectorAll('strong[data-count], .hero-float [data-count]');
   if(!els.length) return;
   function run(el){
     if(el.dataset.done==='1') return;
